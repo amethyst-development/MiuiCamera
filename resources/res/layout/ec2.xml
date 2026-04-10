@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/manual_parameter_layout"
+    android:layout_width="@dimen/cd4"
+    android:layout_height="@dimen/cd5">
+    <ImageView
+        android:id="@+id/manual_parameter_divider"
+        android:layout_width="@dimen/cd3"
+        android:layout_height="@dimen/cdl"
+        android:src="@drawable/manually_paramer_recycler_divider_horizontal"/>
+</LinearLayout>

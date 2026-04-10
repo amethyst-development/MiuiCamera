@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="bottom|center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/kaleidoscope_layout"
+    android:background="@color/fullscreen_background"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <miuix.recyclerview.widget.RecyclerView
+        android:id="@+id/kaleidoscope_list"
+        android:focusable="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

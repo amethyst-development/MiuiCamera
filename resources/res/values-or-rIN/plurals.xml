@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">ଫୋକସ କରାଯାଇଛି । %d ଚେହେରା ଚିହ୍ନିତ</item>
+        <item quantity="other">ଫୋକସ କରାଯାଇଛି । %dଟି ଚେହେରା ଚିହ୍ନିତ</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">ଏକ ବର୍ଷ୍ଟ ସଟରେ %d ଫଟୋ</item>
+        <item quantity="other">ଏକ ବର୍ଷ୍ଟ ସଟରେ %d ଫଟୋ</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">ବ୍ୟବଧାନ: %d ସେକେଣ୍ଡ</item>
+        <item quantity="other">ବ୍ୟବଧାନ: %d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">ଅବଧି: %d ମିନିଟ</item>
+        <item quantity="other">ଅବଧି: %d ମିନିଟ</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">ବେଗ: %dX</item>
+        <item quantity="other">ବେଗ: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">ଅବଧି: %d ସେକେଣ୍ଡ</item>
+        <item quantity="other">ଅବଧି: %d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d କ୍ୟାରେକ୍ଟର ଦିଆଯାଇଛି।</item>
+        <item quantity="other">%d କ୍ୟାରେକ୍ଟର ଦିଆଯାଇଛି।</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">ଅତିବେଶିରେ %d କ୍ୟାରେକ୍ଟର ଦିଅନ୍ତୁ।</item>
+        <item quantity="other">ଅତିବେଶିରେ %d କ୍ୟାରେକ୍ଟର ଦିଅନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">ସମାନ ନେଟୱାର୍କ ସହିତ ଆପଣ ଅତିବେଶିରେ %dଟି କ୍ୟାମେରା ସଂଯୋଗ କରିପାରିବେ</item>
+        <item quantity="other">ସମାନ ନେଟୱାର୍କ ସହିତ ଆପଣ ଅତିବେଶିରେ %dଟି କ୍ୟାମେରା ସଂଯୋଗ କରିପାରିବେ</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">ସମାନ ନେଟୱାର୍କ ସହିତ ଆପଣ ଅତିବେଶିରେ %dଟି ମନିଟର ସଂଯୋଗ କରିପାରିବେ</item>
+        <item quantity="other">ସମାନ ନେଟୱାର୍କ ସହିତ ଆପଣ ଅତିବେଶିରେ %dଟି ମନିଟର ସଂଯୋଗ କରିପାରିବେ</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">ଆପଣ ଥରକେ %d ପର୍ଯ୍ୟନ୍ତ କ୍ଲୋନ୍ ତିଆରି କରିପାରିବେ ।</item>
+        <item quantity="other">ଆପଣ ଥରକେ %dଟି ପର୍ଯ୍ୟନ୍ତ କ୍ଲୋନ୍ ତିଆରି କରିପାରିବେ।</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">କ୍ୟାମେରା ସହିତ ସଂଯୋଗ ହୋଇପାରୁନାହିଁ।&lt;br&gt; ଏହି ଆପ୍ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ସେକେଣ୍ଡରେ&lt;/b&gt;&lt;/font&gt; ବନ୍ଦ ହୋଇଯିବ। ଏହା ପରେ ଗୋଟିଏ ବା ଦୁଇ ମିନିଟ ଅପେକ୍ଷା କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+        <item quantity="other">କ୍ୟାମେରା ସହିତ ସଂଯୋଗ ହୋଇପାରୁନାହିଁ।&lt;br&gt; ଏହି ଆପ୍ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ସେକେଣ୍ଡରେ&lt;/b&gt;&lt;/font&gt;ବନ୍ଦ ହୋଇଯିବ। ଏହା ପରେ ଗୋଟିଏ ବା ଦୁଇ ମିନିଟ ଅପେକ୍ଷା କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">ଏହି ଡିଭାଇସ ଏବେ ବହୁତ ଗରମ ହୋଇଛି।&lt;br&gt; ଆପଟି &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ସେକେଣ୍ଡରେ&lt;/b&gt;&lt;/font&gt; ବନ୍ଦ ହୋଇଯିବ। ବର୍ତ୍ତମାନର ପ୍ରଗତି ସ୍ୱତଃ ସେଭ୍ ହୋଇଛି।</item>
+        <item quantity="other">ଏହି ଡିଭାଇସ ଏବେ ବହୁତ ଗରମ ହୋଇଛି।&lt;br&gt; ଆପଟି &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ସେକେଣ୍ଡରେ&lt;/b&gt;&lt;/font&gt; ବନ୍ଦ ହୋଇଯିବ। ବର୍ତ୍ତମାନର ପ୍ରଗତି ସ୍ୱତଃ ସେଭ୍ ହୋଇଛି।</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">ଆପଣ ବ୍ୟବହାର କରୁଥିବା କ୍ୟାମେରା ସଂସ୍କରଣ ଆପଣଙ୍କ ଡିଭାଇସ ମଡେଲ ସହିତ କମ୍ପାଟିବୁଲ ନୁହେଁ।&lt;br&gt; ଆପଟି &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ସେକେଣ୍ଡରେ&lt;/b&gt;&lt;/font&gt; ବନ୍ଦ ହେବ। କ୍ୟାମେରା ଅପଡେଟକୁ ଅଣସଂସ୍ଥାପନ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+        <item quantity="other">ଆପଣ ବ୍ୟବହାର କରୁଥିବା କ୍ୟାମେରା ସଂସ୍କରଣ ଆପଣଙ୍କ ଡିଭାଇସ ମଡେଲ ସହିତ କମ୍ପାଟିବୁଲ ନୁହେଁ।&lt;br&gt; ଆପଟି &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ସେକେଣ୍ଡରେ&lt;/b&gt;&lt;/font&gt; ବନ୍ଦ ହେବ। କ୍ୟାମେରା ଅପଡେଟକୁ ଅଣସଂସ୍ଥାପନ କରନ୍ତୁ ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d ମିନିଟ୍‌</item>
+        <item quantity="other">%1$d ମିନିଟ୍‌</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d ସେକେଣ୍ଡ</item>
+        <item quantity="other">%1$d ସେକେଣ୍ଡ</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">ଟାଇମର୍ ଚାଲୁ ହୋଇଛି (%1$d ସେକେଣ୍ଡ)। ଫଟୋଗୁଡ଼ିକ ଏହି ଡିଭାଇସକୁ ସ୍ଥାନାନ୍ତର ହେବ।</item>
+        <item quantity="other">ଟାଇମର୍ ଚାଲୁ ହୋଇଛି (%1$d ସେକେଣ୍ଡ)। ଫଟୋଗୁଡ଼ିକ ଏହି ଡିଭାଇସକୁ ସ୍ଥାନାନ୍ତର ହେବ।</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d ଡ୍ରାଫ୍ଟ‌ ଡିଲିଟ୍ କରିବେ?</item>
+        <item quantity="other">%1$d ଡ୍ରାଫ୍ଟ ଡିଲିଟ୍ କରିବେ?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">%d ପ୍ରିସେଟ ଯାଏଁ ଯୋଗ କରନ୍ତୁ</item>
+        <item quantity="other">%d ପ୍ରିସେଟ ଯାଏଁ ଯୋଗ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s ମିନିଟ</item>
+        <item quantity="other">%1$sଟି ମିନିଟ</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d ସେକେଣ୍ଡ ରେକର୍ଡ କରନ୍ତୁ</item>
+        <item quantity="other">%d ସେକେଣ୍ଡ ରେକର୍ଡ କରନ୍ତୁ</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">ଆପଣ କେବଳ %d ସବଜେକ୍ଟ ସହିତ ଟାଇମ୍ ଫ୍ରିଜ୍ ଭିଡିଓ ସୁଟ୍ କରିପାରିବେ।</item>
+        <item quantity="other">ଆପଣ %dଟି ସବଜେକ୍ଟ ପର୍ଯ୍ୟନ୍ତ ଟାଇମ୍ ଫ୍ରିଜ୍ ଭିଡିଓ ସୁଟ୍ କରିପାରିବେ।</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s ଫଟୋ</item>
+        <item quantity="other">%1$sଟି ଫଟୋ</item>
+    </plurals>
+</resources>

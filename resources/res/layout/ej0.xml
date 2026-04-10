@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@android:id/icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/cl2"
+        android:minHeight="@dimen/cl1"
+        android:layout_marginEnd="@dimen/cpq"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <miuix.androidbasewidget.widget.CheckedTextView
+            android:textAppearance="@style/h6z"
+            android:textSize="@dimen/cpo"
+            android:id="@android:id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <miuix.androidbasewidget.widget.CheckedTextView
+            android:textAppearance="@style/h71"
+            android:textSize="@dimen/cpn"
+            android:id="@android:id/summary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/cpt"/>
+    </LinearLayout>
+</LinearLayout>

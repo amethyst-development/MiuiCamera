@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:state_pressed="true"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c96"/>
+    <item
+        android:state_focused="true"
+        android:state_selected="true"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c94"/>
+    <item
+        android:state_selected="true"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c95"
+        android:state_hovered="true"/>
+    <item
+        android:state_selected="true"
+        android:color="?attr/sz"
+        android:alpha="@dimen/ca4"/>
+    <item
+        android:state_pressed="true"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c96"/>
+    <item
+        android:state_focused="true"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c94"/>
+    <item
+        android:color="?attr/sm"
+        android:alpha="@dimen/c95"
+        android:state_hovered="true"/>
+    <item
+        android:color="?attr/ss"
+        android:alpha="@dimen/ca4"/>
+</selector>

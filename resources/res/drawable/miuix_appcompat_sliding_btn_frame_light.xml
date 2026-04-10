@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="@dimen/cpb"
+        android:top="@dimen/cpc"
+        android:right="@dimen/cpb"
+        android:bottom="@dimen/cpc">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/cpa"/>
+            <size
+                android:height="@dimen/cpd"
+                android:width="@dimen/cpj"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,26 @@
+package com.google.android.gms.common.internal;
+
+import android.content.Context;
+import androidx.annotation.NonNull;
+import com.google.android.gms.common.annotation.KeepForSdk;
+
+/* JADX INFO: loaded from: classes3.dex */
+@KeepForSdk
+public class TelemetryLogging {
+    private TelemetryLogging() {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @NonNull
+    @KeepForSdk
+    public static TelemetryLoggingClient getClient(@NonNull Context context) {
+        return getClient(context, TelemetryLoggingOptions.zaa);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    @NonNull
+    @KeepForSdk
+    public static TelemetryLoggingClient getClient(@NonNull Context context, @NonNull TelemetryLoggingOptions telemetryLoggingOptions) {
+        return new com.google.android.gms.common.internal.service.zao(context, telemetryLoggingOptions);
+    }
+}

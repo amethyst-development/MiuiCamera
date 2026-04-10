@@ -1,0 +1,33 @@
+package org.apache.poi.hwpf.model.io;
+
+import java.io.ByteArrayOutputStream;
+import org.apache.poi.util.Internal;
+
+/* JADX INFO: loaded from: classes7.dex */
+@Internal
+public final class HWPFOutputStream extends ByteArrayOutputStream {
+    int _offset;
+
+    public int getOffset() {
+        return this._offset;
+    }
+
+    @Override // java.io.ByteArrayOutputStream
+    public synchronized void reset() {
+        super.reset();
+        this._offset = 0;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.io.ByteArrayOutputStream, java.io.OutputStream
+    public synchronized void write(byte[] bArr, int i10, int i11) {
+        super.write(bArr, i10, i11);
+        this._offset += i11;
+    }
+
+    @Override // java.io.ByteArrayOutputStream, java.io.OutputStream
+    public synchronized void write(int i10) {
+        super.write(i10);
+        this._offset++;
+    }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/page_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.android.camera.ui.privacylogo.PrivacyLogoView
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/bottom_privacy_logo"
+        android:layout_width="@dimen/bes"
+        android:layout_height="@dimen/bep"
+        android:layout_marginTop="@dimen/beq"
+        android:layout_marginBottom="@dimen/beq"/>
+</FrameLayout>

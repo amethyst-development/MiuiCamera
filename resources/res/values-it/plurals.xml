@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Messo a fuoco. %d volto rilevato</item>
+        <item quantity="other">Messo a fuoco. %d volti rilevati</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d foto in uno scatto a raffica</item>
+        <item quantity="other">%d foto in uno scatto a raffica</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervallo: %d secondo</item>
+        <item quantity="other">Intervallo: %d secondi</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Durata: %d minuto</item>
+        <item quantity="other">Durata: %d minuti</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Velocità: %dX</item>
+        <item quantity="other">Velocità: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Durata: %d secondo</item>
+        <item quantity="other">Durata: %d secondi</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Inserisci %d carattere.</item>
+        <item quantity="other">Inserisci %d caratteri.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Inserisci fino a %d carattere.</item>
+        <item quantity="other">Inserisci fino a %d caratteri.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Puoi connettere fino a %d fotocamera alla stessa rete</item>
+        <item quantity="other">Puoi connettere fino a %d fotocamere alla stessa rete</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Puoi connettere fino a %d monitor alla stessa rete</item>
+        <item quantity="other">Puoi connettere fino a %d monitor alla stessa rete</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Puoi creare fino a %d clone alla volta.</item>
+        <item quantity="other">Puoi creare fino a %d cloni alla volta.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Impossibile connettersi alla fotocamera.&lt;br&gt;Questa app verrà chiusa tra &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Dopodiché, aspetta un minuto o due e riprova.</item>
+        <item quantity="other">Impossibile connettersi alla fotocamera.&lt;br&gt;Questa app verrà chiusa tra &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Dopodiché, aspetta un minuto o due e riprova.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Questo dispositivo è troppo caldo.&lt;br&gt;L&apos;app verrà chiusa tra &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. I progressi sono stati salvati automaticamente.</item>
+        <item quantity="other">Questo dispositivo è troppo caldo.&lt;br&gt;L&apos;app verrà chiusa tra &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. I progressi sono stati salvati automaticamente.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">La versione della Fotocamera che stai utilizzando non è compatibile con il modello del tuo dispositivo.&lt;br&gt;L&apos;app si chiuderà fra &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Disinstalla gli aggiornamenti della Fotocamera e riprova.</item>
+        <item quantity="other">La versione della Fotocamera che stai utilizzando non è compatibile con il modello del tuo dispositivo.&lt;br&gt;L&apos;app si chiuderà fra &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Disinstalla gli aggiornamenti della Fotocamera e riprova.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Avanti di %d secondo</item>
+        <item quantity="other">Avanti di %d secondi</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Indietro di %d secondo</item>
+        <item quantity="other">Indietro di %d secondi</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sec</item>
+        <item quantity="other">%1$d sec</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Attivazione del timer (%1$d sec). Le foto saranno trasferite su questo dispositivo.</item>
+        <item quantity="other">Attivazione del timer (%1$d sec). Le foto saranno trasferite su questo dispositivo.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Eliminare %1$d bozza?</item>
+        <item quantity="other">Eliminare %1$d bozze?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Aggiungi fino a %d preimpostazione</item>
+        <item quantity="other">Aggiungi fino a %d preimpostazioni</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d nuova notifica</item>
+        <item quantity="other">%d nuove notifiche</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Registra %d secondo</item>
+        <item quantity="other">Registra %d secondi</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Puoi riprendere video time freeze con solo %d soggetto.</item>
+        <item quantity="other">Puoi riprendere video time freeze con fino a%d soggetti.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s foto</item>
+    </plurals>
+</resources>

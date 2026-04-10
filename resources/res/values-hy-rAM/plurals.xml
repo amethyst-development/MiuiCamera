@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Ֆոկուս կա։ %d դեմքը հայտնաբերված է</item>
+        <item quantity="other">Ֆոկուս կա։ %d դեմքը հայտնաբերված է</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d լուսանկար բազմանկարում</item>
+        <item quantity="other">%d լուսանկար բազմանկարում</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Ընդմիջում. %d վարկյան</item>
+        <item quantity="other">Ընդմիջում. %d վարկյան</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Տևողություն` %d րոպե</item>
+        <item quantity="other">Տևողություն` %d րոպե</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Արագություն` %dX</item>
+        <item quantity="other">Արագություն` %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Տևողությունը՝ %d վայրկյան</item>
+        <item quantity="other">Տևողությունը՝ %d վայրկյան</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Մուտքագրվել է %d նիշ:</item>
+        <item quantity="other">Մուտքագրվել է %d նիշ:</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Մուտքագրեք մինչև %d նիշ:</item>
+        <item quantity="other">Մուտքագրեք մինչև %d նիշ:</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Նույն ցանցին կարող եք միացնել մինչև %d տեսախցիկ</item>
+        <item quantity="other">Նույն ցանցին կարող եք միացնել մինչև %d տեսախցիկներ</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Նույն ցանցին կարող եք միացնել մինչև %d մոնիտոր</item>
+        <item quantity="other">Նույն ցանցին կարող եք միացնել մինչև %d մոնիտոր</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Կարող եք ստեղծել մինչև %d կլոն միանգամից:</item>
+        <item quantity="other">Կարող եք ստեղծել մինչև %d կլոններ միանգամից:</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Չհաջողվի միացնել տեսախցիկը: &lt;br&gt; Այս ծրագիրը կփակվի &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d վրկ&lt;/b&gt;&lt;/font&gt;. Դրանից հետո սպասեք մեկ-երկու րոպե և նորից փորձեք:</item>
+        <item quantity="other">Չհաջողվեց միացնել տեսախցիկը: &lt;br&gt; Այս ծրագիրը կփակվի &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d վրկ&lt;/b&gt;&lt;/font&gt;. Դրանից հետո սպասեք մեկ-երկու րոպե և նորից փորձեք:</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Այս սարքն այժմ շատ տաք է: &lt;br&gt; Հավելվածը կփակվի &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d վրկ&lt;/b&gt;&lt;/font&gt;. Ընթացիկ առաջընթացը պահվեց ինքնաբերաբար:</item>
+        <item quantity="other">Այս սարքն այժմ շատ տաք է: &lt;br&gt; Հավելվածը կփակվի &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d վրկ&lt;/b&gt;&lt;/font&gt;. Ընթացիկ առաջընթացը պահվեց ինքնաբերաբար:</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Խցիկի տարբերակը, որը դուք օգտագործում եք, համատեղելի չէ ձեր սարքի մոդելի հետ:&lt;br&gt;Հավելվածը կփակվի &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Ապատեղադրեք Տեսախցիկի թարմացումները և նորից փորձեք:</item>
+        <item quantity="other">Խցիկի տարբերակը, որը դուք օգտագործում եք, համատեղելի չէ ձեր սարքի մոդելի հետ:&lt;br&gt;Հավելվածը կփակվի &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Ապատեղադրեք Տեսախցիկի թարմացումները և նորից փորձեք:</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d րոպե</item>
+        <item quantity="other">%1$d րոպե</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d վրկ</item>
+        <item quantity="other">%1$d վրկ</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Միացված է ժամանակաչափը (%1$d վրկ): Լուսանկարները կտեղափոխվեն այս սարքին:</item>
+        <item quantity="other">Միացված է ժամանակաչափը (%1$d վրկ): Լուսանկարները կտեղափոխվեն այս սարքին:</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Ջնջե՞լ %1$d նախագիծը:</item>
+        <item quantity="other">Ջնջե՞լ %1$d նախագիծերը:</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Ավելացրեք մինչև %d նախադրված</item>
+        <item quantity="other">Ավելացրեք մինչև %d նախադրված</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dվ</item>
+        <item quantity="other">%dվ</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s րոպե</item>
+        <item quantity="other">%1$s րոպե</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Գրանցել %d վարկյան</item>
+        <item quantity="other">Գրանցել %d վարկյան</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Timeամանակի սառեցման տեսանյութերը կարող եք նկարահանել միայն %d թեմայով:</item>
+        <item quantity="other">Timeամանակի սառեցման տեսանյութերը կարող եք նկարահանել միայն %d թեմաներով:</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s լուսանկար</item>
+        <item quantity="other">%1$s լուսանկար</item>
+    </plurals>
+</resources>

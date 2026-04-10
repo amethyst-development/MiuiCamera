@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">ያተኮረ። %d መልክ ተለይቷል</item>
+        <item quantity="other">ያተኮረ። %d ፊቶች ተለይቷል</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d ፎቶ በ ፈጣን ተከታታይ ፎቶ</item>
+        <item quantity="other">%d ፎቶዎች በ ፈጣን ተከታታይ ፎቶ</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">ጊዜ፡- %d ሰከንድ</item>
+        <item quantity="other">ጊዜ፡- %d ሰከንዶች</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">የጊዜ ርዝመት፦ %d ደቂቃ</item>
+        <item quantity="other">የጊዜ ርዝመት፦ %d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">ፍጥነት፦ %dX</item>
+        <item quantity="other">ፍጥነት፦ %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">ጊዜ፡- %d ሰከንድ</item>
+        <item quantity="other">ጊዜ፡- %d ሰከንዶች</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d ቁምፊ ገብቷል።</item>
+        <item quantity="other">%d ቁምፊዎች ገብተዋል።</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">እስከ %d ቁምፊ ያስገቡ።</item>
+        <item quantity="other">እስከ %d ቁምፊዎች ያስገቡ።</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">እስከ %d ካሜራን ወደ ተመሳሳይ አውታረ መረብ ማገናኘት ይችላሉ</item>
+        <item quantity="other">እስከ %d ካሜራዎችን ወደ ተመሳሳይ አውታረ መረብ ማገናኘት ይችላሉ</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">እስከ %d ማሳያን ወደ ተመሳሳይ አውታረ መረብ ማገናኘት ይችላሉ</item>
+        <item quantity="other">እስከ %d ማሳያዎችን ወደ ተመሳሳይ አውታረ መረብ ማገናኘት ይችላሉ</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">በአንድ ጊዜ እስከ %d ተመሳሳይ ምስል መፍጠር ይችላሉ።</item>
+        <item quantity="other">በአንድ ጊዜ እስከ %d ተመሳሳይ ምስሎችን መፍጠር ይችላሉ።</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">ከካሜራው ጋር መገናኘት አይቻልም።&lt;br&gt;ይህ መተግበርያ በ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ሴ ይዘጋል&lt;/b&gt;&lt;/font&gt;። ከዚህ በኃላ፣ አንድ ደቂቃ ወይም ሁለት ይጠብቁ እና እንደገና ይሞክሩ።</item>
+        <item quantity="other">ከካሜራው ጋር መገናኘት አይቻልም።&lt;br&gt;ይህ መተግበርያ በ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ሴ ይዘጋል&lt;/b&gt;&lt;/font&gt;። ከዚህ በኃላ፣ አንድ ደቂቃ ወይም ሁለት ይጠብቁ እና እንደገና ይሞክሩ።</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">ይህ መሳሪያ አሁን በጣም ሞቃት ነው።&lt;br&gt;ይህ መተግበርያ በ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ሴ ይዘጋል&lt;/b&gt;&lt;/font&gt;። የአሁኑ እድገት በራስ ሰር ተቀምጧል።</item>
+        <item quantity="other">ይህ መሳሪያ አሁን በጣም ሞቃት ነው።&lt;br&gt;ይህ መተግበርያ በ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ሴዎች ይዘጋል&lt;/b&gt;&lt;/font&gt;። የአሁኑ እድገት በራስ ሰር ተቀምጧል።</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">እየተጠቀሙበት ያለው የካሜራ ስሪት ከመሣሪያዎ ሞዴል ጋር የሚጣጣም አይደለም።&lt;br&gt;መተግበርያው በ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ሴ ይዘጋል&lt;/b&gt;&lt;/font&gt;። የካሜራ ዝማኔዎችን ከተጫነበት ያስወግዱ እና እንደገና ይሞክሩ።</item>
+        <item quantity="other">እየተጠቀሙበት ያለው የካሜራ ስሪት ከመሣሪያዎ ሞዴል ጋር የሚጣጣም አይደለም።&lt;br&gt;መተግበርያው በ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ሴዎች ይዘጋል&lt;/b&gt;&lt;/font&gt;። የካሜራ ዝማኔዎችን ከተጫነበት ያስወግዱ እና እንደገና ይሞክሩ።</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">በ%d ሰከንዶች በፍጥነት ወደፊት ያሳልፉ</item>
+        <item quantity="other">በ%d ሰከንዶች በፍጥነት ወደፊት ያሳልፉ</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">በ%d ሰከንዶች ወደኋላ ይመልሱ</item>
+        <item quantity="other">በ%d ሰከንዶች ወደኋላ ይመልሱ</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d ደ</item>
+        <item quantity="other">%1$d ደዎች</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d ሴ</item>
+        <item quantity="other">%1$d ሴዎች</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">ሰዓት ቆጣሪን አበራ (%1$d ሴ)። ፎቶዎች ወደዚህ መሳሪያ ይተላለፋሉ።</item>
+        <item quantity="other">ሰዓት ቆጣሪን አበራ (%1$d ሴዎች)። ፎቶዎች ወደዚህ መሳሪያ ይተላለፋሉ።</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d ረቂቅ ይሰረዝ?</item>
+        <item quantity="other">%1$d ረቂቆች ይሰረዙ?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">እስከ %d ቅድመ ዝግጅት አክል</item>
+        <item quantity="other">እስከ %d ቅድመ ዝግጅቶችን አክል</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d አዲስ ማሳወቂያዎች</item>
+        <item quantity="other">%d አዲስ ማሳወቂያዎች</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dሰ</item>
+        <item quantity="other">%dሰ</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s ደ</item>
+        <item quantity="other">%1$s ደዎች</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d ሰከንድ ቅዳ</item>
+        <item quantity="other">%d ሰከንዶች ቅዳ</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">የጊዜ ማቆሚያ ቪዲዮዎችን በ %d ርዕሰ ጉዳይ ብቻ መቅረጽ ይችላሉ።</item>
+        <item quantity="other">የጊዜ ማቆሚያ ቪዲዮዎችን በ %d ርዕሰ ጉዳዮች ብቻ መቅረጽ ይችላሉ።</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s ፎቶ</item>
+        <item quantity="other">%1$s ፎቶዎች</item>
+    </plurals>
+</resources>

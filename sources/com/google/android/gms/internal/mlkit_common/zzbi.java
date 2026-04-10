@@ -1,0 +1,90 @@
+package com.google.android.gms.internal.mlkit_common;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import com.google.firebase.encoders.EncodingException;
+import com.google.firebase.encoders.FieldDescriptor;
+import com.google.firebase.encoders.ValueEncoderContext;
+import java.io.IOException;
+
+/* JADX INFO: loaded from: classes3.dex */
+final class zzbi implements ValueEncoderContext {
+    private boolean zza = false;
+    private boolean zzb = false;
+    private FieldDescriptor zzc;
+    private final zzbe zzd;
+
+    public zzbi(zzbe zzbeVar) {
+        this.zzd = zzbeVar;
+    }
+
+    private final void zzb() {
+        if (this.zza) {
+            throw new EncodingException("Cannot encode a second value in the ValueEncoderContext");
+        }
+        this.zza = true;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(double d) throws IOException {
+        zzb();
+        this.zzd.zza(this.zzc, d, this.zzb);
+        return this;
+    }
+
+    public final void zza(FieldDescriptor fieldDescriptor, boolean z4) {
+        this.zza = false;
+        this.zzc = fieldDescriptor;
+        this.zzb = z4;
+    }
+
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(float f10) throws IOException {
+        zzb();
+        this.zzd.zzb(this.zzc, f10, this.zzb);
+        return this;
+    }
+
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(int i10) throws IOException {
+        zzb();
+        this.zzd.zzd(this.zzc, i10, this.zzb);
+        return this;
+    }
+
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(long j10) throws IOException {
+        zzb();
+        this.zzd.zze(this.zzc, j10, this.zzb);
+        return this;
+    }
+
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(@Nullable String str) throws IOException {
+        zzb();
+        this.zzd.zzc(this.zzc, str, this.zzb);
+        return this;
+    }
+
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(boolean z4) throws IOException {
+        zzb();
+        this.zzd.zzd(this.zzc, z4 ? 1 : 0, this.zzb);
+        return this;
+    }
+
+    @Override // com.google.firebase.encoders.ValueEncoderContext
+    @NonNull
+    public final ValueEncoderContext add(@NonNull byte[] bArr) throws IOException {
+        zzb();
+        this.zzd.zzc(this.zzc, bArr, this.zzb);
+        return this;
+    }
+}

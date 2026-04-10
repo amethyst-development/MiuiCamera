@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="end"
+    android:orientation="horizontal"
+    android:id="@+id/date_picker_actions"
+    android:paddingRight="@dimen/cyk"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/cyj"
+    android:paddingEnd="@dimen/cyk">
+    <Button
+        android:layout_gravity="center_vertical"
+        android:id="@+id/cancel_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/g0y"
+        style="?attr/mn"/>
+    <Button
+        android:layout_gravity="center_vertical"
+        android:id="@+id/confirm_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/cyi"
+        android:text="@string/g0z"
+        style="?attr/mp"/>
+</LinearLayout>

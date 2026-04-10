@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dar">37dp</dimen>
+    <dimen name="das">22.67dp</dimen>
+    <dimen name="dat">33dp</dimen>
+    <dimen name="dau">14.8dp</dimen>
+</resources>

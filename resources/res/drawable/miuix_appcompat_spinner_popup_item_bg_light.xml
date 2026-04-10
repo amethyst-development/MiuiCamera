@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/miuix_appcompat_spinner_popup_checkable_item_bg_color_light"/>
+    <padding
+        android:left="@dimen/cps"
+        android:top="@dimen/cq1"
+        android:right="@dimen/cpr"
+        android:bottom="@dimen/cq1"/>
+</shape>

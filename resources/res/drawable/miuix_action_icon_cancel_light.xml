@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:symbolDisabledAlpha="@dimen/ctm"
+    app:symbolIconHeight="@dimen/cu0"
+    app:symbolIconSize="@dimen/ctr"
+    app:symbolIconWidth="@dimen/cu1"
+    app:symbolNormalAlpha="@dimen/cto"
+    app:symbolPressedAlpha="@dimen/ctq"
+    app:symbolText="��"
+    app:symbolTintColor="@color/miuix_default_color_action_icon_tint_light"
+    class="miuix.theme.symbol.SymbolDrawable"/>

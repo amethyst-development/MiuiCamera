@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:id="@+id/e75"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layoutDirection="ltr">
+    <ImageView
+        android:id="@+id/audio_zoom_horn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/b8n"
+        android:src="@drawable/ic_vector_config_ai_audio_new_horn"/>
+    <com.android.camera.ui.AudioZoomIndicator
+        android:id="@+id/audio_zoom_indicator_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/b8o"/>
+</LinearLayout>

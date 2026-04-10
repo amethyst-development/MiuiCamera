@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_gravity="top"
+        android:orientation="horizontal"
+        android:id="@+id/mtrl_picker_header"
+        android:paddingLeft="@dimen/cyv"
+        android:paddingRight="@dimen/cyv"
+        android:baselineAligned="false"
+        android:paddingStart="@dimen/cyv"
+        android:paddingEnd="@dimen/cyv"
+        style="?attr/acf">
+        <FrameLayout
+            android:id="@+id/mtrl_picker_header_title_and_selection"
+            android:paddingLeft="@dimen/cz1"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:paddingStart="@dimen/cz1">
+            <include layout="@layout/ekm"/>
+            <include layout="@layout/ekl"/>
+        </FrameLayout>
+        <include layout="@layout/ekn"/>
+    </LinearLayout>
+    <View
+        android:layout_gravity="bottom"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/cyx"
+        style="?attr/ace"/>
+</merge>

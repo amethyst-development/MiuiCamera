@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageButton
+        android:layout_gravity="center_vertical"
+        android:id="@+id/btn_cancel"
+        android:background="@null"
+        android:layout_width="@dimen/bjm"
+        android:layout_height="@dimen/bjm"
+        android:src="@drawable/miuix_action_icon_immersion_close_dark"
+        android:contentDescription="@string/fy5"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+    <TextView
+        android:textSize="@dimen/bjp"
+        android:textColor="@color/mode_edit_sub_title_color"
+        android:layout_gravity="clip_horizontal"
+        android:id="@+id/b23"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fye"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintEnd_toStartOf="@+id/btn_confirm"
+        app:layout_constraintStart_toEndOf="@+id/btn_cancel"
+        app:layout_constraintTop_toTopOf="0"/>
+    <ImageButton
+        android:layout_gravity="center_vertical"
+        android:id="@+id/btn_confirm"
+        android:background="@null"
+        android:layout_width="@dimen/bjm"
+        android:layout_height="@dimen/bjm"
+        android:src="@drawable/miuix_action_icon_immersion_confirm_dark"
+        android:contentDescription="@string/fg5"
+        app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintTop_toTopOf="0"/>
+</merge>

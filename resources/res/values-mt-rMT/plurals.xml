@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Iffukat. Sab wiċċ wieħed</item>
+        <item quantity="few">Iffukat. Sab %d uċuħ</item>
+        <item quantity="many">Iffukat. Sab %d-il wiċċ</item>
+        <item quantity="other">Iffukat. Sab %d wiċċ</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">Ritratti wieħed minn sensiela ta&apos; ritratti</item>
+        <item quantity="few">%d ritratti minn sensiela ta&apos; ritratti</item>
+        <item quantity="many">%d-il ritratt minn sensiela ta&apos; ritratti</item>
+        <item quantity="other">%d ritratt minn sensiela ta&apos; ritratti</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervall: sekonda waħda</item>
+        <item quantity="few">Intervall: %d sekondi</item>
+        <item quantity="many">Intervall: %d-il sekonda</item>
+        <item quantity="other">Intervall: %d sekonda</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Tul: minuta</item>
+        <item quantity="few">Tul: %d minuti</item>
+        <item quantity="many">Tul: %d-il minuta</item>
+        <item quantity="other">Tul: %d minuta</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Ħeffa: %dX</item>
+        <item quantity="few">Ħeffa: %dX</item>
+        <item quantity="many">Ħeffa: %dX</item>
+        <item quantity="other">Ħeffa: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Tul: sekonda</item>
+        <item quantity="few">Tul: %d sekondi</item>
+        <item quantity="many">Tul: %d-il sekonda</item>
+        <item quantity="other">Tul: %d sekonda</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Daħħalt karattru.</item>
+        <item quantity="few">Daħħalt %d karattri.</item>
+        <item quantity="many">Daħħalt %d-il karattru.</item>
+        <item quantity="other">Daħħalt %d karattru.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Daħħal sa karattru.</item>
+        <item quantity="few">Daħħal sa %d karattri.</item>
+        <item quantity="many">Daħħal sa %d-il karattru.</item>
+        <item quantity="other">Daħħal sa %d karattru.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Tista&apos; tqabbad sa kamera waħda mal-istess netwerk</item>
+        <item quantity="few">Tista&apos; tqabbad sa %d kameras mal-istess netwerk</item>
+        <item quantity="many">Tista&apos; tqabbad sa %d-il kamera mal-istess netwerk</item>
+        <item quantity="other">Tista&apos; tqabbad sa %d kamera mal-istess netwerk</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Tista&apos; tqabbad sa monitor wieħed mal-istess netwerk</item>
+        <item quantity="few">Tista&apos; tqabbad sa %d monitors mal-istess netwerk</item>
+        <item quantity="many">Tista&apos; tqabbad sa %d-il monitor mal-istess netwerk</item>
+        <item quantity="other">Tista&apos; tqabbad sa %d monitor mal-istess netwerk</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Tista&apos; toħloq sa kopja waħda kull darba.</item>
+        <item quantity="few">Tista&apos; toħloq sa %d kopji kull darba.</item>
+        <item quantity="many">Tista&apos; toħloq sa %d-il kopja kull darba.</item>
+        <item quantity="other">Tista&apos; toħloq sa %d klonu kull darba.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Ma jistax jaqbad mal-kamera.&lt;br&gt;Din l-applikazzjoni ser tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;. Wara dan, stenna minuta jew tnejn u erġa&apos; pprova.</item>
+        <item quantity="few">Ma jistax jaqbad mal-kamera.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d-il sekonda&lt;/b&gt;&lt;/font&gt;. Wara dan, stenna minuta jew tnejn u erġa&apos; pprova.</item>
+        <item quantity="many">Ma jistax jaqbad mal-kamera.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;. Wara dan, stenna minuta jew tnejn u erġa&apos; pprova.</item>
+        <item quantity="other">Ma jistax jaqbad mal-kamera.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekondi&lt;/b&gt;&lt;/font&gt;. Wara dan, stenna minuta jew tnejn u erġa&apos; pprova.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Dan it-tagħmir issa saħan iżżejjed.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;. Il-progress li sar s&apos;issa kien issejvjat awtomatikament.</item>
+        <item quantity="few">Dan it-tagħmir issa saħan iżżejjed.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d-il sekonda&lt;/b&gt;&lt;/font&gt;. Il-progress li sar s&apos;issa kien issejvjat awtomatikament.</item>
+        <item quantity="many">Dan it-tagħmir issa saħan iżżejjed.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;. Il-progress li sar s&apos;issa kien issejvjat awtomatikament.</item>
+        <item quantity="other">Dan it-tagħmir issa saħan iżżejjed.&lt;br&gt;Din l-applikazzjoni se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekondi&lt;/b&gt;&lt;/font&gt;. Il-progress li sar s&apos;issa kien issejvjat awtomatikament.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Il-verżjoni ta&apos; Kamera li qed tuża mhix kompatibbli mal-mudell tat-tagħmir tiegħek.&lt;br&gt;Dil-app se tingħalaq f&apos;&lt;font color=#FFCE16&gt;&lt;b&gt;sekonda %1$d&lt;/b&gt;&lt;/font&gt;. Neħħi l-aġġornamenti ta&apos; Kamera u erġa&apos; pprova.</item>
+        <item quantity="few">Il-verżjoni ta&apos; Kamera li qed tuża mhix kompatibbli mal-mudell tat-tagħmir tiegħek.&lt;br&gt;Dil-app se tingħalaq f&apos;&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekondi&lt;/b&gt;&lt;/font&gt;. Neħħi l-aġġornamenti ta&apos; Kamera u erġa&apos; pprova.</item>
+        <item quantity="many">Il-verżjoni ta&apos; Kamera li qed tuża mhix kompatibbli mal-mudell tat-tagħmir tiegħek.&lt;br&gt;Dil-app se tingħalaq fi &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d-il sekonda&lt;/b&gt;&lt;/font&gt;. Neħħi l-aġġornamenti ta&apos; Kamera u erġa&apos; pprova.</item>
+        <item quantity="other">Il-verżjoni ta&apos; Kamera li qed tuża mhix kompatibbli mal-mudell tat-tagħmir tiegħek.&lt;br&gt;Dil-app se tingħalaq f&apos;&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;. Neħħi l-aġġornamenti ta&apos; Kamera u erġa&apos; pprova.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">min</item>
+        <item quantity="few">%1$d min</item>
+        <item quantity="many">%1$d-il min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">sek</item>
+        <item quantity="few">%1$d sek</item>
+        <item quantity="many">%1$d-il sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Xgħelt it-timer (sekonda %1$d). Ir-ritratti se jitmexxew għal dan it-tagħmir.</item>
+        <item quantity="few">Xgħelt it-timer (%1$d sekondi). Ir-ritratti se jitmexxew għal dan it-tagħmir.</item>
+        <item quantity="many">Xgħelt it-timer (%1$d-il sekonda). Ir-ritratti se jitmexxew għal dan it-tagħmir.</item>
+        <item quantity="other">Xgħelt it-timer (%1$d sekonda). Ir-ritratti se jitmexxew għal dan it-tagħmir.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Tixtieq tħassar abbozz wieħed?</item>
+        <item quantity="few">Tixtieq tħassar %1$d abbozzi?</item>
+        <item quantity="many">Tixtieq tħassar %1$d-il abbozz?</item>
+        <item quantity="other">Tixtieq tħassar %1$d abbozz?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Żid sa mudell wieħed</item>
+        <item quantity="few">Żid sa %d mudelli</item>
+        <item quantity="many">Żid sa %d-il mudell</item>
+        <item quantity="other">Żid sa %d mudell</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">sek</item>
+        <item quantity="few">%d sek</item>
+        <item quantity="many">%d-il sek</item>
+        <item quantity="other">%d sek</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">Min</item>
+        <item quantity="few">%1$s min</item>
+        <item quantity="many">%1$s-il min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Irreġistra sekonda</item>
+        <item quantity="few">Irreġistra %d sekondi</item>
+        <item quantity="many">Irreġistra %d-il sekonda</item>
+        <item quantity="other">Irreġistra %d sekonda</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Tista&apos; tiġbed il-vidjos bil-ħin iffriżat b&apos;suġġett wieħed biss.</item>
+        <item quantity="few">Tista&apos; tiġbed il-vidjos bil-ħin iffriżat b&apos;%d suġġetti biss.</item>
+        <item quantity="many">Tista&apos; tiġbed il-vidjos bil-ħin iffriżat bi %d-il suġġett biss.</item>
+        <item quantity="other">Tista&apos; tiġbed il-vidjos bil-ħin iffriżat b&apos;%d suġġett biss.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">Ritratt %1$s</item>
+        <item quantity="few">%1$s ritratti</item>
+        <item quantity="many">%1$s-il ritratt</item>
+        <item quantity="other">%1$s( ritratt</item>
+    </plurals>
+</resources>

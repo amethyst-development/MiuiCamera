@@ -1,0 +1,21 @@
+package com.android.camera2.compat.theme.custom.mm.top;
+
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
+public final /* synthetic */ class TopConfigItemUtil$getConfigEquipStreetItemBuilder$1$connected$1 extends kotlin.jvm.internal.k implements lf.l<V3.Z, Boolean> {
+    public static final TopConfigItemUtil$getConfigEquipStreetItemBuilder$1$connected$1 INSTANCE = new TopConfigItemUtil$getConfigEquipStreetItemBuilder$1$connected$1();
+
+    public TopConfigItemUtil$getConfigEquipStreetItemBuilder$1$connected$1() {
+        super(1, V3.Z.class, "isDeviceConnected", "isDeviceConnected()Z", 0);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    /* JADX DEBUG: Method merged with bridge method: invoke(Ljava/lang/Object;)Ljava/lang/Object; */
+    @Override // lf.l
+    public final Boolean invoke(V3.Z p02) {
+        kotlin.jvm.internal.l.f(p02, "p0");
+        return Boolean.valueOf(p02.hf());
+    }
+}

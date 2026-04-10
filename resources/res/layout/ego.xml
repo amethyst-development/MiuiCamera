@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButtonToggleGroup xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ego"
+    android:visibility="gone"
+    android:layout_width="@dimen/cek"
+    android:layout_height="@dimen/ceh"
+    android:contentDescription="@string/fsq"
+    app:checkedButton="@+id/material_clock_period_am_button"
+    app:selectionRequired="true"
+    app:singleSelection="true">
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/material_clock_period_am_button"
+        android:layout_width="wrap_content"
+        android:text="@string/ft4"
+        android:insetTop="8dp"
+        style="?attr/ac7"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/material_clock_period_pm_button"
+        android:layout_width="wrap_content"
+        android:text="@string/ft8"
+        android:insetBottom="8dp"
+        style="?attr/ac7"/>
+</com.google.android.material.button.MaterialButtonToggleGroup>

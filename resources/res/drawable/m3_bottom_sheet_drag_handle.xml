@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <size
+        android:height="@dimen/c97"
+        android:width="@dimen/c98"/>
+    <corners android:radius="2dp"/>
+    <solid android:color="@color/m3_bottom_sheet_drag_handle_color"/>
+</shape>

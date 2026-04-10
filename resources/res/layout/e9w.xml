@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:layout_gravity="bottom"
+    android:orientation="horizontal"
+    android:id="@+id/header_recyclerView_mm"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.android.camera.ui.CombineSlideView
+        android:id="@+id/beauty_slide_combineslideview"
+        android:layout_width="@dimen/dhr"
+        android:layout_height="match_parent"
+        app:isVertical="true"/>
+    <miuix.springback.view.SpringBackLayout
+        android:id="@+id/makeup_item_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:scrollOrientation="0x2"
+        app:scrollableView="@+id/makeup_item_list_mm">
+        <com.android.camera2.compat.theme.custom.mm.beauty.MakeupSelectViewMM
+            android:layout_gravity="center_vertical"
+            android:id="@+id/makeup_item_list_mm"
+            android:clipChildren="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </miuix.springback.view.SpringBackLayout>
+</FrameLayout>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokusirano. %d lice otkriveno</item>
+        <item quantity="few">Fokusirano. %d lica otkrivena</item>
+        <item quantity="other">Fokusirano. %d lica otkriveno</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d fotografija u brzoj fotografiji</item>
+        <item quantity="few">%d fotografije u brzoj fotografiji</item>
+        <item quantity="other">%d fotografija u brzoj fotografiji</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Interval: %d sekunda</item>
+        <item quantity="few">Interval: %d sekunde</item>
+        <item quantity="other">Interval: %d sekundi</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Trajanje: %d minuta</item>
+        <item quantity="few">Trajanje: %d minute</item>
+        <item quantity="other">Trajanje: %d minuta</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Brzina: %dX</item>
+        <item quantity="few">Brzina: %dX</item>
+        <item quantity="other">Brzina: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Trajanje: %d sekunda</item>
+        <item quantity="few">Trajanje: %d sekunde</item>
+        <item quantity="other">Trajanje: %d sekundi</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Unesen %d karakter.</item>
+        <item quantity="few">Unesena %d karaktera.</item>
+        <item quantity="other">Uneseno %d karaktera.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Unesite do %d karaktera.</item>
+        <item quantity="few">Unesite do %d karaktera.</item>
+        <item quantity="other">Unesite do %d karaktera.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Na istu mrežu možete povezati do %d kamere</item>
+        <item quantity="few">Na istu mrežu možete povezati do %d kamere</item>
+        <item quantity="other">Na istu mrežu možete povezati do %d kamera</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Na istu mrežu možete povezati do %d monitora</item>
+        <item quantity="few">Na istu mrežu možete povezati do %d monitora</item>
+        <item quantity="other">Na istu mrežu možete povezati do %d monitora</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">%d klon može biti kreiran odjednom.</item>
+        <item quantity="few">%d klona mogu biti kreirana odjednom.</item>
+        <item quantity="other">%d klonova mogu biti kreirana odjednom.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Ne mogu se povezati na kameru.&lt;br&gt;Ova aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Nakon toga, pričekajte minutu ili dvije i pokušajte ponovo.</item>
+        <item quantity="few">Ne mogu se povezati na kameru.&lt;br&gt;Ova aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Nakon toga, pričekajte minutu ili dvije i pokušajte ponovo.</item>
+        <item quantity="other">Ne mogu se povezati na kameru.&lt;br&gt;Ova aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Nakon toga, pričekajte minutu ili dvije i pokušajte ponovo.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Ovaj uređaj je sada prevruć.&lt;br&gt;Aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Trenutni rad je automatski sačuvan.</item>
+        <item quantity="few">Ovaj uređaj je sada prevruć.&lt;br&gt;Aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Trenutni rad je automatski sačuvan.</item>
+        <item quantity="other">Ovaj uređaj je sada prevruć.&lt;br&gt;Aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Trenutni rad je automatski sačuvan.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Verzija Kamere koju koristite nije kompatibilna sa modelom vašeg uređaja.&lt;br&gt;Aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Deinstalirajte ažuriranja Kamere i pokušajte ponovo.</item>
+        <item quantity="few">Verzija Kamere koju koristite nije kompatibilna sa modelom vašeg uređaja.&lt;br&gt;Aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Deinstalirajte ažuriranja Kamere i pokušajte ponovo.</item>
+        <item quantity="other">Verzija Kamere koju koristite nije kompatibilna sa modelom vašeg uređaja.&lt;br&gt;Aplikacija će se zatvoriti za &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Deinstalirajte ažuriranja Kamere i pokušajte ponovo.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Premotavanje %d sekundu naprijed</item>
+        <item quantity="few">Premotavanje %d sekunde naprijed</item>
+        <item quantity="other">Premotavanje %d sekundi naprijed</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Premotavanje %d sekundu nazad</item>
+        <item quantity="few">Premotavanje %d sekunde nazad</item>
+        <item quantity="other">Premotavanje %d sekundi nazad</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="few">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="few">%1$d sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Uključen tajmer (%1$d s). Fotografije će biti prebačene na ovaj uređaj.</item>
+        <item quantity="few">Uključen tajmer (%1$d s). Fotografije će biti prebačene na ovaj uređaj.</item>
+        <item quantity="other">Uključen tajmer (%1$d s). Fotografije će biti prebačene na ovaj uređaj.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Obrisati %1$d skicu?</item>
+        <item quantity="few">Obrisati %1$d skice?</item>
+        <item quantity="other">Obrisati %1$d skica?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Dodajte do %d postavke</item>
+        <item quantity="few">Dodajte do %d postavke</item>
+        <item quantity="other">Dodajte do %d postavki</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d novo obavještenje</item>
+        <item quantity="few">%d nova obavještenja</item>
+        <item quantity="other">%d novih obavještenja</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="few">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="few">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Snimi %d sekundu</item>
+        <item quantity="few">Snimi %d sekunde</item>
+        <item quantity="other">Snimi %d sekundi</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Možete snimati zaleđene videozapise samo sa %d subjektom.</item>
+        <item quantity="few">Možete snimati zaleđene videozapise samo sa %d subjekta.</item>
+        <item quantity="other">Možete snimati zaleđene videozapise samo sa %d subjekata.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s fotografija</item>
+        <item quantity="few">%1$s fotografije</item>
+        <item quantity="other">%1$s fotografija</item>
+    </plurals>
+</resources>

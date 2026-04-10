@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.ToggleSwitch xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/b98"
+    android:layout_marginTop="@dimen/b99"
+    app:backgroundColor="#33000000"
+    app:backgroundStrokeColor="#66ffffff"
+    app:backgroundStrokeWidth="@dimen/b97"
+    app:checked="false"
+    app:textOff="@string/gp1"
+    app:textOffColor="#b3ffffff"
+    app:textOn="@string/gp2"
+    app:textOnColor="#ffffff"
+    app:textSize="@dimen/b9_"
+    app:thumbColor="#00a8ff"
+    app:thumbPadding="@dimen/b9a"/>

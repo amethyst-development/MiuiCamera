@@ -1,0 +1,31 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+import com.google.errorprone.annotations.CanIgnoreReturnValue;
+import java.util.Collection;
+import java.util.List;
+import java.util.Map;
+import javax.annotation.CheckForNull;
+
+/* JADX INFO: loaded from: classes3.dex */
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+public interface ListMultimap<K, V> extends Multimap<K, V> {
+    Map<K, Collection<V>> asMap();
+
+    boolean equals(@CheckForNull Object obj);
+
+    /* JADX DEBUG: Method merged with bridge method: get(Ljava/lang/Object;)Ljava/util/Collection; */
+    @Override // 
+    List<V> get(@ParametricNullness K k10);
+
+    /* JADX DEBUG: Method merged with bridge method: removeAll(Ljava/lang/Object;)Ljava/util/Collection; */
+    @Override // 
+    @CanIgnoreReturnValue
+    List<V> removeAll(@CheckForNull Object obj);
+
+    /* JADX DEBUG: Method merged with bridge method: replaceValues(Ljava/lang/Object;Ljava/lang/Iterable;)Ljava/util/Collection; */
+    @Override // 
+    @CanIgnoreReturnValue
+    List<V> replaceValues(@ParametricNullness K k10, Iterable<? extends V> iterable);
+}

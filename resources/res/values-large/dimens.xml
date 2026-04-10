@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b7n">440dp</dimen>
+    <dimen name="b7u">55%</dimen>
+    <dimen name="b7v">80%</dimen>
+</resources>

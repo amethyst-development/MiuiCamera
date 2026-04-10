@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingBottom="@dimen/ckd"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/ckf"
+        android:textColor="@color/vv_dialog_message_color"
+        android:id="@+id/tv_wizard_no_wifi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fn7"
+        android:layout_centerHorizontal="true"
+        android:paddingStart="@dimen/ckg"
+        android:paddingEnd="@dimen/ckg"/>
+</RelativeLayout>

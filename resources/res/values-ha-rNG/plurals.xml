@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Ya ƙura ido. Ya gano fuska %d</item>
+        <item quantity="other">Ya ƙura ido. Ya gano fuskoki %d</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">Hoto %d a cikin batsewa</item>
+        <item quantity="other">Hotuna %d a cikin batsewa</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Tsakanin: sakan %d</item>
+        <item quantity="other">Tsakanin: sakan %d</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Tsawon lokaci: minti %d</item>
+        <item quantity="other">Tsawon lokaci: mintuna %d</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Sauri: %dX</item>
+        <item quantity="other">Sauri: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Tsawon lokacin: sakan %d</item>
+        <item quantity="other">Tsawon lokacin: sakan %d</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">An sa harafi %d.</item>
+        <item quantity="other">An sa haruffa %d.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Sa har zuwa harafi %d</item>
+        <item quantity="other">Sa har zuwa haruffa %d</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Kana iya hada kyamara har zuwa %d akan hanyar sadarwa dayan</item>
+        <item quantity="other">Kana iya hada kyamarori har zuwa %d akan hanyar sadarwa dayan</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Kana iya hada monita har zuwa %d akan hanyar sadarwa dayan</item>
+        <item quantity="other">Kana iya hada monita har zuwa %d akan hanyar sadarwa dayan</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Kana iya kirkirar yaduwa har zuwa %d a lokaci daya.</item>
+        <item quantity="other">Kana iya kirkirar yaduwa har zuwa %d a lokaci guda.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Bai iya hadawa da kyamara.&lt;br&gt;wannan manhaja zai rufe cikin &lt;font color=#FFCE16&gt;&lt;b&gt; sakan %1$d&lt;/b&gt;&lt;/font&gt;. Bayan wanan, dakata minti daya ko biyu sai ka sake gwadawa.</item>
+        <item quantity="other">Bai iya hadawa da kyamara.&lt;br&gt;wannan manhaja zai rufe cikin &lt;font color=#FFCE16&gt;&lt;b&gt; sakan %1$d&lt;/b&gt;&lt;/font&gt;. Bayan wanan, dakata minti daya ko biyu sai ka sake gwadawa.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Na&apos;urar ta yi zafi sosai a yanzu.&lt;br&gt;Wannan manhaja zai kulle da kansa cikin &lt;font color=#FFCE16&gt;&lt;b&gt; sakan %1$d&lt;/b&gt;&lt;/font&gt;. Aikin zai adana da kansa.</item>
+        <item quantity="other">Na&apos;urar ta yi zafi sosai a yanzu.&lt;br&gt;Wannan manhaja zai kulle da kansa cikin &lt;font color=#FFCE16&gt;&lt;b&gt; sakan %1$d&lt;/b&gt;&lt;/font&gt;. Aikin zai adana da kansa.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Sigar kyamarar da kuke amfani da ita ba ta dace da samfurin na&apos;urar ku ba.&lt;br&gt; Manhajar za ta rufe cikin sak &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d &lt;/b&gt;&lt;/font&gt;. Cire sabuntawar kamara kuma a sake gwadawa.</item>
+        <item quantity="other">Sigar kyamarar da kuke amfani da ita ba ta dace da samfurin na&apos;urar ku ba.&lt;br&gt; Manhajar za ta rufe cikin sak &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d &lt;/b&gt;&lt;/font&gt;. Cire sabuntawar kamara kuma a sake gwadawa.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">mintuna %1$d</item>
+        <item quantity="other">mintuna %1$d</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">sak %1$d</item>
+        <item quantity="other">sak %1$d</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">An kunna Ƙirga lokaci (%1$d sec). Za a aika hotuna zuwa wannan na&apos;urar.</item>
+        <item quantity="other">An kunna Ƙirga lokaci (%1$d sec). Za a aika hotuna zuwa wannan na&apos;urar.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">A share daftari %1$d?</item>
+        <item quantity="other">A share daftari %1$d?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Kara setin farko har zuwa %d</item>
+        <item quantity="other">Kara setin farko har zuwa %d</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">minti %1$s</item>
+        <item quantity="other">mintuna %1$s</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Yi rikodin sakan %d</item>
+        <item quantity="other">Yi rikodin sakan %d</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Kana iya daukar Bidiyon loacin daskarewa kadai da abu %d.</item>
+        <item quantity="other">Kana iya daukar Bidiyon loacin daskarewa kadai da abubuwa %d.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">Hoto %1$s</item>
+        <item quantity="other">Hotuna %1$s</item>
+    </plurals>
+</resources>

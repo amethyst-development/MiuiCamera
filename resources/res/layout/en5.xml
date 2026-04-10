@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.TopAlertSlideSwitchButton xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dku"
+    android:layout_marginTop="@dimen/b99"
+    app:childMargin="@dimen/dkq"
+    app:indicatorColor="#ffffff"
+    app:isTextView="true"
+    app:textSize="@dimen/dkw"/>

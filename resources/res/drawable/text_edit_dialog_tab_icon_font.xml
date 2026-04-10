@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="@dimen/dkn"
+    android:width="@dimen/dko"
+    android:viewportWidth="21"
+    android:viewportHeight="20">
+    <path
+        android:fillColor="@color/mark_text_edit_dialog_tab_color_selector"
+        android:pathData="M3.5,4.5H9.75V17.5H11.25V4.5H17.5V3H3.5V4.5Z"/>
+</vector>

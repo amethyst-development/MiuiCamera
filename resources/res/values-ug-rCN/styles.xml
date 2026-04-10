@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="hl0" parent="@style/hhb">
+        <item name="android:textAppearance">@style/h6x</item>
+        <item name="android:textColor">?attr/xn</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:fontFamily">@string/fxs</item>
+        <item name="android:breakStrategy">2</item>
+    </style>
+</resources>

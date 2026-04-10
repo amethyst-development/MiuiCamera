@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cyl">4dp</dimen>
+    <dimen name="cyn">18dp</dimen>
+    <dimen name="cyo">40dp</dimen>
+    <dimen name="cyp">2dp</dimen>
+    <dimen name="cyr">2dp</dimen>
+    <dimen name="cys">40dp</dimen>
+    <dimen name="cyt">40dp</dimen>
+    <dimen name="cz6">4dp</dimen>
+</resources>

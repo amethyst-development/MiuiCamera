@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.nestedheader.widget.NestedScrollingLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:scrollableView="@+id/vv_work_space_list">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/vv_workspace_empty_view"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/dxg"
+        android:contentDescription="@string/fp2">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_workspace_empty"
+            android:importantForAccessibility="no"/>
+        <TextView
+            android:textSize="15.27sp"
+            android:textColor="@color/white_alpha_40"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dxm"
+            android:text="@string/fp2"
+            android:importantForAccessibility="no"/>
+    </LinearLayout>
+    <miuix.recyclerview.widget.RecyclerView
+        android:id="@+id/vv_work_space_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</miuix.nestedheader.widget.NestedScrollingLayout>

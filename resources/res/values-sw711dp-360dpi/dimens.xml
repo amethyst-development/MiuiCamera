@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bac">70.5dp</dimen>
+    <dimen name="bbx">24dp</dimen>
+    <dimen name="bc2">174.667dp</dimen>
+    <dimen name="bc3">116.444dp</dimen>
+    <dimen name="bce">4.444dp</dimen>
+    <dimen name="bi2">20dp</dimen>
+    <dimen name="bi3">16dp</dimen>
+    <dimen name="bts">13.87dp</dimen>
+    <dimen name="btt">20.8dp</dimen>
+    <dimen name="btu">146.6dp</dimen>
+    <dimen name="btv">90.3dp</dimen>
+    <dimen name="btw">85.8dp</dimen>
+    <dimen name="ccl">27.64dp</dimen>
+    <dimen name="cuh">58.22dp</dimen>
+    <dimen name="cur">92dp</dimen>
+    <dimen name="cux">16.7sp</dimen>
+    <dimen name="cuy">16.7dp</dimen>
+    <dimen name="cv1">34.05dp</dimen>
+    <dimen name="cvf">15.3sp</dimen>
+    <dimen name="d3z">0dp</dimen>
+    <dimen name="d40">0dp</dimen>
+    <dimen name="dc4">13.4545dp</dimen>
+    <dimen name="dwn">78dp</dimen>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/extend_time_watermark_2"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/bto"
+        android:textColor="#ffffff"
+        android:id="@+id/extend_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:fontFamily="mitype-heavy"
+        android:textAlignment="center"/>
+    <TextView
+        android:textSize="@dimen/btr"
+        android:textColor="#ffffff"
+        android:id="@+id/extend_week"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:fontFamily="mipro-light"
+        android:letterSpacing="0.1"/>
+    <TextView
+        android:textSize="@dimen/btq"
+        android:textColor="#99ffffff"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/btp"
+        android:text="@string/fkk"
+        android:importantForAccessibility="no"
+        android:fontFamily="mipro-light"
+        android:letterSpacing="0.4"/>
+</LinearLayout>

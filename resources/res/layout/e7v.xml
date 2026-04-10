@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:focusable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false">
+    <com.android.camera.ui.WatermarkItemView
+        android:id="@+id/show_westcoast_item1"
+        android:paddingTop="20dp"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:contentDescription="@string/gcl"
+        app:item_checked="true"
+        app:src_compat="@drawable/ic_west_coast_princess"
+        app:text="@string/gcl"
+        app:text_color="@color/white"
+        app:text_size="@dimen/dk9"/>
+    <com.android.camera.ui.WatermarkItemView
+        android:id="@+id/show_westcoast_item2"
+        android:paddingTop="20dp"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:contentDescription="@string/gcm"
+        app:item_checked="false"
+        app:src_compat="@drawable/ic_west_coast_queen"
+        app:text="@string/gcm"
+        app:text_color="@color/text_normal"
+        app:text_size="@dimen/dk9"/>
+</LinearLayout>

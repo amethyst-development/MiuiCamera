@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.NormalRoundView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:background="@drawable/makeup_item_bg"
+    android:focusable="false"
+    android:layout_width="@dimen/bcn"
+    android:layout_height="@dimen/bcn"
+    app:radius="@dimen/bqw">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/container_wrapper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.android.camera.ui.CircleImageView
+            android:id="@+id/skincolor_item_icon"
+            android:layout_width="@dimen/bcl"
+            android:layout_height="@dimen/bcl"
+            android:scaleType="center"
+            app:innerRadius="9.63dp"/>
+        <com.android.camera.ui.ScrollTextview
+            android:textSize="@dimen/bv4"
+            android:textColor="@color/beautycamera_beauty_advanced_item_text_normal"
+            android:ellipsize="marquee"
+            android:gravity="center_horizontal"
+            android:id="@+id/skincolor_item_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/bct"
+            android:singleLine="true"
+            android:includeFontPadding="false"
+            android:marqueeRepeatLimit="marquee_forever"/>
+    </LinearLayout>
+    <ImageView
+        android:id="@+id/skincolor_item_selected_indicator"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/effect_filter_item_selector"
+        android:contentDescription="@null"/>
+</com.android.camera.ui.NormalRoundView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.visual.check.VisualCheckBox xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/border_location_box"
+    android:focusable="true"
+    android:clickable="true"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="@dimen/dya"
+    android:layout_height="@dimen/dya">
+    <miuix.visual.check.BorderLayout
+        android:gravity="center"
+        android:focusable="false"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/dya"
+        android:layout_height="@dimen/dya"
+        app:checkedBackGround="@drawable/preference_wm_visual_check_border">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:background="@drawable/bg_watermark_border_location_item"
+            android:layout_width="@dimen/dyq"
+            android:layout_height="@dimen/dyq">
+            <ImageView
+                android:id="@+id/border_location_item_image"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:layout_constraintBottom_toBottomOf="0"
+                app:layout_constraintEnd_toEndOf="0"
+                app:layout_constraintStart_toStartOf="0"
+                app:layout_constraintTop_toTopOf="0"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </miuix.visual.check.BorderLayout>
+</miuix.visual.check.VisualCheckBox>

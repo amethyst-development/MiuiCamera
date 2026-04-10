@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokuslandı. %d üz aşkarlandı</item>
+        <item quantity="other">Fokuslandı. %d üz aşkarlandı</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">ardıcıl çəkilişdə %d şəkil</item>
+        <item quantity="other">ardıcıl çəkilişdə %d şəkil</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">İnterval: %d saniyə</item>
+        <item quantity="other">İnterval: %d saniyə</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Müddət: %d dəqiqə</item>
+        <item quantity="other">Müddət: %d dəqiqə</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Sürət: %dX</item>
+        <item quantity="other">Sürət: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Müddət: %d saniyə</item>
+        <item quantity="other">Müddət: %d saniyə</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d simvol daxil edildi.</item>
+        <item quantity="other">%d simvol daxil edildi.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">%d simvola qədər daxil edin.</item>
+        <item quantity="other">%d simvola qədər daxil edin.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Siz eyni şəbəkəyə %d-dək kamera qoşa bilərsiniz</item>
+        <item quantity="other">Siz eyni şəbəkəyə %d-dək kamera qoşa bilərsiniz</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Siz eyni şəbəkəyə %d-dək monitor qoşa bilərsiniz</item>
+        <item quantity="other">Siz eyni şəbəkəyə %d-dək monitor qoşa bilərsiniz</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Bir dəfədə %d klona qədər yarada bilərsiniz.</item>
+        <item quantity="other">Bir dəfədə %d klona qədər yarada bilərsiniz.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Kameraya qoşula bilmir.&lt;br&gt;Bu tətbiq &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d san ərzində bağlanacaq&lt;/b&gt;&lt;/font&gt;. Bundan sonra bir-iki dəqiqə gözləyin və yenidən cəhd edin.</item>
+        <item quantity="other">Kameraya qoşula bilmir.&lt;br&gt;Bu tətbiq &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d san ərzində bağlanacaq&lt;/b&gt;&lt;/font&gt;. Bundan sonra bir-iki dəqiqə gözləyin və yenidən cəhd edin.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Cihaz indi çox istidir.&lt;br&gt;Tətbiq &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d san ərizndə bağlanacaq&lt;/b&gt;&lt;/font&gt;. Cari tərəqqi avtomatik olaraq qeyd edildi.</item>
+        <item quantity="other">Cihaz indi çox istidir.&lt;br&gt;Tətbiq &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d san ərizndə bağlanacaq&lt;/b&gt;&lt;/font&gt;. Cari tərəqqi avtomatik olaraq qeyd edildi.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">İstifadə etdiyiniz Kamera versiyası cihazınızın modelinə uyğun deyil.&lt;br&gt;Tətbiq &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d san ərzində bağlanacaq&lt;/b&gt;&lt;/font&gt;. Kamera yeniləmələrini silin və yenidən cəhd edin.</item>
+        <item quantity="other">İstifadə etdiyiniz Kamera versiyası cihazınızın modelinə uyğun deyil.&lt;br&gt;Tətbiq &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d san ərzində bağlanacaq&lt;/b&gt;&lt;/font&gt;. Kamera yeniləmələrini silin və yenidən cəhd edin.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d dəq</item>
+        <item quantity="other">%1$d dəq</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d san</item>
+        <item quantity="other">%1$d san</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Taymer (%1$d san) açıldı. Şəkillər bu cihaza köçürüləcək.</item>
+        <item quantity="other">Taymer (%1$d san) açıldı. Şəkillər bu cihaza köçürüləcək.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d qaralama silinsin?</item>
+        <item quantity="other">%1$d qaralama silinsin?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">%d qədər ön tənzimləmə əlavə edin</item>
+        <item quantity="other">%d qədər ön tənzimləmə əlavə edin</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s dəq</item>
+        <item quantity="other">%1$s dəq</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%dsaniyə yaz</item>
+        <item quantity="other">%dsaniyə yaz</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Zaman dondurma videolarını yalnız%dmövzu ilə çəkə bilərsiniz</item>
+        <item quantity="other">Vaxt dondurma videolarını yalnız %d mövzu ilə çəkə bilərsiniz.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s şəkil</item>
+        <item quantity="other">%1$s şəkil</item>
+    </plurals>
+</resources>

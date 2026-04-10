@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b8m">15sp</dimen>
+    <dimen name="b_e">1.6dp</dimen>
+    <dimen name="bc2">112.286dp</dimen>
+    <dimen name="bc3">68.947dp</dimen>
+    <dimen name="bce">2.857dp</dimen>
+    <dimen name="bi2">12.857dp</dimen>
+    <dimen name="bi3">10.286dp</dimen>
+    <dimen name="btw">45.68dp</dimen>
+    <dimen name="c0a">60.18dp</dimen>
+    <dimen name="d_4">135dp</dimen>
+    <dimen name="drt">25.14dp</dimen>
+    <dimen name="e0u">14.48dp</dimen>
+    <dimen name="e0w">15dp</dimen>
+    <dimen name="e1g">3.81dp</dimen>
+</resources>

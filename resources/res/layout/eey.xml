@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/zoom_ring_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.android.camera.fragment.zoomring.ZoomRingView
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/zoom_ring_view"
+        android:clipChildren="false"
+        android:layout_width="@dimen/e1t"
+        android:layout_height="@dimen/e1l"/>
+    <ImageView
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/selected_item_indicator"
+        android:layout_width="@dimen/e1n"
+        android:layout_height="@dimen/e1n"
+        android:layout_marginBottom="@dimen/e1m"
+        android:contentDescription="@null"/>
+</FrameLayout>

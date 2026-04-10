@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokuseeritud. %d nägu tuvastatud</item>
+        <item quantity="other">Fokuseeritud. %d nägu tuvastatud</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d foto sarivõttes</item>
+        <item quantity="other">%d fotot sarivõttes</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervall: %d sekund</item>
+        <item quantity="other">Intervall: %d sekundit</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Kestus: %d minut</item>
+        <item quantity="other">Kestus: %d minutit</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Kiirus: %dX</item>
+        <item quantity="other">Kiirus: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Kestvus: %d sekund</item>
+        <item quantity="other">Kestvus: %d sekundit</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Sisestatud %d tähemärk.</item>
+        <item quantity="other">Sisestatud %d tähemärki.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Sisestage kuni %d tähemärk.</item>
+        <item quantity="other">Sisestage kuni %d tähemärki.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Saad samasse võrku ühendada kuni %d kaamerat</item>
+        <item quantity="other">Saad samasse võrku ühendada kuni %d kaamerat</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Saad samasse võrku ühendada kuni %d monitori</item>
+        <item quantity="other">Saad samasse võrku ühendada kuni %d monitori</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Korraga saad luua kuni %d klooni.</item>
+        <item quantity="other">Korraga saad luua kuni %d klooni.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Kaameraga ei saa ühendust luua.&lt;br&gt;See rakendus suletakse &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekundi&lt;/b&gt;&lt;/font&gt;pärast. Pärast seda oodake minut või kaks ja proovige uuesti.</item>
+        <item quantity="other">Kaameraga ei saa ühendust luua.&lt;br&gt;See rakendus suletakse &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekundi&lt;/b&gt;&lt;/font&gt;pärast. Pärast seda oodake minut või kaks ja proovige uuesti.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">See seade on praegu liiga kuum.&lt;br&gt;See rakendus suletakse &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekundi&lt;/b&gt;&lt;/font&gt;pärast. Praegune edenemine salvestati automaatselt.</item>
+        <item quantity="other">See seade on praegu liiga kuum.&lt;br&gt;See rakendus suletakse &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekundi&lt;/b&gt;&lt;/font&gt;pärast. Praegune edenemine salvestati automaatselt.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Sinu kasutatava Kaamera versioon ei ühildu sinu seadme mudeliga.&lt;br&gt;Rakendus sulgub &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekundi&lt;/b&gt;&lt;/font&gt; pärast. Eemalda Kaamera uuendused ja proovi uuesti.</item>
+        <item quantity="other">Sinu kasutatava Kaamera versioon ei ühildu sinu seadme mudeliga.&lt;br&gt;Rakendus sulgub &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekundi&lt;/b&gt;&lt;/font&gt; pärast. Eemalda Kaamera uuendused ja proovi uuesti.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Sisselülitatud taimer (%1$d sek). Fotod edastatakse sellesse seadmesse.</item>
+        <item quantity="other">Sisselülitatud taimer (%1$d sek). Fotod edastatakse sellesse seadmesse.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Kustuta %1$d visand?</item>
+        <item quantity="other">Kustuta %1$d visandit?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Lisa kuni %d eelseadistus</item>
+        <item quantity="other">Lisa kuni %d eelseadistust</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Lindista %d sekund</item>
+        <item quantity="other">Lindista %d sekundit</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Ajakülmutusega videoid saad salvestada ainult %d objektiga.</item>
+        <item quantity="other">Ajakülmutusega videoid saad salvestada ainult %d objektiga.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s fotot</item>
+    </plurals>
+</resources>

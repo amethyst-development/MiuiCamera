@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bd_">10.9dp</dimen>
+    <dimen name="bdc">27.63dp</dimen>
+    <dimen name="cc6">40dp</dimen>
+    <dimen name="cc7">36.36dp</dimen>
+    <dimen name="cc9">36.36dp</dimen>
+    <dimen name="d3n">0dp</dimen>
+    <dimen name="d4w">0dp</dimen>
+    <dimen name="db8">215.27dp</dimen>
+    <dimen name="dt3">64.73dp</dimen>
+</resources>

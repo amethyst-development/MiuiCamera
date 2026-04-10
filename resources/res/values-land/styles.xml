@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="hkv" parent="@style/h3e">
+        <item name="axi">center</item>
+        <item name="axv">fixed</item>
+    </style>
+    <style name="hr8" parent="@style/hjw">
+        <item name="android:textAppearance">?attr/ayw</item>
+        <item name="android:textColor">?attr/sd</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:layout_gravity">0x800033</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:maxLines">@integer/e4s</item>
+    </style>
+    <style name="hra" parent="@style/h40">
+        <item name="android:layout_gravity">0x800053</item>
+    </style>
+</resources>

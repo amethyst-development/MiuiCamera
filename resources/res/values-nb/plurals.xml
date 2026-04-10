@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokusert. %d av ansiktet er gjenkjent</item>
+        <item quantity="other">Fokusert. %d av ansiktene er gjenkjent</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d bilde i et burst shot</item>
+        <item quantity="other">%d bilder i et burst shot</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervall: %d sekund</item>
+        <item quantity="other">Intervall: %d sekunder</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Varighet: %d minutt</item>
+        <item quantity="other">Varighet: %d minutter</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Hastighet: %dX</item>
+        <item quantity="other">Hastighet: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Varighet: %d sekund</item>
+        <item quantity="other">Varighet: %d sekunder</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Anga %d tegn.</item>
+        <item quantity="other">Anga %d tegn.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Angi opptil %d tegn.</item>
+        <item quantity="other">Angi opptil %d tegn.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Du kan koble opptil %d kamera til samme nettverk.</item>
+        <item quantity="other">Du kan koble opptil %d kameraer til samme nettverk.</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Du kan koble opptil %d monitor til samme nettverk.</item>
+        <item quantity="other">Du kan koble opptil %d monitorer til samme nettverk.</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Du kan lage opptil %d klone om gangen.</item>
+        <item quantity="other">Du kan lage opptil %d kloner om gangen.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Kan ikke koble til kameraet.&lt;br&gt;Denne appen lukkes om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Vent ett minutt eller to etter dette og prøv igjen.</item>
+        <item quantity="other">Kan ikke koble til kameraet.&lt;br&gt;Denne appen lukkes om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Vent ett minutt eller to etter dette og prøv igjen.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Enheten er for varm nå.&lt;br&gt;Denne appen lukkes om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Nåværende fremdrift ble lagret automatisk.</item>
+        <item quantity="other">Enheten er for varm nå.&lt;br&gt;Denne appen lukkes om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Nåværende fremdrift ble lagret automatisk.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Kameraversjonen du bruker, er ikke kompatibel med enhetsmodellen.&lt;br&gt;Appen lukkes om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Avinstaller kameraoppdateringer og prøv igjen.</item>
+        <item quantity="other">Kameraversjonen du bruker, er ikke kompatibel med enhetsmodellen.&lt;br&gt;Appen lukkes om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Avinstaller kameraoppdateringer og prøv igjen.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Spol %d sekund fremover</item>
+        <item quantity="other">Spol %d sekunder fremover</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Spol %d sekund bakover</item>
+        <item quantity="other">Spol %d sekunder bakover</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Aktiverte tidtaker (%1$d sek). Bilder overføres til denne enheten.</item>
+        <item quantity="other">Aktiverte tidtaker (%1$d sek). Bilder overføres til denne enheten.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Slette %1$d utkast?</item>
+        <item quantity="other">Slette %1$d utkast?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Legg til opptil %d forhåndsinnstilling</item>
+        <item quantity="other">Legg til opptil %d forhåndsinnstillinger</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Spill inn %d sekund</item>
+        <item quantity="other">Spill inn %d sekunder</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Du kan bare ta opp tidsfrysingsvideoer med %d motiv.</item>
+        <item quantity="other">Du kan bare ta opp tidsfrysingsvideoer med %d motiver.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s bilde</item>
+        <item quantity="other">%1$s bilder</item>
+    </plurals>
+</resources>

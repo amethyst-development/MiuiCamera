@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b9q">20dp</dimen>
+    <dimen name="b9y">100dp</dimen>
+    <dimen name="bbv">16.64dp</dimen>
+    <dimen name="bdr">29.45dp</dimen>
+    <dimen name="bm8">360dp</dimen>
+    <dimen name="cv1">68dp</dimen>
+    <dimen name="cxe">7.454dp</dimen>
+    <dimen name="cxf">4.91dp</dimen>
+    <dimen name="cxg">1.82dp</dimen>
+    <dimen name="d3o">60dp</dimen>
+    <dimen name="d3p">20dp</dimen>
+    <dimen name="d3q">40dp</dimen>
+    <dimen name="d3r">80dp</dimen>
+    <dimen name="d3x">182.32dp</dimen>
+    <dimen name="d3z">20.2dp</dimen>
+    <dimen name="d41">111.05dp</dimen>
+    <dimen name="d6i">0dp</dimen>
+</resources>

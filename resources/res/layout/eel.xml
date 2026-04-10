@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/camera_widget_red_capture_layout"
+    android:background="@drawable/bg_widget_camera_lens"
+    android:padding="@dimen/e0w"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:contentDescription="@string/gxr">
+    <ImageView
+        android:id="@+id/camera_red_capture_widget_icon_1"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:contentDescription="@string/g51"
+        android:layout_marginEnd="@dimen/e0w"/>
+    <ImageView
+        android:id="@+id/camera_red_capture_widget_icon_2"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:contentDescription="@string/fsi"/>
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="bottom|center_horizontal"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/bc0">
+    <com.android.camera.ui.TopAlertSlideSwitchButton
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/beauty_mode_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dku"
+        android:layout_marginBottom="@dimen/bc1"
+        app:childMargin="@dimen/dkq"
+        app:indicatorColor="#ffffff"
+        app:isTextView="true"
+        app:textMaxWidth="@dimen/di0"
+        app:textSize="@dimen/dkw"/>
+    <View
+        android:id="@+id/focus_area_cl"
+        android:background="@color/transparent"
+        android:layout_width="@dimen/di0"
+        android:layout_height="@dimen/bc0"/>
+    <View
+        android:id="@+id/focus_area_or"
+        android:background="@color/transparent"
+        android:layout_width="@dimen/di0"
+        android:layout_height="@dimen/bc0"
+        android:layout_marginStart="@dimen/di0"/>
+</FrameLayout>

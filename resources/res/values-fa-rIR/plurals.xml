@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">فوکوس شد. %d چهره شناسایی شد</item>
+        <item quantity="other">فوکوس شد. %d چهره شناسایی شد</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d عکس در یک عکس پشت‌ سر‌ هم</item>
+        <item quantity="other">%d عکس در یک عکس پشت‌ سر‌ هم</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">بازه: %d ثانیه</item>
+        <item quantity="other">بازه: %d ثانیه</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">مدت: %d دقیقه</item>
+        <item quantity="other">مدت: %d دقیقه</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">سرعت: %dX</item>
+        <item quantity="other">سرعت: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">مدت زمان: %d ثانیه</item>
+        <item quantity="other">مدت زمان: %d ثانیه</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d نویسه وارد شد.</item>
+        <item quantity="other">%d نویسه وارد شد.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">حداکثر %d نویسه وارد کنید.</item>
+        <item quantity="other">حداکثر %d نویسه وارد کنید.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">شما می‌توانید تا %d دوربین را به یک شبکه متصل کنید</item>
+        <item quantity="other">شما می‌توانید تا %d دوربین را به یک شبکه متصل کنید</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">شما می‌توانید تا %d نمایشگر را به یک شبکه متصل کنید</item>
+        <item quantity="other">شما می‌توانید تا %d نمایشگر را به یک شبکه متصل کنید</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">شما هر بار می‌توانید تا %d همتا ایجاد کنید.</item>
+        <item quantity="other">شما هر بار می‌توانید تا %d همتا ایجاد کنید.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">به دوربین متصل نمی‌شود.&lt;br&gt;این برنامه تا &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانیه&lt;/b&gt;&lt;/font&gt; دیگر بسته خواهد شد. پس از آن، چند دقیقه صبر کرده و سپس دوباره تلاش کنید.</item>
+        <item quantity="other">به دوربین متصل نمی‌شود.&lt;br&gt;این برنامه تا &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانیه&lt;/b&gt;&lt;/font&gt; دیگر بسته خواهد شد. پس از آن، چند دقیقه صبر کرده و سپس دوباره تلاش کنید.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">این دستگاه بسیار داغ شده است.&lt;br&gt;برنامه تا &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانیه&lt;/b&gt;&lt;/font&gt; دیگر بسته خواهد شد. فرایند کنونی به صورت خودکار ذخیره شده است.</item>
+        <item quantity="other">این دستگاه بسیار داغ شده است.&lt;br&gt;برنامه تا &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانیه&lt;/b&gt;&lt;/font&gt; دیگر بسته خواهد شد. فرایند کنونی به صورت خودکار ذخیره شده است.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">نسخه دوربینی که در حال استفاده هستید با مدل دستگاه شما سازگار نیست.&lt;br&gt;برنامه تا &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانیه&lt;/b&gt;&lt;/font&gt; دیگر بسته خواهد شد. به‌روزرسانی‌های دوربین را حذف کرده و دوباره تلاش کنید.</item>
+        <item quantity="other">نسخه دوربینی که در حال استفاده هستید با مدل دستگاه شما سازگار نیست.&lt;br&gt;برنامه تا &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانیه&lt;/b&gt;&lt;/font&gt; دیگر بسته خواهد شد. به‌روزرسانی‌های دوربین را حذف کرده و دوباره تلاش کنید.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d دقیقه</item>
+        <item quantity="other">%1$d دقیقه</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d ثانیه</item>
+        <item quantity="other">%1$d ثانیه</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">زمان‌سنج روشن شد (%1$d ثانیه). عکس‌ها به این دستگاه منتقل خواهند شد.</item>
+        <item quantity="other">زمان‌سنج روشن شد (%1$d ثانیه). عکس‌ها به این دستگاه منتقل خواهند شد.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d پیشنویس حذف شود؟</item>
+        <item quantity="other">%1$d پیشنویس حذف شوند؟</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">تا %d پیش‌تنظیم بیافزایید</item>
+        <item quantity="other">تا %d پیش‌تنظیم بیافزایید</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d ث</item>
+        <item quantity="other">%d ث</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s دقیقه</item>
+        <item quantity="other">%1$s دقیقه</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">ضبط %d ثانیه</item>
+        <item quantity="other">ضبط %d ثانیه</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">ویدئوهای بی‌حرکت کردن زمان را فقط می‌توانید برای %d سوژه به‌کار برید</item>
+        <item quantity="other">تا %d سوژه می‌توانید برای ضبط ویدئوهای بی‌حرکت کردن زمان استفاده کنید</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s عکس</item>
+        <item quantity="other">%1$s عکس</item>
+    </plurals>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_width="@dimen/dt_"
+        android:layout_height="@dimen/dt9"
+        android:layout_marginStart="@dimen/dv7">
+        <CheckBox
+            android:id="@+id/vp_dialog_checkbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"/>
+        <com.android.camera.ui.ScrollTextview
+            android:textSize="@dimen/bnr"
+            android:textColor="@color/vv_dialog_message_color"
+            android:ellipsize="marquee"
+            android:gravity="center_vertical"
+            android:id="@+id/vp_dialog_checkbox_message"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:singleLine="true"
+            android:layout_marginStart="@dimen/dv8"
+            android:layout_marginEnd="@dimen/dv6"/>
+    </LinearLayout>
+</FrameLayout>

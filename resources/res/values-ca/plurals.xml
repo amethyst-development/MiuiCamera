@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Enfocat. %d de cara detectada</item>
+        <item quantity="other">Enfocat. %d cares detectada</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d foto mitjançant ràfega</item>
+        <item quantity="other">%d fotos mitjançant ràfega</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Interval: %d segon</item>
+        <item quantity="other">Interval: %d segons</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Durada: %d minut</item>
+        <item quantity="other">Durada: %d minuts</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Velocitat: %dX</item>
+        <item quantity="other">Velocitat: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Duració: %d segon</item>
+        <item quantity="other">Duració: %d segons</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Heu introduit %d caràcter.</item>
+        <item quantity="other">Heu introduit %d caràcters.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Introduïu fins a %d caràcter.</item>
+        <item quantity="other">Introduïu fins a %d caràcters.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Podeu connectar fins a %d càmera a la mateixa xarxa</item>
+        <item quantity="other">Podeu connectar fins a %d càmeres a la mateixa xarxa</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Podeu connectar fins a %d monitor a la mateixa xarxa</item>
+        <item quantity="other">Podeu connectar fins a %d monitors a la mateixa xarxa</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Pots crear fins %d clon a la vegada.</item>
+        <item quantity="other">Pots crear fins %d clons a la vegada.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">No es pot connectar a la càmera.&lt;br&gt;Aquesta aplicació es tancarà d&apos;aquí a &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segon&lt;/b&gt;&lt;/font&gt;. Després d&apos;això, espereu un minut o dos i proveu-ho de nou.</item>
+        <item quantity="other">No es pot connectar a la càmera.&lt;br&gt;Aquesta aplicació es tancarà d&apos;aquí a &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segons&lt;/b&gt;&lt;/font&gt;. Després d&apos;això, espereu un minut o dos i proveu-ho de nou.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Aquest dispositiu està massa calent ara.&lt;br&gt;L&apos;aplicació es tancarà d&apos;aquí a &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segon&lt;/b&gt;&lt;/font&gt;. El progrés actual es va desar automàticament.</item>
+        <item quantity="other">Aquest dispositiu està massa calent ara.&lt;br&gt;L&apos;aplicació es tancarà d&apos;aquí a &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segons&lt;/b&gt;&lt;/font&gt;. El progrés actual es va desar automàticament.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">La versió de la Càmera que estàs utilitzant no és compatible amb el model del teu dispositiu.&lt;br&gt;L&apos;aplicació es tancarà a &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Desinstal·leu les actualitzacions de la Càmera i torneu-ho a provar.</item>
+        <item quantity="other">La versió de la Càmera que estàs utilitzant no és compatible amb el model del teu dispositiu.&lt;br&gt;L&apos;aplicació es tancarà a &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Desinstal·leu les actualitzacions de la Càmera i torneu-ho a provar.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Avança ràpidament %d segon</item>
+        <item quantity="other">Avança ràpidament %d segons</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Rebobina %d segon</item>
+        <item quantity="other">Rebobina %d segons</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d mins</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d s</item>
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Temporitzador activat (%1$d s). Les fotos es transferiran a aquest dispositiu.</item>
+        <item quantity="other">Temporitzador activat (%1$d s). Les fotos es transferiran a aquest dispositiu.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Voleu eliminar %1$d esborrany?</item>
+        <item quantity="other">Voleu eliminar %1$d esborranys?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Afegeix fins a %d valor predefinit</item>
+        <item quantity="other">Afegeix fins a %d valors predefinits</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d notificació nova</item>
+        <item quantity="other">%d notificacions noves</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min.</item>
+        <item quantity="other">%1$s min.</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Registra %d segon</item>
+        <item quantity="other">Registra %d segons</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Podeu enregistrar vídeos congelats només amb %d persona.</item>
+        <item quantity="other">Podeu enregistrar vídeos congelats només amb %d persones.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s fotos</item>
+    </plurals>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/description_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bm2"
+        android:src="@drawable/ic_description_back"
+        android:contentDescription="@string/ftg"
+        android:layout_marginHorizontal="@dimen/bm8"/>
+    <TextView
+        android:textSize="@dimen/bma"
+        android:textColor="@color/white"
+        android:id="@+id/ffl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bm_"
+        android:layout_marginBottom="@dimen/bm9"
+        android:layout_marginHorizontal="@dimen/bm8"/>
+    <com.android.camera.description.ScrollableFilterSortView2
+        android:id="@+id/description_filter_sort_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/bm8"/>
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/view_pager2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

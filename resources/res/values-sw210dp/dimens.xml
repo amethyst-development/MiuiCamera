@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="deg">66dp</dimen>
+    <dimen name="dek">-7.8dp</dimen>
+    <dimen name="den">112dp</dimen>
+    <dimen name="df2">28.5dp</dimen>
+</resources>

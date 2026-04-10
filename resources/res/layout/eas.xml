@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/fnumber_layout_parent"
+    android:focusable="false"
+    android:focusableInTouchMode="false"
+    android:visibility="gone"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ViewStub
+        android:id="@+id/beauty_lens_list_stub"
+        android:layout="@layout/e78"
+        android:inflatedId="@+id/e78"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bwm"/>
+    <ViewStub
+        android:id="@+id/cv_lens_list_stub"
+        android:layout="@layout/e83"
+        android:inflatedId="@+id/e83"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <ViewStub
+        android:id="@+id/adjust_parent"
+        android:inflatedId="@+id/adjust_parent_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

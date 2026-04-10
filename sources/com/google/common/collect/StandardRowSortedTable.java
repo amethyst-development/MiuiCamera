@@ -1,0 +1,104 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+import com.google.common.base.Preconditions;
+import com.google.common.base.Supplier;
+import com.google.common.collect.Maps;
+import java.util.Comparator;
+import java.util.Map;
+import java.util.SortedMap;
+import java.util.SortedSet;
+import javax.annotation.CheckForNull;
+
+/* JADX INFO: loaded from: classes3.dex */
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+class StandardRowSortedTable<R, C, V> extends StandardTable<R, C, V> implements RowSortedTable<R, C, V> {
+    private static final long serialVersionUID = 0;
+
+    public class RowSortedMap extends StandardTable<R, C, V>.RowMap implements SortedMap<R, Map<C, V>> {
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        private RowSortedMap() {
+            super();
+        }
+
+        @Override // java.util.SortedMap
+        @CheckForNull
+        public Comparator<? super R> comparator() {
+            return StandardRowSortedTable.this.sortedBackingMap().comparator();
+        }
+
+        @Override // java.util.SortedMap
+        public R firstKey() {
+            return (R) StandardRowSortedTable.this.sortedBackingMap().firstKey();
+        }
+
+        @Override // java.util.SortedMap
+        public SortedMap<R, Map<C, V>> headMap(R r10) {
+            Preconditions.checkNotNull(r10);
+            return new StandardRowSortedTable(StandardRowSortedTable.this.sortedBackingMap().headMap(r10), StandardRowSortedTable.this.factory).rowMap();
+        }
+
+        @Override // java.util.SortedMap
+        public R lastKey() {
+            return (R) StandardRowSortedTable.this.sortedBackingMap().lastKey();
+        }
+
+        @Override // java.util.SortedMap
+        public SortedMap<R, Map<C, V>> subMap(R r10, R r11) {
+            Preconditions.checkNotNull(r10);
+            Preconditions.checkNotNull(r11);
+            return new StandardRowSortedTable(StandardRowSortedTable.this.sortedBackingMap().subMap(r10, r11), StandardRowSortedTable.this.factory).rowMap();
+        }
+
+        @Override // java.util.SortedMap
+        public SortedMap<R, Map<C, V>> tailMap(R r10) {
+            Preconditions.checkNotNull(r10);
+            return new StandardRowSortedTable(StandardRowSortedTable.this.sortedBackingMap().tailMap(r10), StandardRowSortedTable.this.factory).rowMap();
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        /* JADX DEBUG: Method merged with bridge method: createKeySet()Ljava/util/Set; */
+        @Override // com.google.common.collect.Maps.ViewCachingAbstractMap
+        public SortedSet<R> createKeySet() {
+            return new Maps.SortedKeySet(this);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        /* JADX DEBUG: Method merged with bridge method: keySet()Ljava/util/Set; */
+        @Override // com.google.common.collect.Maps.ViewCachingAbstractMap, java.util.AbstractMap, java.util.Map
+        public SortedSet<R> keySet() {
+            return (SortedSet) super.keySet();
+        }
+    }
+
+    public StandardRowSortedTable(SortedMap<R, Map<C, V>> sortedMap, Supplier<? extends Map<C, V>> supplier) {
+        super(sortedMap, supplier);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public SortedMap<R, Map<C, V>> sortedBackingMap() {
+        return (SortedMap) this.backingMap;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    /* JADX DEBUG: Method merged with bridge method: createRowMap()Ljava/util/Map; */
+    @Override // com.google.common.collect.StandardTable
+    public SortedMap<R, Map<C, V>> createRowMap() {
+        return new RowSortedMap();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    /* JADX DEBUG: Method merged with bridge method: rowKeySet()Ljava/util/Set; */
+    @Override // com.google.common.collect.StandardTable, com.google.common.collect.AbstractTable, com.google.common.collect.Table
+    public SortedSet<R> rowKeySet() {
+        return (SortedSet) rowMap().keySet();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    /* JADX DEBUG: Method merged with bridge method: rowMap()Ljava/util/Map; */
+    @Override // com.google.common.collect.StandardTable, com.google.common.collect.Table
+    public SortedMap<R, Map<C, V>> rowMap() {
+        return (SortedMap) super.rowMap();
+    }
+}

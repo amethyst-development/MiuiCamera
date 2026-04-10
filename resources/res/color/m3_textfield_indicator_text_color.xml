@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="?attr/sz"
+        android:state_activated="true"/>
+    <item
+        android:state_enabled="false"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c8c"/>
+    <item
+        android:state_focused="true"
+        android:color="?attr/ss"/>
+    <item
+        android:color="?attr/ss"
+        android:state_hovered="true"/>
+    <item android:color="?attr/ss"/>
+</selector>

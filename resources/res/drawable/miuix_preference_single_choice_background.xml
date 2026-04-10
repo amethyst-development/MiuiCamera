@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="@dimen/cs_"
+        android:right="@dimen/cs9">
+        <shape>
+            <solid android:color="?attr/th"/>
+            <corners android:radius="@dimen/crx"/>
+            <padding
+                android:left="?attr/am0"
+                android:right="?attr/alz"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="zero">تم التركيز البؤري. تم اكتشاف %d وجه</item>
+        <item quantity="one">تم التركيز البؤري. تم اكتشاف %d وجه</item>
+        <item quantity="two">تم التركيز البؤري. تم اكتشاف %d وجوه</item>
+        <item quantity="few">تم التركيز البؤري. تم اكتشاف %d وجوه</item>
+        <item quantity="many">تم التركيز البؤري. تم اكتشاف %d وجه</item>
+        <item quantity="other">تم التركيز البؤري. تم اكتشاف %d وجه</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="zero">%d صور متتالية</item>
+        <item quantity="one">%d صورة متتالية</item>
+        <item quantity="two">%d صور متتالية</item>
+        <item quantity="few">%d صور متتالية</item>
+        <item quantity="many">%d صور متتالية</item>
+        <item quantity="other">%d صور متتالية</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="zero">الفاصل الزمني: %d ثواني</item>
+        <item quantity="one">الفاصل الزمني: %d ثانية</item>
+        <item quantity="two">الفاصل الزمني: %d ثواني</item>
+        <item quantity="few">الفاصل الزمني: %d ثواني</item>
+        <item quantity="many">الفاصل الزمني: %d ثواني</item>
+        <item quantity="other">الفاصل الزمني: %d ثواني</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="zero">المدة: %d دقيقة</item>
+        <item quantity="one">المدة: %d دقيقة</item>
+        <item quantity="two">المدة: %d دقائق</item>
+        <item quantity="few">المدة: %d دقائق</item>
+        <item quantity="many">المدة: %d دقيقة</item>
+        <item quantity="other">المدة: %d دقيقة</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="zero">السرعة: %dX</item>
+        <item quantity="one">السرعة: %dX</item>
+        <item quantity="two">السرعة: %dX</item>
+        <item quantity="few">السرعة: %dX</item>
+        <item quantity="many">السرعة: %dX</item>
+        <item quantity="other">السرعة: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="zero">المدة: %d ثانية</item>
+        <item quantity="one">المدة: %d ثانية</item>
+        <item quantity="two">المدة: %d ثواني</item>
+        <item quantity="few">المدة: %d ثواني</item>
+        <item quantity="many">المدة: %d ثانية</item>
+        <item quantity="other">المدة: %d ثانية</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="zero">تم إدخال %d حرف.</item>
+        <item quantity="one">تم إدخال %d حرف.</item>
+        <item quantity="two">تم إدخال %d أحرف.</item>
+        <item quantity="few">تم إدخال %d أحرف.</item>
+        <item quantity="many">تم إدخال %d حرف.</item>
+        <item quantity="other">تم إدخال %d حرف.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="zero">أدخل ما يصل إلى %d حرف.</item>
+        <item quantity="one">أدخل ما يصل إلى %d حرف.</item>
+        <item quantity="two">أدخل ما يصل إلى %d أحرف.</item>
+        <item quantity="few">أدخل ما يصل إلى %d أحرف.</item>
+        <item quantity="many">أدخل ما يصل إلى %d حرف.</item>
+        <item quantity="other">أدخل ما يصل إلى %d حرف.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="zero">يمكنك توصيل ما يصل إلى %d كاميرات بنفس الشبكة</item>
+        <item quantity="one">يمكنك توصيل ما يصل إلى %d كاميرا بنفس الشبكة</item>
+        <item quantity="two">يمكنك توصيل ما يصل إلى %d كاميرات بنفس الشبكة</item>
+        <item quantity="few">يمكنك توصيل ما يصل إلى %d كاميرات بنفس الشبكة</item>
+        <item quantity="many">يمكنك توصيل ما يصل إلى %d كاميرات بنفس الشبكة</item>
+        <item quantity="other">يمكنك توصيل ما يصل إلى %d كاميرات بنفس الشبكة</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="zero">يمكنك توصيل ما يصل إلى %d شاشات بنفس الشبكة</item>
+        <item quantity="one">يمكنك توصيل ما يصل إلى %d شاشة بنفس الشبكة</item>
+        <item quantity="two">يمكنك توصيل ما يصل إلى %d شاشات بنفس الشبكة</item>
+        <item quantity="few">يمكنك توصيل ما يصل إلى %d شاشات بنفس الشبكة</item>
+        <item quantity="many">يمكنك توصيل ما يصل إلى %d شاشات بنفس الشبكة</item>
+        <item quantity="other">يمكنك توصيل ما يصل إلى %d شاشات بنفس الشبكة</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="zero">يمكنك إنشاء ما يصل إلى %d نسخة في المرة الواحدة.</item>
+        <item quantity="one">يمكنك إنشاء ما يصل إلى %d نسخة في المرة الواحدة.</item>
+        <item quantity="two">يمكنك إنشاء ما يصل إلى %d نسخ في المرة الواحدة.</item>
+        <item quantity="few">يمكنك إنشاء ما يصل إلى %d نسخ في المرة الواحدة.</item>
+        <item quantity="many">يمكنك إنشاء ما يصل إلى %d نسخة في المرة الواحدة.</item>
+        <item quantity="other">يمكنك إنشاء ما يصل إلى %d نسخة في المرة الواحدة.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="zero">لا يمكن الاتصال بالكاميرا.&lt;br&gt; سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. يرجى الانتظار بضع دقائق بعد إغلاق التطبيق والمحاولة مجددا</item>
+        <item quantity="one">لا يمكن الاتصال بالكاميرا.&lt;br&gt; سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. يرجى الانتظار بضع دقائق بعد إغلاق التطبيق والمحاولة مجددا</item>
+        <item quantity="two">لا يمكن الاتصال بالكاميرا.&lt;br&gt; سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثواني&lt;/b&gt;&lt;/font&gt;. يرجى الانتظار بضع دقائق بعد إغلاق التطبيق والمحاولة مجددا</item>
+        <item quantity="few">لا يمكن الاتصال بالكاميرا.&lt;br&gt; سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثواني&lt;/b&gt;&lt;/font&gt;. يرجى الانتظار بضع دقائق بعد إغلاق التطبيق والمحاولة مجددا</item>
+        <item quantity="many">لا يمكن الاتصال بالكاميرا.&lt;br&gt; سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. يرجى الانتظار بضع دقائق بعد إغلاق التطبيق والمحاولة مجددا</item>
+        <item quantity="other">لا يمكن الاتصال بالكاميرا.&lt;br&gt; سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. يرجى الانتظار بضع دقائق بعد إغلاق التطبيق والمحاولة مجددا</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="zero">هذا الجهاز ساخن الآن.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. تم حفظ التقدم الحالي تلقائيًا.</item>
+        <item quantity="one">هذا الجهاز ساخن الآن.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. تم حفظ التقدم الحالي تلقائيًا.</item>
+        <item quantity="two">هذا الجهاز ساخن الآن.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثواني&lt;/b&gt;&lt;/font&gt;. تم حفظ التقدم الحالي تلقائيًا.</item>
+        <item quantity="few">هذا الجهاز ساخن الآن.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثواني&lt;/b&gt;&lt;/font&gt;. تم حفظ التقدم الحالي تلقائيًا.</item>
+        <item quantity="many">هذا الجهاز ساخن الآن.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. تم حفظ التقدم الحالي تلقائيًا.</item>
+        <item quantity="other">هذا الجهاز ساخن الآن.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. تم حفظ التقدم الحالي تلقائيًا.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="zero">إصدار الكاميرا الذي تستخدمه غير متوافق مع طراز جهازك.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. قم بإلغاء تثبيت تحديثات الكاميرا ثم حاول مجددا.</item>
+        <item quantity="one">إصدار الكاميرا الذي تستخدمه غير متوافق مع طراز جهازك.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. قم بإلغاء تثبيت تحديثات الكاميرا ثم حاول مجددا.</item>
+        <item quantity="two">إصدار الكاميرا الذي تستخدمه غير متوافق مع طراز جهازك.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثواني&lt;/b&gt;&lt;/font&gt;. قم بإلغاء تثبيت تحديثات الكاميرا ثم حاول مجددا.</item>
+        <item quantity="few">إصدار الكاميرا الذي تستخدمه غير متوافق مع طراز جهازك.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثواني&lt;/b&gt;&lt;/font&gt;. قم بإلغاء تثبيت تحديثات الكاميرا ثم حاول مجددا.</item>
+        <item quantity="many">إصدار الكاميرا الذي تستخدمه غير متوافق مع طراز جهازك.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. قم بإلغاء تثبيت تحديثات الكاميرا ثم حاول مجددا.</item>
+        <item quantity="other">إصدار الكاميرا الذي تستخدمه غير متوافق مع طراز جهازك.&lt;br&gt;سيتم إغلاق التطبيق بعد &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ثانية&lt;/b&gt;&lt;/font&gt;. قم بإلغاء تثبيت تحديثات الكاميرا ثم حاول مجددا.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="zero">تقديم سريع للفيديو بمقدار %d ثانية</item>
+        <item quantity="one">تقديم سريع للفيديو بمقدار ثانية واحدة (%d)</item>
+        <item quantity="two">تقديم سريع للفيديو بمقدار ثانيتَين (%d)</item>
+        <item quantity="few">تقديم سريع للفيديو بمقدار %d ثوانٍ</item>
+        <item quantity="many">تقديم سريع للفيديو بمقدار %d ثانية</item>
+        <item quantity="other">تقديم سريع للفيديو بمقدار %d ثانية</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="zero">ترجيع الفيديو بمقدار %d ثانية</item>
+        <item quantity="one">ترجيع الفيديو بمقدار ثانية واحدة (%d)</item>
+        <item quantity="two">ترجيع الفيديو بمقدار ثانيتَين (%d)</item>
+        <item quantity="few">ترجيع الفيديو بمقدار %d ثوانٍ</item>
+        <item quantity="many">ترجيع الفيديو بمقدار %d ثانية</item>
+        <item quantity="other">ترجيع الفيديو بمقدار %d ثانية</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="zero">%1$d دقيقة</item>
+        <item quantity="one">%1$d دقيقة</item>
+        <item quantity="two">%1$d دقائق</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="many">%1$d دقيقة</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="zero">%1$d ثانية</item>
+        <item quantity="one">%1$d ثانية</item>
+        <item quantity="two">%1$d ثواني</item>
+        <item quantity="few">%1$d ثواني</item>
+        <item quantity="many">%1$d ثانية</item>
+        <item quantity="other">%1$d ثانية</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="zero">تم تشغيل المؤقت (%1$d ثانية). سيتم نقل الصور إلى هذا الجهاز.</item>
+        <item quantity="one">تم تشغيل المؤقت (%1$d ثانية). سيتم نقل الصور إلى هذا الجهاز.</item>
+        <item quantity="two">تم تشغيل المؤقت (%1$d ثواني). سيتم نقل الصور إلى هذا الجهاز.</item>
+        <item quantity="few">تم تشغيل المؤقت (%1$d ثواني). سيتم نقل الصور إلى هذا الجهاز.</item>
+        <item quantity="many">تم تشغيل المؤقت (%1$d ثانية). سيتم نقل الصور إلى هذا الجهاز.</item>
+        <item quantity="other">تم تشغيل المؤقت (%1$d ثانية). سيتم نقل الصور إلى هذا الجهاز.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="zero">حذف %1$d مسودة؟</item>
+        <item quantity="one">حذف %1$d مسودة؟</item>
+        <item quantity="two">حذف %1$d مسودات؟</item>
+        <item quantity="few">حذف %1$d مسودات؟</item>
+        <item quantity="many">حذف %1$d مسودة؟</item>
+        <item quantity="other">حذف %1$d مسودة؟</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="zero">يدعم إضافة ما يصل إلى %d إعداد مسبق</item>
+        <item quantity="one">إضافة ما يصل إلى %d إعداد مسبق</item>
+        <item quantity="two">يدعم إضافة ما يصل إلى %d إعدادات مسبقة</item>
+        <item quantity="few">يدعم إضافة ما يصل إلى %d إعدادات مسبقة</item>
+        <item quantity="many">إضافة ما يصل إلى %d إعداد مسبق</item>
+        <item quantity="other">إضافة ما يصل إلى %d إعداد مسبق</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="zero">%dث</item>
+        <item quantity="one">%dث</item>
+        <item quantity="two">%dث</item>
+        <item quantity="few">%dث</item>
+        <item quantity="many">%dث</item>
+        <item quantity="other">%dث</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="zero">%1$s دقيقة</item>
+        <item quantity="one">%1$s دقيقة</item>
+        <item quantity="two">%1$s دقائق</item>
+        <item quantity="few">%1$s دقائق</item>
+        <item quantity="many">%1$s دقيقة</item>
+        <item quantity="other">%1$s دقيقة</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="zero">تسجيل %d ثانية</item>
+        <item quantity="one">تسجيل %d ثانية</item>
+        <item quantity="two">تسجيل %d ثواني</item>
+        <item quantity="few">تسجيل %d ثواني</item>
+        <item quantity="many">تسجيل %d ثانية</item>
+        <item quantity="other">تسجيل %d ثانية</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="zero">يمكنك تجميد وقت الفيديوهات فقط مع %d عنصر</item>
+        <item quantity="one">يمكنك تجميد وقت الفيديوهات فقط مع %d عنصر</item>
+        <item quantity="two">يمكنك تجميد وقت الفيديوهات فقط مع %d عناصر</item>
+        <item quantity="few">يمكنك تجميد وقت الفيديوهات فقط مع %d عناصر</item>
+        <item quantity="many">يمكنك تجميد وقت الفيديوهات فقط مع %d عنصر</item>
+        <item quantity="other">يمكنك تجميد وقت الفيديوهات فقط مع %d عنصر</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="zero">%1$s صور</item>
+        <item quantity="one">%1$s صورة</item>
+        <item quantity="two">%1$s صور</item>
+        <item quantity="few">%1$s صورة</item>
+        <item quantity="many">%1$s صور</item>
+        <item quantity="other">%1$s صور</item>
+    </plurals>
+</resources>

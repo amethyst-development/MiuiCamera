@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/monitor_switch_track_un_checked"/>
+    <size android:height="@dimen/cwl"/>
+    <corners android:radius="@dimen/cwm"/>
+</shape>

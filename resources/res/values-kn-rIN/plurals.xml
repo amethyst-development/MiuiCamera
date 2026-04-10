@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">ಫೋಕಸ್‌ ಆಗಿದೆ. %d ಮುಖ ಗುರುತಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">ಫೋಕಸ್‌ ಆಗಿದೆ. %d ಮುಖಗಳನ್ನು ಗುರುತಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">ಬರ್ಸ್ಟ್‌ ಶಾಟ್‌ನಲ್ಲಿ %d ಫೋಟೋ</item>
+        <item quantity="other">ಬರ್ಸ್ಟ್‌ ಶಾಟ್‌ನಲ್ಲಿ %d ಫೋಟೋಗಳು</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">ಮಧ್ಯಂತರ: %d ಸೆಕೆಂಡ್‌</item>
+        <item quantity="other">ಮಧ್ಯಂತರ: %d ಸೆಕೆಂಡ್‌ಗಳು</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">ಅವಧಿ: %d ನಿಮಿಷ</item>
+        <item quantity="other">ಅವಧಿ: %d ನಿಮಿಷಗಳು</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">ವೇಗ: %dX</item>
+        <item quantity="other">ವೇಗ: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">ಅವಧಿ: %d ಸೆಕೆಂಡ್‌</item>
+        <item quantity="other">ಅವಧಿ: %d ಸೆಕೆಂಡ್‌ಗಳು</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d ಅಕ್ಷರವನ್ನು ನಮೂದಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಅಕ್ಷರಗಳನ್ನು ನಮೂದಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">%d ತನಕ ಅಕ್ಷರವನ್ನು ನಮೂದಿಸಿ.</item>
+        <item quantity="other">%d ತನಕ ಅಕ್ಷರಗಳನ್ನು ನಮೂದಿಸಿ.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">ನೀವು ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ಗೆ %d ಕ್ಯಾಮರಾವನ್ನು ಕನೆಕ್ಟ್‌ ಮಾಡಬಹುದು</item>
+        <item quantity="other">ನೀವು ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ಗೆ %d ಕ್ಯಾಮರಾಗಳನ್ನು ಕನೆಕ್ಟ್‌ ಮಾಡಬಹುದು</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">ನೀವು ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ಗೆ %d ಮಾನಿಟರ್‌ ಅನ್ನು ಕನೆಕ್ಟ್‌ ಮಾಡಬಹುದು</item>
+        <item quantity="other">ನೀವು ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ಗೆ %d ಮಾನಿಟರ್‌ಗಳನ್ನು ಕನೆಕ್ಟ್‌ ಮಾಡಬಹುದು</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">ನೀವು ಏಕಕಾಲದಲ್ಲಿ %dರಷ್ಟು ಕ್ಲೋನ್‌ ರಚಿಸಬಹುದು</item>
+        <item quantity="other">ನೀವು ಏಕಕಾಲದಲ್ಲಿ %dರಷ್ಟು ಕ್ಲೋನ್‌ಗಳನ್ನು ರಚಿಸಬಹುದು</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">ಕ್ಯಾಮರಾಗೆ ಕನೆಕ್ಟ್‌ ಆಗುತ್ತಿಲ್ಲ.&lt;br&gt;ಈ ಆ್ಯಪ್‌ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ಸೆಕೆಂ&lt;/b&gt;&lt;/font&gt;ನಲ್ಲಿ ಮುಚ್ಚುತ್ತದೆ. ಬಳಿಕ, ಒಂದೆರಡು ನಿಮಿಷಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.</item>
+        <item quantity="other">ಕ್ಯಾಮರಾಗೆ ಕನೆಕ್ಟ್‌ ಆಗುತ್ತಿಲ್ಲ.&lt;br&gt;ಈ ಆ್ಯಪ್‌ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ಸೆಕೆಂ&lt;/b&gt;&lt;/font&gt;ನಲ್ಲಿ ಮುಚ್ಚುತ್ತದೆ. ಬಳಿಕ, ಒಂದೆರಡು ನಿಮಿಷಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">ಈ ಡಿವೈಸ್‌ ತುಂಬಾ ಬಿಸಿಯಾಗಿದೆ.&lt;br&gt;ಈ ಆ್ಯಪ್‌ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ಸೆಕೆಂ&lt;/b&gt;&lt;/font&gt;ನಲ್ಲಿ ಮುಚ್ಚುತ್ತದೆ. ಈತನಕ ಆಗಿರುವುದನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಸಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">ಈ ಡಿವೈಸ್‌ ತುಂಬಾ ಬಿಸಿಯಾಗಿದೆ.&lt;br&gt;ಈ ಆ್ಯಪ್‌ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ಸೆಕೆಂ.ಗಳ&lt;/b&gt;&lt;/font&gt;ಲ್ಲಿ ಮುಚ್ಚುತ್ತದೆ. ಈತನಕ ಆಗಿರುವುದನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಸಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">ನೀವು ಬಳಸುತ್ತಿರುವ ಕ್ಯಾಮರಾ ಆವೃತ್ತಿಯು ನಿಮ್ಮ ಡಿವೈಸ್‌ ಮಾಡೆಲ್‌ಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.&lt;br&gt;ಆ್ಯಪ್‌ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ಸೆಕೆಂ&lt;/b&gt;&lt;/font&gt;ನಲ್ಲಿ ಮುಚ್ಚುತ್ತದೆ. ಕ್ಯಾಮರಾ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್‌ ಮಾಡಿ, ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.</item>
+        <item quantity="other">ನೀವು ಬಳಸುತ್ತಿರುವ ಕ್ಯಾಮರಾ ಆವೃತ್ತಿಯು ನಿಮ್ಮ ಡಿವೈಸ್‌ ಮಾಡೆಲ್‌ಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.&lt;br&gt;ಆ್ಯಪ್‌ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d ಸೆಕೆಂ&lt;/b&gt;&lt;/font&gt;ನಲ್ಲಿ ಮುಚ್ಚುತ್ತದೆ. ಕ್ಯಾಮರಾ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್‌ ಮಾಡಿ, ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d ನಿಮಿ</item>
+        <item quantity="other">%1$d ನಿಮಿಷಗಳು</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d ಸೆಕೆಂ</item>
+        <item quantity="other">%1$d ಸೆಕೆಂ.ಗಳು</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">ಟೈಮರ್‌ ಆನ್‌ ಮಾಡಿ (%1$d ಸೆಕೆಂ). ಫೋಟೋಗಳನ್ನು ಈ ಡಿವೈಸ್‌ಗೆ ವರ್ಗಾಯಿಸಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">ಟೈಮರ್‌ ಆನ್‌ ಮಾಡಿ (%1$d ಸೆಕೆಂ.ಗಳು). ಫೋಟೋಗಳನ್ನು ಈ ಡಿವೈಸ್‌ಗೆ ವರ್ಗಾಯಿಸಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d ಫೈಲ್‌ ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">%1$d ಡ್ರಾಫ್ಟ್‌ಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">%d ಪ್ರಿಸೆಟ್‌ ತನಕ ಸೇರಿಸಬಹುದು</item>
+        <item quantity="other">%d ಪ್ರಿಸೆಟ್‌ಗಳ ತನಕ ಸೇರಿಸಬಹುದು</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dಸೆಕೆಂ</item>
+        <item quantity="other">%dಸೆಕೆಂ</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s ನಿಮಿ</item>
+        <item quantity="other">%1$s ನಿಮಿಷಗಳು</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d ಸೆಕೆಂಡ್‌ ರೆಕಾರ್ಡ್‌ ಮಾಡಿ</item>
+        <item quantity="other">%d ಸೆಕೆಂಡ್‌ಗಳ ಕಾಲ ರೆಕಾರ್ಡ್‌ ಮಾಡಿ</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">ನೀವು ಸಮಯ ಫ್ರೀಜ್‌ ವೀಡಿಯೊಗಳನ್ನು %d ವಸ್ತುವಿನ ಜೊತೆ ಮಾತ್ರ ಶೂಟ್‌ ಮಾಡಬಹುದು.</item>
+        <item quantity="other">ನೀವು ಸಮಯ ಫ್ರೀಜ್‌ ವೀಡಿಯೊಗಳನ್ನು %d ವಸ್ತುಗಳ ಜೊತೆ ಮಾತ್ರ ಶೂಟ್‌ ಮಾಡಬಹುದು.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s ಫೋಟೋ</item>
+        <item quantity="other">%1$s ಫೋಟೋಗಳು</item>
+    </plurals>
+</resources>

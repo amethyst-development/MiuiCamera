@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/live_exit_record_icon"
+        android:id="@+id/fp_"
+        android:title="@string/fp_"/>
+    <item
+        android:icon="@drawable/live_save_draft_icon"
+        android:id="@+id/fqu"
+        android:title="@string/fqu"/>
+</menu>

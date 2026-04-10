@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Focalisé. %d visage détecté</item>
+        <item quantity="other">Focus. %d visages détectés</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d photo en rafale</item>
+        <item quantity="other">%d photos en rafale</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervalle : %d seconde</item>
+        <item quantity="other">Intervalle : %d secondes</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Durée : %d minute</item>
+        <item quantity="other">Durée : %d minutes</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Vitesse : %d X</item>
+        <item quantity="other">Vitesse : %d X</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Durée: %d seconde</item>
+        <item quantity="other">Durée: %d secondes</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d caractère saisi.</item>
+        <item quantity="other">%d caractères saisis.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Saisir jusqu&apos;à %d caractère.</item>
+        <item quantity="other">Saisir jusqu&apos;à %d caractères.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Vous pouvez connecter jusqu&apos;à %d caméra au même réseau</item>
+        <item quantity="other">Vous pouvez connecter jusqu&apos;à %d caméras au même réseau</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Vous pouvez connecter jusqu&apos;à %d moniteur au même réseau</item>
+        <item quantity="other">Vous pouvez connecter jusqu&apos;à %d moniteurs au même réseau</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Vous pouvez créer jusqu&apos;à %d clone à la fois.</item>
+        <item quantity="other">Vous pouvez créer jusqu&apos;à %d clones à la fois.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Impossible de se connecter à la caméra.&lt;br&gt;Cette application sera fermée dans &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Après cela, attendez une minute ou deux et réessayez.</item>
+        <item quantity="other">Impossible de se connecter à la caméra.&lt;br&gt;Cette application sera fermée dans &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. Après cela, attendez une minute ou deux et réessayez.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Cet appareil est trop chaud maintenant.&lt;br&gt;L&apos;application sera fermée dans &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. La progression actuelle a été enregistrée automatiquement.</item>
+        <item quantity="other">Cet appareil est trop chaud maintenant.&lt;br&gt;L&apos;application sera fermée dans &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sec&lt;/b&gt;&lt;/font&gt;. La progression actuelle a été enregistrée automatiquement.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">La version de l&apos;Appareil photo que vous utilisez n&apos;est pas compatible avec le modèle de votre appareil.&lt;br&gt;L&apos;application se fermera dans &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Désinstaller les mises à jour de l&apos;Appareil photo et réessayer.</item>
+        <item quantity="other">La version de l&apos;Appareil photo que vous utilisez n&apos;est pas compatible avec le modèle de votre appareil.&lt;br&gt;L&apos;application se fermera dans &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Désinstaller les mises à jour de l&apos;Appareil photo et réessayer.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Avancer de %d seconde</item>
+        <item quantity="other">Avancer de %d secondes</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Revenir en arrière de %d seconde</item>
+        <item quantity="other">Revenir en arrière de %d secondes</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sec</item>
+        <item quantity="other">%1$d secs</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Minuteur activé (%1$d seconde). Les photos seront transférées sur cet appareil.</item>
+        <item quantity="other">Minuteur activé (%1$d secondes). Les photos seront transférées sur cet appareil.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Supprimer %1$d brouillon ?</item>
+        <item quantity="other">Supprimer %1$d brouillons ?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Ajouter jusqu&apos;à %d réglage</item>
+        <item quantity="other">Ajouter jusqu&apos;à %d réglages</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Enregistrement %d seconde</item>
+        <item quantity="other">Enregistrement %d secondes</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Vous ne pouvez enregistrer des vidéos de temps de figer qu&apos;avec %d objet.</item>
+        <item quantity="other">Vous ne pouvez enregistrer des vidéos de temps de figer qu&apos;avec %d objets.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s photo</item>
+        <item quantity="other">%1$s photos</item>
+    </plurals>
+</resources>

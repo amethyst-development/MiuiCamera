@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Focalizado. %d rosto detectado</item>
+        <item quantity="other">Focalizado. %d rostos detectados</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d foto em disparo sequencial</item>
+        <item quantity="other">%d fotos em disparo sequencial</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervalo: %d segundo</item>
+        <item quantity="other">Intervalo: %d segundos</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Duração: %d minuto</item>
+        <item quantity="other">Duração: %d minutos</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Velocidade: %dX</item>
+        <item quantity="other">Velocidade: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Duração: %d segundo</item>
+        <item quantity="other">Duração: %d segundos</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Inseriu %d caractere.</item>
+        <item quantity="other">Inseriu %d caracteres.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Insira até %d caractere.</item>
+        <item quantity="other">Insira até %d caracteres.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Você pode conectar até %d câmera à mesma rede</item>
+        <item quantity="other">Você pode conectar até %d câmeras à mesma rede</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Você pode conectar até %d monitor à mesma rede</item>
+        <item quantity="other">Você pode conectar até %d monitores à mesma rede</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Você pode criar até %d clone por vez.</item>
+        <item quantity="other">Você pode criar até %d clones por vez.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Não é possível conectar-se à câmera.&lt;br&gt;Este app será fechado em &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Depois disso, aguarde alguns minutos e tente novamente.</item>
+        <item quantity="other">Não é possível conectar-se à câmera.&lt;br&gt;Este app será fechado em &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Depois disso, aguarde alguns minutos e tente novamente.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Este dispositivo está superaquecido.&lt;br&gt;O app será fechado em &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. O progresso atual foi salvo automaticamente.</item>
+        <item quantity="other">Este dispositivo está superaquecido.&lt;br&gt;O app será fechado em &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. O progresso atual foi salvo automaticamente.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">A versão da Câmera que você está utilizando não é compatível com o modelo do seu dispositivo.&lt;br&gt;O app fechará em &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Desinstale as atualizações da Câmera e tente novamente.</item>
+        <item quantity="other">A versão da Câmera que você está utilizando não é compatível com o modelo do seu dispositivo.&lt;br&gt;O app fechará em &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d s&lt;/b&gt;&lt;/font&gt;. Desinstale as atualizações da Câmera e tente novamente.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d s</item>
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Timer ativado (%1$d s). As fotos serão transferidas para este dispositivo.</item>
+        <item quantity="other">Timer ativado (%1$d s). As fotos serão transferidas para este dispositivo.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Excluir %1$d rascunho?</item>
+        <item quantity="other">Excluir %1$d rascunhos?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Adicione até %d predefinição</item>
+        <item quantity="other">Adicione até %d predefinições</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d nova notificação</item>
+        <item quantity="other">%d novas notificações</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Gravar %d segundo</item>
+        <item quantity="other">Gravar %d segundos</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Você pode gravar vídeos com congelamento de tempo apenas com %d objeto.</item>
+        <item quantity="other">Você pode gravar vídeos com congelamento de tempo apenas com %d objetos.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s fotos</item>
+    </plurals>
+</resources>

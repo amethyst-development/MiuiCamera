@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokuratuta: Aurpegi %d detektatuta</item>
+        <item quantity="other">Fokuratuta: %d aurpegi detektatuta</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">Argazki %d argazki sorta batean</item>
+        <item quantity="other">%d argazki argazki sorta batean</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Tartea: %d segundo</item>
+        <item quantity="other">Tartea: %d segundo</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Iraupena: %d minutu</item>
+        <item quantity="other">Iraupena: %d minutu</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Abiadura: %dX</item>
+        <item quantity="other">Abiadura: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Iraupena: %d segundo</item>
+        <item quantity="other">Iraupena: %d segundo</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Karaktere %d idatzita.</item>
+        <item quantity="other">%d karaktere idatzita.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Idatzi %d karaktere arte.</item>
+        <item quantity="other">%d karaktere arte idatzi.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Kamera %d konekta dezakezu gehienez sare berdinera</item>
+        <item quantity="other">%d kamera konekta ditzakezu sare berdinera gehienez</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Monitore %d konekta dezakezu gehienez sare berdinera</item>
+        <item quantity="other">%d monitore konekta ditzakezu sare berdinera gehienez</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">%d klon arte sor dezakezu aldi bakoitzean.</item>
+        <item quantity="other">%d klon arte sor ditzakezu aldi bakoitzean.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Ezin da konektatu kamerara.&lt;br&gt;Aplikazio hau &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segundo&lt;/b&gt;&lt;/font&gt; barru itxiko da. Ondoren, itxaron minutu bat edo bi eta saiatu berriro.</item>
+        <item quantity="other">Ezin da konektatu kamerara.&lt;br&gt;Aplikazio hau &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segundo&lt;/b&gt;&lt;/font&gt; barru itxiko da. Ondoren, itxaron minutu bat edo bi eta saiatu berriro.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Gailu hau beroegi dago.&lt;br&gt;Aplikazioa &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segundo&lt;/b&gt;&lt;/font&gt; barru itxiko da. Uneko aurrerapena automatikoki gordeko da.</item>
+        <item quantity="other">Gailu hau beroegi dago.&lt;br&gt;Aplikazioa &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segundo&lt;/b&gt;&lt;/font&gt; barru itxiko da. Uneko aurrerapena automatikoki gordeko da.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Erabiltzen ari zaren Kamera aplikazioaren bertsioa ez da zure gailuaren modeloarekin bateragarria.&lt;br&gt;Aplikazioa segundo &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d barru itxiko da&lt;/b&gt;&lt;/font&gt;. Desinstalatu Kamera-ren eguneratzeak eta berriro saiatu.</item>
+        <item quantity="other">Erabiltzen ari zaren Kamera aplikazioaren bertsioa ez da zure gailuaren modeloarekin bateragarria.&lt;br&gt;Aplikazioa &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d segundo barru itxiko da&lt;/b&gt;&lt;/font&gt;. Desinstalatu Kamera-ren eguneratzeak eta berriro saiatu.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d seg</item>
+        <item quantity="other">%1$d seg</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Tenporizadorea aktibatuta (segundo %1$d). Argazkiak gailu honetara transferituko dira.</item>
+        <item quantity="other">Tenporizadorea aktibatuta (%1$d segundo). Argazkiak gailu honetara transferituko dira.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d ziriborro ezabatu?</item>
+        <item quantity="other">%1$d ziriborro ezabatu?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Aurrehautaketa %d-era arte gehitu</item>
+        <item quantity="other">%d aurrehautaketara arte gehitu</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">s%d</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Grabatu %d segundo</item>
+        <item quantity="other">Grabatu %d segundo</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Izoztutako denbora bideoak %d subjekturekin bakarrik grabatu ditzakezu.</item>
+        <item quantity="other">Izoztutako denbora bideoak %d subjekturekin bakarrik grabatu ditzakezu.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s argazki</item>
+        <item quantity="other">%1$s argazki</item>
+    </plurals>
+</resources>

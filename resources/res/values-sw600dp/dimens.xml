@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b78">24dp</dimen>
+    <dimen name="b79">80dp</dimen>
+    <dimen name="b7_">64dp</dimen>
+    <dimen name="b7a">8dp</dimen>
+    <dimen name="b7b">8dp</dimen>
+    <dimen name="b7n">580dp</dimen>
+    <dimen name="bn3">320dp</dimen>
+    <dimen name="bn6">0dp</dimen>
+    <dimen name="bn8">2dp</dimen>
+    <dimen name="bn_">24dp</dimen>
+    <dimen name="bna">576dp</dimen>
+    <dimen name="bnb">320dp</dimen>
+    <dimen name="bne">@dimen/bnd</dimen>
+    <dimen name="bnh">160dp</dimen>
+    <dimen name="cxz">64dp</dimen>
+    <dimen name="d1y">64dp</dimen>
+</resources>

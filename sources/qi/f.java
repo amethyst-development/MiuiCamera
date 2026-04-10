@@ -1,0 +1,58 @@
+package qi;
+
+/* JADX INFO: loaded from: classes6.dex */
+public final class f {
+    public static final int abc_action_bar_title_item = 2131623936;
+    public static final int abc_action_bar_up_container = 2131623937;
+    public static final int abc_action_menu_item_layout = 2131623938;
+    public static final int abc_action_menu_layout = 2131623939;
+    public static final int abc_action_mode_bar = 2131623940;
+    public static final int abc_action_mode_close_item_material = 2131623941;
+    public static final int abc_activity_chooser_view = 2131623942;
+    public static final int abc_activity_chooser_view_list_item = 2131623943;
+    public static final int abc_alert_dialog_button_bar_material = 2131623944;
+    public static final int abc_alert_dialog_material = 2131623945;
+    public static final int abc_alert_dialog_title_material = 2131623946;
+    public static final int abc_cascading_menu_item_layout = 2131623947;
+    public static final int abc_dialog_title_material = 2131623948;
+    public static final int abc_expanded_menu_layout = 2131623949;
+    public static final int abc_list_menu_item_checkbox = 2131623950;
+    public static final int abc_list_menu_item_icon = 2131623951;
+    public static final int abc_list_menu_item_layout = 2131623952;
+    public static final int abc_list_menu_item_radio = 2131623953;
+    public static final int abc_popup_menu_header_item_layout = 2131623954;
+    public static final int abc_popup_menu_item_layout = 2131623955;
+    public static final int abc_screen_content_include = 2131623956;
+    public static final int abc_screen_simple = 2131623957;
+    public static final int abc_screen_simple_overlay_action_mode = 2131623958;
+    public static final int abc_screen_toolbar = 2131623959;
+    public static final int abc_search_dropdown_item_icons_2line = 2131623960;
+    public static final int abc_search_view = 2131623961;
+    public static final int abc_select_dialog_material = 2131623962;
+    public static final int abc_tooltip = 2131623963;
+    public static final int custom_dialog = 2131624011;
+    public static final int miuix_appcompat_arrow_popup_view = 2131624451;
+    public static final int miuix_appcompat_drop_down_popup_list = 2131624457;
+    public static final int miuix_appcompat_guide_popup_content_view = 2131624464;
+    public static final int miuix_appcompat_guide_popup_text_view = 2131624465;
+    public static final int miuix_appcompat_guide_popup_view = 2131624466;
+    public static final int miuix_appcompat_hyper_popup_list = 2131624467;
+    public static final int miuix_appcompat_select_dropdown_popup_singlechoice = 2131624502;
+    public static final int miuix_sbl_simple_indicator = 2131624552;
+    public static final int miuix_sbl_trigger_base_layout = 2131624553;
+    public static final int miuix_sbl_trigger_layout = 2131624554;
+    public static final int miuix_sbl_trigger_loading_progress = 2131624555;
+    public static final int miuix_sbl_trigger_tracking_progress = 2131624556;
+    public static final int miuix_sbl_trigger_tracking_progress_label = 2131624557;
+    public static final int miuix_sbl_trigger_up_layout = 2131624558;
+    public static final int notification_action = 2131624599;
+    public static final int notification_action_tombstone = 2131624600;
+    public static final int notification_template_custom_big = 2131624607;
+    public static final int notification_template_icon_group = 2131624608;
+    public static final int notification_template_part_chronometer = 2131624612;
+    public static final int notification_template_part_time = 2131624613;
+    public static final int select_dialog_item_material = 2131624651;
+    public static final int select_dialog_multichoice_material = 2131624652;
+    public static final int select_dialog_singlechoice_material = 2131624653;
+    public static final int support_simple_spinner_dropdown_item = 2131624670;
+}

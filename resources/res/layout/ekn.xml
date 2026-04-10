@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.internal.CheckableImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ekn"
+    android:layout_width="@dimen/d0k"
+    android:layout_height="@dimen/d0k"
+    android:layout_marginTop="@dimen/cz3"
+    android:layout_marginBottom="@dimen/cz2"
+    style="?attr/aci"/>

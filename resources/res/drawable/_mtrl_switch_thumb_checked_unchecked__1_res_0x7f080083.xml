@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:duration="@integer/e4x"
+    android:startOffset="@integer/e4y"
+    android:valueFrom="@string/g1v"
+    android:valueTo="@string/g1y"
+    android:valueType="pathType"
+    android:propertyName="pathData"/>

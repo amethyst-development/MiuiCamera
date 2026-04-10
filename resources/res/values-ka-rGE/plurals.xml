@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">ფოკუსირებულია. %d სახე გამოვლინდა</item>
+        <item quantity="other">ფოკუსირებულია. %d სახეები გამოვლინდა</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d ფოტო დუბლირებულიდან</item>
+        <item quantity="other">%d ფოტო დუბლირებულიდან</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">ინტერვალი: %d წამი</item>
+        <item quantity="other">ინტერვალი: %d წამი</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">ხანგრძლივობა: %d წუთი</item>
+        <item quantity="other">ხანგრძლივობა: %d წუთი</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">სიჩქარე: %dX</item>
+        <item quantity="other">სიჩქარე: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">ხანგრძლივობა: %d წამი</item>
+        <item quantity="other">ხანგრძლივობა: %d წამი</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">შეყვანილია %d სიმბოლო.</item>
+        <item quantity="other">შეყვანილია %d სიმბოლო.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">შეიყვანეთ %d-მდე სიმბოლო.</item>
+        <item quantity="other">შეიყვანეთ %d-მდე სიმბოლო.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">შეგიძლიათ დააკავშიროთ %d-მდე კამერა იმავე ქსელში</item>
+        <item quantity="other">შეგიძლიათ დააკავშიროთ %d-მდე კამერა იმავე ქსელში</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">შეგიძლიათ დააკავშიროთ %d-მდე მონიტორი იმავე ქსელში</item>
+        <item quantity="other">შეგიძლიათ დააკავშიროთ %d-მდე მონიტორი იმავე ქსელში</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">ამ მომენტში თქვენ შეგიძლიათ შექმნა %d-მდე კლონის.</item>
+        <item quantity="other">ამ მომენტში თქვენ შეგიძლიათ შექმნა %d-მდე კლონის.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">კამერასთან დაკავშირება ვერ ხერხდება.&lt;br&gt;ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d წამში&lt;/b&gt;&lt;/font&gt;. ამის შემდეგ, დაელოდეთ რამდენიმე წუთი და კიდევ სცადეთ.</item>
+        <item quantity="other">კამერასთან დაკავშირება ვერ ხერხდება.&lt;br&gt;ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d წამში&lt;/b&gt;&lt;/font&gt;. ამის შემდეგ, დაელოდეთ რამდენიმე წუთი და კიდევ სცადეთ.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">ეს მოწყობილობა ძალიან გაცხელდა.&lt;br&gt;ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d წამში&lt;/b&gt;&lt;/font&gt;. მიმდინარე პროგრესი შეინახება ავტომატურად.</item>
+        <item quantity="other">ეს მოწყობილობა ძალიან გაცხელდა.&lt;br&gt;ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d წამში&lt;/b&gt;&lt;/font&gt;. მიმდინარე პროგრესი შეინახება ავტომატურად.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">კამერის ვერსია, რომელსაც იყენებთ, არ არის თავსებადი თქვენი მოწყობილობის მოდელთან.&lt;br&gt;აპლიკაცია დაიხურება &lt;font color=#FFCE16&gt;&lt;b&gt;%1$dწმ-ში&lt;/b&gt;&lt;/font&gt;. წაშალეთ კამერის განახლებები და კიდევ სცადეთ.</item>
+        <item quantity="other">კამერის ვერსია, რომელსაც იყენებთ, არ არის თავსებადი თქვენი მოწყობილობის მოდელთან.&lt;br&gt;აპლიკაცია დაიხურება &lt;font color=#FFCE16&gt;&lt;b&gt;%1$dწმ-ში&lt;/b&gt;&lt;/font&gt;. წაშალეთ კამერის განახლებები და კიდევ სცადეთ.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d წთ</item>
+        <item quantity="other">%1$d წთ</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d წმ</item>
+        <item quantity="other">%1$d წმ</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">ჩართულია ტაიმერი (%1$d წმ). ფოტოები გადაეცემა ამ მოწყობილობას.</item>
+        <item quantity="other">ჩართულია ტაიმერი (%1$d წმ). ფოტოები გადაეცემა ამ მოწყობილობას.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">წავშალო %1$d მონახაზი?</item>
+        <item quantity="other">წავშალო %1$d მონახაზი?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">დაამატეთ %d-მდე ფილტრი</item>
+        <item quantity="other">დაამატეთ %d-მდე ფილტრი</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dწმ</item>
+        <item quantity="other">%dწმ</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s წთ</item>
+        <item quantity="other">%1$s წთ</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">ჩაწერეთ %d წამი</item>
+        <item quantity="other">ჩაწერეთ %d წამი</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">თქვენ შეგიძლიათ გადაიღოთ გაყინული ვიდოები მხოლოდ %d საგანი.</item>
+        <item quantity="other">თქვენ შეგიძლიათ გადაიღოთ გაყინული ვიდოები მხოლოდ %d საგანი.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s ფოტო</item>
+        <item quantity="other">%1$s ფოტო</item>
+    </plurals>
+</resources>

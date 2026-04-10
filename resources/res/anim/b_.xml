@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <translatewithclip
+        android:duration="350"
+        app:damping="0.9"
+        app:floatingHeight="@dimen/cm_"
+        app:floatingWidth="@dimen/cmc"
+        app:interpolatorName="springInterpolator"
+        app:isAutoDpi="true"
+        app:response="0.5"
+        app:roundCornerRadius="@dimen/cm5"
+        app:xOffset="0"/>
+    <alpha
+        android:interpolator="@anim/w"
+        android:duration="100"
+        android:startOffset="200"
+        android:fromAlpha="1"
+        android:toAlpha="0"/>
+</set>

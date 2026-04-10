@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bcb">50dp</dimen>
+    <dimen name="bdq">280.8984dp</dimen>
+    <dimen name="bex">93.24dp</dimen>
+    <dimen name="bf5">44.4dp</dimen>
+    <dimen name="bos">369.1484dp</dimen>
+    <dimen name="bp2">222.16dp</dimen>
+    <dimen name="cdq">13.92dp</dimen>
+    <dimen name="cdr">1.16dp</dimen>
+    <dimen name="cds">13.92dp</dimen>
+    <dimen name="cdy">11.6dp</dimen>
+    <dimen name="d3w">29dp</dimen>
+    <dimen name="d3y">152.94dp</dimen>
+    <dimen name="d40">-15dp</dimen>
+    <dimen name="d41">180dp</dimen>
+    <dimen name="d4n">15dp</dimen>
+    <dimen name="d4o">243.9dp</dimen>
+    <dimen name="d4x">80dp</dimen>
+    <dimen name="d5f">700dp</dimen>
+    <dimen name="d5j">80dp</dimen>
+    <dimen name="d5v">9.28dp</dimen>
+    <dimen name="d5x">18.56dp</dimen>
+    <dimen name="d5y">-15dp</dimen>
+    <dimen name="d60">64.96dp</dimen>
+    <dimen name="d61">17dp</dimen>
+    <dimen name="d62">415.25dp</dimen>
+    <dimen name="d65">90.8dp</dimen>
+    <dimen name="d6_">197.9dp</dimen>
+    <dimen name="d7n">41.76dp</dimen>
+    <dimen name="dlm">102dp</dimen>
+</resources>

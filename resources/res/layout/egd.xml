@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.customization.BGTintTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/b94"
+    android:textColor="#d9000000"
+    android:gravity="center"
+    android:background="@drawable/toast_top_tip_bg"
+    android:clickable="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/b8y"
+    android:paddingStart="@dimen/b92"
+    android:paddingEnd="@dimen/b90"
+    android:layout_marginStart="@dimen/b8x"
+    android:layout_marginEnd="@dimen/b8w"/>

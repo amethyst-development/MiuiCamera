@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b7_">48dp</dimen>
+    <dimen name="cf5">450dp</dimen>
+    <dimen name="cf6">600dp</dimen>
+    <dimen name="ch2">10dp</dimen>
+    <dimen name="ch3">10dp</dimen>
+    <dimen name="cxh">24dp</dimen>
+    <dimen name="cxk">24dp</dimen>
+    <dimen name="cyt">20dp</dimen>
+    <dimen name="cyv">4dp</dimen>
+    <dimen name="cyz">96dp</dimen>
+    <dimen name="cz2">0dp</dimen>
+    <dimen name="cz3">0dp</dimen>
+    <dimen name="cz4">104dp</dimen>
+    <dimen name="czb">68dp</dimen>
+    <dimen name="czc">64dp</dimen>
+    <dimen name="czd">32dp</dimen>
+    <dimen name="cze">24dp</dimen>
+    <dimen name="czf">32dp</dimen>
+</resources>

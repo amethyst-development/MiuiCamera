@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="gym" parent="@style/gyl">
+    </style>
+    <style name="h6n" parent="@style/hj0">
+        <item name="android:checkboxStyle">@style/hkc</item>
+        <item name="ol">@drawable/miuix_appcompat_btn_checkbox_dark</item>
+        <item name="om">@bool/b6y</item>
+        <item name="on">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="oo">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+        <item name="ot">@integer/e36</item>
+        <item name="ou">@integer/e38</item>
+        <item name="ov">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ow">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ox">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="oy">@integer/e3_</item>
+        <item name="oz">@integer/e3b</item>
+        <item name="p2">@color/miuix_appcompat_checkable_btn_text_color_stable_dark</item>
+    </style>
+    <style name="h6o" parent="@style/hj1">
+        <item name="android:radioButtonStyle">@style/hkh</item>
+        <item name="ot">@integer/e36</item>
+        <item name="ou">@integer/e38</item>
+        <item name="ov">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ow">@color/miuix_appcompat_checkbox_btn_disable_background_color_dark</item>
+        <item name="ox">@color/miuix_appcompat_checkbox_btn_stroke_color_dark</item>
+        <item name="oy">@integer/e3_</item>
+        <item name="oz">@integer/e3b</item>
+        <item name="p2">@color/miuix_appcompat_checkable_btn_text_color_stable_dark</item>
+        <item name="anm">@bool/b6y</item>
+        <item name="ann">@color/miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark</item>
+        <item name="ano">@color/miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark</item>
+    </style>
+    <style name="h7u" parent="@style/h7t">
+    </style>
+    <style name="heg" parent="@style/hed">
+    </style>
+    <style name="heh" parent="@style/hee">
+    </style>
+    <style name="hei" parent="@style/hef">
+    </style>
+    <style name="hes" parent="@style/her">
+    </style>
+    <style name="hey" parent="@style/heg">
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">3</item>
+        <item name="zo">true</item>
+        <item name="a1p">@style/hll</item>
+        <item name="amk">@style/hes</item>
+    </style>
+    <style name="hf3" parent="@style/hf2">
+        <item name="a1p">@style/hll</item>
+    </style>
+    <style name="hk2" parent="@style/hk1">
+    </style>
+    <style name="hkl" parent="@style/hkk">
+    </style>
+    <style name="hl9" parent="@style/hl8">
+    </style>
+    <style name="hla" parent="@style/hl_">
+    </style>
+    <style name="hlh" parent="@style/hlg">
+    </style>
+    <style name="hlm" parent="@style/hlk">
+    </style>
+    <style name="hlq" parent="@style/hlp">
+    </style>
+    <style name="hlu" parent="@style/hlt">
+    </style>
+    <style name="hm3" parent="@style/hm2">
+    </style>
+    <style name="hm6" parent="@style/hm5">
+    </style>
+    <style name="hsj" parent="@style/hsi">
+    </style>
+    <style name="hsm" parent="@style/hsl">
+    </style>
+    <style name="hsr" parent="@style/hsq">
+    </style>
+    <style name="hsz" parent="@style/hsy">
+    </style>
+    <style name="hth" parent="@style/htg">
+    </style>
+    <style name="hts" parent="@style/htr">
+    </style>
+</resources>

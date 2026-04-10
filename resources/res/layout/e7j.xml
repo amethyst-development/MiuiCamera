@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera2.compat.theme.custom.cv.tab.CapsuleLayoutCV xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:focusable="false"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:target="@+id/bottom_external_mode_capsule_layout">
+    <FrameLayout
+        android:id="@+id/bottom_external_mode_capsule_layout"
+        android:background="@drawable/bg_external_mode_bg_cv"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingEnd="@dimen/cvg">
+        <ImageView
+            android:layout_gravity="end|center_vertical"
+            android:id="@+id/bottom_external_mode_close"
+            android:focusable="false"
+            android:layout_width="@dimen/cvd"
+            android:layout_height="@dimen/cvd"
+            android:src="@drawable/ic_mode_tips_close"
+            android:scaleType="fitXY"/>
+        <com.android.camera.ui.AdaptiveTextView
+            android:textSize="@dimen/cvf"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:layout_gravity="end|center_vertical"
+            android:id="@+id/bottom_external_mode_text"
+            android:focusable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:layout_marginStart="@dimen/cvh"
+            android:layout_marginEnd="@dimen/cvc"
+            android:layout_marginVertical="@dimen/cve"
+            android:fallbackLineSpacing="false"/>
+    </FrameLayout>
+</com.android.camera2.compat.theme.custom.cv.tab.CapsuleLayoutCV>

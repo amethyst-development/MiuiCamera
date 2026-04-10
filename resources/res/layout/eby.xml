@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/manually_item_layout"
+    android:focusable="false"
+    android:layout_width="@dimen/cdu"
+    android:layout_height="@dimen/cdt">
+    <ImageView
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/manually_item_exposure_mode_image"
+        android:visibility="visible"
+        android:layout_width="@dimen/ccr"
+        android:layout_height="@dimen/ccq"
+        android:layout_marginTop="@dimen/ccp"
+        android:src="@drawable/ic_exposure_mode_manual_auto"
+        android:scaleType="centerInside"/>
+</LinearLayout>

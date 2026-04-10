@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:clipChildren="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/mimoji_create_back"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/ic_vector_close_mimoji"
+        android:scaleType="center"
+        android:contentDescription="@string/esg"/>
+    <ProgressBar
+        android:layout_gravity="center"
+        android:id="@+id/v9_recording_progress"
+        android:background="@drawable/bg_thumbnail_loading"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:indeterminateDrawable="@drawable/waiting_progress"
+        style="?android:attr/progressBarStyleLarge"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_gravity="center"
+        android:id="@+id/v9_recording_pause"
+        android:background="@drawable/bg_thumbnail_background_full"
+        android:focusable="false"
+        android:visibility="gone"
+        android:clickable="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/eu9"/>
+</FrameLayout>

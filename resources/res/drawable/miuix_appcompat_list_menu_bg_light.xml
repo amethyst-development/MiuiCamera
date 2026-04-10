@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/miuix_appcompat_list_menu_bg_color_light"/>
+    <corners
+        android:topLeftRadius="@dimen/cmz"
+        android:topRightRadius="@dimen/cmz"/>
+    <padding
+        android:top="@dimen/cmy"
+        android:bottom="@dimen/cmy"/>
+</shape>

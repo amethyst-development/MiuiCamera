@@ -1,0 +1,84 @@
+package com.google.android.exoplayer2.upstream.cache;
+
+import androidx.annotation.Nullable;
+import androidx.annotation.WorkerThread;
+import java.io.File;
+import java.io.IOException;
+import java.util.NavigableSet;
+import java.util.Set;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface Cache {
+    public static final long UID_UNSET = -1;
+
+    public static class CacheException extends IOException {
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public CacheException(String str) {
+            super(str);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        public CacheException(Throwable th2) {
+            super(th2);
+        }
+
+        public CacheException(String str, Throwable th2) {
+            super(str, th2);
+        }
+    }
+
+    public interface Listener {
+        void onSpanAdded(Cache cache, CacheSpan cacheSpan);
+
+        void onSpanRemoved(Cache cache, CacheSpan cacheSpan);
+
+        void onSpanTouched(Cache cache, CacheSpan cacheSpan, CacheSpan cacheSpan2);
+    }
+
+    NavigableSet<CacheSpan> addListener(String str, Listener listener);
+
+    @WorkerThread
+    void applyContentMetadataMutations(String str, ContentMetadataMutations contentMetadataMutations) throws CacheException;
+
+    @WorkerThread
+    void commitFile(File file, long j10) throws CacheException;
+
+    long getCacheSpace();
+
+    long getCachedBytes(String str, long j10, long j11);
+
+    long getCachedLength(String str, long j10, long j11);
+
+    NavigableSet<CacheSpan> getCachedSpans(String str);
+
+    ContentMetadata getContentMetadata(String str);
+
+    Set<String> getKeys();
+
+    long getUid();
+
+    boolean isCached(String str, long j10, long j11);
+
+    @WorkerThread
+    void release();
+
+    void releaseHoleSpan(CacheSpan cacheSpan);
+
+    void removeListener(String str, Listener listener);
+
+    @WorkerThread
+    void removeResource(String str);
+
+    @WorkerThread
+    void removeSpan(CacheSpan cacheSpan);
+
+    @WorkerThread
+    File startFile(String str, long j10, long j11) throws CacheException;
+
+    @WorkerThread
+    CacheSpan startReadWrite(String str, long j10, long j11) throws InterruptedException, CacheException;
+
+    @Nullable
+    @WorkerThread
+    CacheSpan startReadWriteNonBlocking(String str, long j10, long j11) throws CacheException;
+}

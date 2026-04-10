@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:clipChildren="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:elevation="1dp">
+    <FrameLayout
+        android:id="@+id/v9_smart_shutter_button_layout"
+        android:clickable="false"
+        android:clipChildren="false"
+        android:layout_width="@dimen/bex"
+        android:layout_height="@dimen/bex">
+        <com.android.camera.ui.suspendshutter.V9SuspendShutterButton
+            android:id="@+id/v9_smart_shutter_button"
+            android:visibility="invisible"
+            android:clickable="true"
+            android:layout_width="@dimen/bex"
+            android:layout_height="@dimen/bex"
+            android:contentDescription="@string/eu4"/>
+        <ProgressBar
+            android:layout_gravity="center"
+            android:id="@+id/v9_post_processing"
+            android:visibility="gone"
+            android:layout_width="@dimen/beu"
+            android:layout_height="@dimen/beu"
+            android:indeterminateDuration="@integer/e56"
+            style="?android:attr/progressBarStyleLarge"/>
+    </FrameLayout>
+</FrameLayout>

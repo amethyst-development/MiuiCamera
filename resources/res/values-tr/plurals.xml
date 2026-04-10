@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Odaklandı. %d yüz algılandı</item>
+        <item quantity="other">Odaklandı. %d yüz algılandı</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">Bir seri çekimde %d fotoğraf</item>
+        <item quantity="other">Bir seri çekimde %d fotoğraf</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Aralık: %d saniye</item>
+        <item quantity="other">Aralık: %d saniye</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Süre: %d dakika</item>
+        <item quantity="other">Süre: %d dakika</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Hız: %dX</item>
+        <item quantity="other">Hız: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Süre: %d saniye</item>
+        <item quantity="other">Süre: %d saniye</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d karakter girildi.</item>
+        <item quantity="other">%d karakter girildi.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">%d karaktere kadar girin.</item>
+        <item quantity="other">%d karaktere kadar girin.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Aynı ağa %d kadar kamera bağlayabilirsiniz</item>
+        <item quantity="other">Aynı ağa %d kadar kamera bağlayabilirsiniz</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Aynı ağa %d kadar monitör bağlayabilirsiniz</item>
+        <item quantity="other">Aynı ağa %d kadar monitör bağlayabilirsiniz</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Tek seferde %d klona kadar oluşturabilirsiniz.</item>
+        <item quantity="other">Tek seferde %d klona kadar oluşturabilirsiniz.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Kameraya bağlanılamıyor.&lt;br&gt;Bu uygulama &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sn.&lt;/b&gt;&lt;/font&gt; içinde kapatılacaktır. Bundan sonra, bir iki dakika bekleyin ve tekrar deneyin.</item>
+        <item quantity="other">Kameraya bağlanılamıyor.&lt;br&gt;Bu uygulama &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sn.&lt;/b&gt;&lt;/font&gt; içinde kapatılacaktır. Bundan sonra, bir iki dakika bekleyin ve tekrar deneyin.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Bu cihaz şu an çok sıcak.&lt;br&gt;Bu uygulama &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sn.&lt;/b&gt;&lt;/font&gt; içinde kapatılacaktır. Mevcut ilerleme otomatik olarak kaydedildi.</item>
+        <item quantity="other">Bu cihaz şu an çok sıcak.&lt;br&gt;Bu uygulama &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sn.&lt;/b&gt;&lt;/font&gt; içinde kapatılacaktır. Mevcut ilerleme otomatik olarak kaydedildi.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Kullandığınız kamera sürümü cihaz modelinizle uyumlu değil.&lt;br&gt;Uygulama &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sn.&lt;/b&gt;&lt;/font&gt; içinde kapatılacak. Kamera güncellemelerini kaldırın ve tekrar deneyin.</item>
+        <item quantity="other">Kullandığınız kamera sürümü cihaz modelinizle uyumlu değil.&lt;br&gt;Uygulama &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sn.&lt;/b&gt;&lt;/font&gt; içinde kapatılacak. Kamera güncellemelerini kaldırın ve tekrar deneyin.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">%d saniye ileri sar</item>
+        <item quantity="other">%d saniye ileri sar</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">%d saniye geri sar</item>
+        <item quantity="other">%d saniye geri sar</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d dk.</item>
+        <item quantity="other">%1$d dk.</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sn.</item>
+        <item quantity="other">%1$d sn.</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Zamanlayıcı (%1$d sn.) açıldı. Fotoğraflar bu cihaza aktarılacak.</item>
+        <item quantity="other">Zamanlayıcı (%1$d sn.) açıldı. Fotoğraflar bu cihaza aktarılacak.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d taslağı sil?</item>
+        <item quantity="other">%1$d taslağı sil?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">En fazla %d ön ayar ekleyin</item>
+        <item quantity="other">En fazla %d ön ayar ekleyin</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dsn.</item>
+        <item quantity="other">%dsn.</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s dk</item>
+        <item quantity="other">%1$s dk</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d saniye kaydet</item>
+        <item quantity="other">%d saniye kaydet</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Zaman dondurma videolarını yalnızca %d nesne ile çekebilirsiniz.</item>
+        <item quantity="other">Zaman dondurma videolarını yalnızca %d nesneye kadar ile çekebilirsiniz.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s fotoğraf</item>
+        <item quantity="other">%1$s fotoğraf</item>
+    </plurals>
+</resources>

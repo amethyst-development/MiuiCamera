@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:state_enabled="true"
+        android:state_hovered="true">
+        <objectAnimator
+            android:interpolator="?attr/ah6"
+            android:duration="?attr/agw"
+            android:valueTo="@dimen/c5u"
+            android:valueType="floatType"
+            android:propertyName="translationZ"
+            android:startDelay="?attr/agt"/>
+    </item>
+    <item
+        android:state_enabled="true"
+        app:state_dragged="true">
+        <objectAnimator
+            android:interpolator="?attr/ah6"
+            android:duration="?attr/agw"
+            android:valueTo="@dimen/c5s"
+            android:valueType="floatType"
+            android:propertyName="translationZ"
+            android:startDelay="?attr/agt"/>
+    </item>
+    <item>
+        <set>
+            <objectAnimator
+                android:interpolator="?attr/ah6"
+                android:duration="?attr/agq"
+                android:valueTo="0dp"
+                android:valueType="floatType"
+                android:propertyName="translationZ"/>
+        </set>
+    </item>
+    <item>
+        <objectAnimator
+            android:duration="0"
+            android:valueTo="0dp"
+            android:valueType="floatType"
+            android:propertyName="translationZ"/>
+    </item>
+</selector>

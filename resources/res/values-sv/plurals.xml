@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokuserad. %d ansikte detekterat</item>
+        <item quantity="other">Fokuserad. %d ansikten detekterade</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d foto i en fotoserie</item>
+        <item quantity="other">%d foton i en fotoserie</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervall: %d sekund</item>
+        <item quantity="other">Intervall: %d sekunder</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Varaktighet: %d minut</item>
+        <item quantity="other">Varaktighet: %d minuter</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Hastighet: %dX</item>
+        <item quantity="other">Hastighet: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Varaktighet: %d sekund</item>
+        <item quantity="other">Varaktighet: %d sekunder</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Angav %d tecken.</item>
+        <item quantity="other">Angav %d tecken.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Ange upp till %d tecken.</item>
+        <item quantity="other">Ange upp till %d tecken.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Du kan ansluta upp till %d kamera till samma nätverk</item>
+        <item quantity="other">Du kan ansluta upp till %d kameror till samma nätverk</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Du kan ansluta upp till %d monitor till samma nätverk</item>
+        <item quantity="other">Du kan ansluta upp till %d skärmar till samma nätverk</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Du kan skapa upp till %d klon åt gången.</item>
+        <item quantity="other">Du kan skapa upp till %d kloner åt gången.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Det går inte att ansluta till kameran.&lt;br&gt;Denna app kommer att stängas om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Efter detta, vänta en minut eller två och försök igen.</item>
+        <item quantity="other">Det går inte att ansluta till kameran.&lt;br&gt;Denna app kommer att stängas om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunder&lt;/b&gt;&lt;/font&gt;. Efter detta, vänta en minut eller två och försök igen.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Denna enhet är för varm nu.&lt;br&gt;Appen kommer att stängas om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekund&lt;/b&gt;&lt;/font&gt;. Aktuellt förlopp sparades automatiskt.</item>
+        <item quantity="other">Denna enhet är för varm nu.&lt;br&gt;Appen kommer att stängas om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunder&lt;/b&gt;&lt;/font&gt;. Aktuellt förlopp sparades automatiskt.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Kameraversionen dom du använder är inte kompatibel med din enhetsmodell.&lt;br&gt;Appen kommer att stängas om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Avinstallera kamerauppdateringar och försök igen.</item>
+        <item quantity="other">Kameraversionen dom du använder är inte kompatibel med din enhetsmodell.&lt;br&gt;Appen kommer att stängas om &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Avinstallera kamerauppdateringar och försök igen.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Spola framåt %d sekund</item>
+        <item quantity="other">Spola framåt %d sekunder</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Spola tillbaka %d sekund</item>
+        <item quantity="other">Spola tillbaka %d sekunder</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Aktiverade timer (%1$d sekund). Foton kommer att överföras till den här enheten.</item>
+        <item quantity="other">Aktiverade timer (%1$d sekunder). Foton kommer att överföras till den här enheten.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Ta bort %1$d utkast?</item>
+        <item quantity="other">Ta bort %1$d utkast?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Lägg till %d förinställning</item>
+        <item quantity="other">Lägg till %d förinställningar</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s minut</item>
+        <item quantity="other">%1$s minuter</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Spela in %d sekund</item>
+        <item quantity="other">Spela in %d sekunder</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Du kan bara filma tidsfrysningsvideor med %d motiv.</item>
+        <item quantity="other">Du kan filma tidsfrysningsvideor med upp till %d motiv.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s foton</item>
+    </plurals>
+</resources>

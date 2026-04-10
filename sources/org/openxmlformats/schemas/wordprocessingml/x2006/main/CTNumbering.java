@@ -1,0 +1,178 @@
+package org.openxmlformats.schemas.wordprocessingml.x2006.main;
+
+import A.M;
+import java.io.File;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.Reader;
+import java.net.URL;
+import java.util.List;
+import javax.xml.stream.XMLStreamReader;
+import org.apache.xmlbeans.SchemaType;
+import org.apache.xmlbeans.XmlBeans;
+import org.apache.xmlbeans.XmlException;
+import org.apache.xmlbeans.XmlObject;
+import org.apache.xmlbeans.XmlOptions;
+import org.apache.xmlbeans.xml.stream.XMLInputStream;
+import org.apache.xmlbeans.xml.stream.XMLStreamException;
+import org.w3c.dom.Node;
+
+/* JADX INFO: loaded from: classes8.dex */
+public interface CTNumbering extends XmlObject {
+    public static final SchemaType type = (SchemaType) M.i(CTNumbering.class, "schemaorg_apache_xmlbeans.system.sE130CAA0A01A7CDE5A2B4FEB8B311707", "ctnumberingfdf9type");
+
+    public static final class Factory {
+        private Factory() {
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public static CTNumbering newInstance() {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().newInstance(CTNumbering.type, null);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public static XMLInputStream newValidatingXMLInputStream(XMLInputStream xMLInputStream) throws XMLStreamException, XmlException {
+            return XmlBeans.getContextTypeLoader().newValidatingXMLInputStream(xMLInputStream, CTNumbering.type, null);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        public static CTNumbering parse(File file) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(file, CTNumbering.type, (XmlOptions) null);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        public static CTNumbering newInstance(XmlOptions xmlOptions) {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().newInstance(CTNumbering.type, xmlOptions);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        public static XMLInputStream newValidatingXMLInputStream(XMLInputStream xMLInputStream, XmlOptions xmlOptions) throws XMLStreamException, XmlException {
+            return XmlBeans.getContextTypeLoader().newValidatingXMLInputStream(xMLInputStream, CTNumbering.type, xmlOptions);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        public static CTNumbering parse(File file, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(file, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(InputStream inputStream) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(inputStream, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(InputStream inputStream, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(inputStream, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(Reader reader) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(reader, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(Reader reader, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(reader, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(String str) throws XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(str, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(String str, XmlOptions xmlOptions) throws XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(str, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(URL url) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(url, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(URL url, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(url, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(XMLStreamReader xMLStreamReader) throws XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(xMLStreamReader, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(XMLStreamReader xMLStreamReader, XmlOptions xmlOptions) throws XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(xMLStreamReader, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(XMLInputStream xMLInputStream) throws XMLStreamException, XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(xMLInputStream, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(XMLInputStream xMLInputStream, XmlOptions xmlOptions) throws XMLStreamException, XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(xMLInputStream, CTNumbering.type, xmlOptions);
+        }
+
+        public static CTNumbering parse(Node node) throws XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(node, CTNumbering.type, (XmlOptions) null);
+        }
+
+        public static CTNumbering parse(Node node, XmlOptions xmlOptions) throws XmlException {
+            return (CTNumbering) XmlBeans.getContextTypeLoader().parse(node, CTNumbering.type, xmlOptions);
+        }
+    }
+
+    CTAbstractNum addNewAbstractNum();
+
+    CTNum addNewNum();
+
+    CTDecimalNumber addNewNumIdMacAtCleanup();
+
+    CTNumPicBullet addNewNumPicBullet();
+
+    CTAbstractNum getAbstractNumArray(int i10);
+
+    CTAbstractNum[] getAbstractNumArray();
+
+    List<CTAbstractNum> getAbstractNumList();
+
+    CTNum getNumArray(int i10);
+
+    CTNum[] getNumArray();
+
+    CTDecimalNumber getNumIdMacAtCleanup();
+
+    List<CTNum> getNumList();
+
+    CTNumPicBullet getNumPicBulletArray(int i10);
+
+    CTNumPicBullet[] getNumPicBulletArray();
+
+    List<CTNumPicBullet> getNumPicBulletList();
+
+    CTAbstractNum insertNewAbstractNum(int i10);
+
+    CTNum insertNewNum(int i10);
+
+    CTNumPicBullet insertNewNumPicBullet(int i10);
+
+    boolean isSetNumIdMacAtCleanup();
+
+    void removeAbstractNum(int i10);
+
+    void removeNum(int i10);
+
+    void removeNumPicBullet(int i10);
+
+    void setAbstractNumArray(int i10, CTAbstractNum cTAbstractNum);
+
+    void setAbstractNumArray(CTAbstractNum[] cTAbstractNumArr);
+
+    void setNumArray(int i10, CTNum cTNum);
+
+    void setNumArray(CTNum[] cTNumArr);
+
+    void setNumIdMacAtCleanup(CTDecimalNumber cTDecimalNumber);
+
+    void setNumPicBulletArray(int i10, CTNumPicBullet cTNumPicBullet);
+
+    void setNumPicBulletArray(CTNumPicBullet[] cTNumPicBulletArr);
+
+    int sizeOfAbstractNumArray();
+
+    int sizeOfNumArray();
+
+    int sizeOfNumPicBulletArray();
+
+    void unsetNumIdMacAtCleanup();
+}

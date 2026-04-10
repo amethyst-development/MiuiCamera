@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pathInterpolator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:controlX1="@dimen/caz"
+    android:controlY1="@dimen/cb1"
+    android:controlX2="@dimen/cb0"
+    android:controlY2="@dimen/cb2"/>

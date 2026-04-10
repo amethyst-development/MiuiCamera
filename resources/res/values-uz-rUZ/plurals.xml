@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokus qilindi. %d ta yuz aniqlandi</item>
+        <item quantity="other">Fokus qilindi. %d ta yuz aniqlandi</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d ta seriya rasmi</item>
+        <item quantity="other">%d ta seriya rasmi</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Interval: %d soniya</item>
+        <item quantity="other">Interval: %d soniya</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Davomiylik: %d daqiqa</item>
+        <item quantity="other">Davomiylik: %d daqiqa</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Tezlik: %dX</item>
+        <item quantity="other">Tezlik: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Davomiylik: %d soniya</item>
+        <item quantity="other">Davomiylik: %d soniya</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d belgi kiritildi.</item>
+        <item quantity="other">%d belgi kiritildi.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">%d ta belgigacha kiriting.</item>
+        <item quantity="other">%d ta belgigacha kiriting.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Siz bitta tarmoqqa %d tagacha kamerani ulashingiz mumkin</item>
+        <item quantity="other">Siz bitta tarmoqqa %d tagacha kamerani ulashingiz mumkin</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Siz bitta tarmoqqa %d tagacha monitorni ulashingiz mumkin</item>
+        <item quantity="other">Siz bitta tarmoqqa %d tagacha monitorni ulashingiz mumkin</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Bir vaqtning o‘zida %d ta klonni yaratishingiz mumkin.</item>
+        <item quantity="other">Bir vaqtning o‘zida %d ta klonni yaratishingiz mumkin.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Kameraga bog‘lab bo‘lmadi.&lt;br&gt;Ushbu ilova &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d son ichida yopiladi&lt;/b&gt;&lt;/font&gt;. Undan so‘ng, birozdan so‘ng takrorlang.</item>
+        <item quantity="other">Kameraga bog‘lab bo‘lmadi.&lt;br&gt;Ushbu ilova &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d son ichida yopiladi&lt;/b&gt;&lt;/font&gt;. Undan so‘ng, birozdan so‘ng takrorlang.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Ushbu qurilma judo issue.&lt;br&gt;Ushbu qurilma &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d son ichida yopiladi&lt;/b&gt;&lt;/font&gt;. Joriy taraqqiyot avtomatik tarzda saqlandi.</item>
+        <item quantity="other">Ushbu qurilma judo issue.&lt;br&gt;Ushbu qurilma &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d son ichida yopiladi&lt;/b&gt;&lt;/font&gt;. Joriy taraqqiyot avtomatik tarzda saqlandi.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Siz foydalanayotgan kamera versiyasi qurilmangiz modeliga mos kelmaydi.&lt;br&gt;Ilova &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d &lt;/b&gt;&lt;/font&gt;sekunddan keyin yopiladi. Kamera yangilanishlarini o‘chirib tashlang va qayta urinib ko‘ring.</item>
+        <item quantity="other">Siz foydalanayotgan Kamera versiyasi qurilmangiz modeliga mos kelmaydi.&lt;br&gt;Ilova &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d &lt;/b&gt;&lt;/font&gt; sekundda yopiladi. Uninstall Camera updates and try again.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d daq</item>
+        <item quantity="other">%1$d daq</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d son</item>
+        <item quantity="other">%1$d son</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">(%1$d sec)Taymer yoqilgan. Rasmlar ushbu qurilmaga o‘tkaziladi.</item>
+        <item quantity="other">(%1$d secs) Taymer yoqilgan. Rasmlar ushbu qurilmaga o‘tkaziladi.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d ta qarolama o‘chirilsinmi?</item>
+        <item quantity="other">%1$d ta qarolama o‘chirilsinmi?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Oldindan oʻrnatilgan %d tagacha qo&apos;shing</item>
+        <item quantity="other">Oldindan o&apos;rnatilgan %d tagacha qo&apos;shing</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d son</item>
+        <item quantity="other">%d son</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s daq</item>
+        <item quantity="other">%1$s daq</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d soniya yozish</item>
+        <item quantity="other">%d soniya yozish</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Faqat %d ta odamni videolarini muzlatishingiz mumkin.</item>
+        <item quantity="other">Faqat %d ta odamni videolarini muzlatishingiz mumkin.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s ta rasm</item>
+        <item quantity="other">%1$s ta rasm</item>
+    </plurals>
+</resources>

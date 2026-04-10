@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cgh">300dp</dimen>
+    <dimen name="cgi">300dp</dimen>
+    <dimen name="cis">80dp</dimen>
+    <dimen name="cit">94dp</dimen>
+    <dimen name="cix">8sp</dimen>
+    <dimen name="cj0">8sp</dimen>
+    <dimen name="cr4">4.5dp</dimen>
+</resources>

@@ -1,0 +1,65 @@
+package com.bumptech.glide.util.pool;
+
+import androidx.annotation.NonNull;
+
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class StateVerifier {
+    private static final boolean DEBUG = false;
+
+    public static class DebugStateVerifier extends StateVerifier {
+        private volatile RuntimeException recycledAtStackTraceException;
+
+        public DebugStateVerifier() {
+            super();
+        }
+
+        @Override // com.bumptech.glide.util.pool.StateVerifier
+        public void setRecycled(boolean z4) {
+            if (z4) {
+                this.recycledAtStackTraceException = new RuntimeException("Released");
+            } else {
+                this.recycledAtStackTraceException = null;
+            }
+        }
+
+        @Override // com.bumptech.glide.util.pool.StateVerifier
+        public void throwIfRecycled() {
+            if (this.recycledAtStackTraceException != null) {
+                throw new IllegalStateException("Already released", this.recycledAtStackTraceException);
+            }
+        }
+    }
+
+    public static class DefaultStateVerifier extends StateVerifier {
+        private volatile boolean isReleased;
+
+        public DefaultStateVerifier() {
+            super();
+        }
+
+        @Override // com.bumptech.glide.util.pool.StateVerifier
+        public void setRecycled(boolean z4) {
+            this.isReleased = z4;
+        }
+
+        @Override // com.bumptech.glide.util.pool.StateVerifier
+        public void throwIfRecycled() {
+            if (this.isReleased) {
+                throw new IllegalStateException("Already released");
+            }
+        }
+    }
+
+    @NonNull
+    public static StateVerifier newInstance() {
+        return new DefaultStateVerifier();
+    }
+
+    public abstract void setRecycled(boolean z4);
+
+    public abstract void throwIfRecycled();
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    private StateVerifier() {
+    }
+}

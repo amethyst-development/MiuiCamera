@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/b95"
+    android:textColor="#ffffff"
+    android:gravity="center"
+    android:layout_gravity="center_horizontal"
+    android:background="@drawable/toast_top_recommend_tip_bg_cv"
+    android:clickable="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/b8z"
+    android:layout_centerHorizontal="true"
+    android:paddingStart="@dimen/b93"
+    android:paddingEnd="@dimen/b91"
+    android:layout_marginStart="@dimen/dpv"
+    android:layout_marginEnd="@dimen/dpv"/>

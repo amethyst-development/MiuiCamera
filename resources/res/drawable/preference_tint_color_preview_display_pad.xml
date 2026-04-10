@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:name="preview"
+    android:src="@drawable/preference_tint_color_preview_image_pad"
+    android:height="430dp"
+    android:width="644dp"
+    android:tileMode="disabled"
+    android:viewportWidth="644"
+    android:viewportHeight="430"/>

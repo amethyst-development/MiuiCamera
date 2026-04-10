@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="end"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/bxy"
+    android:layoutDirection="ltr">
+    <ImageButton
+        android:id="@+id/glq"
+        android:background="@drawable/gallery_share_or_delete_button_background"
+        android:layout_width="@dimen/bxy"
+        android:layout_height="@dimen/bxy"
+        android:src="@drawable/gallery_item_share"
+        android:scaleType="centerInside"
+        android:layout_marginEnd="@dimen/bxx"/>
+    <ImageButton
+        android:id="@+id/delete"
+        android:background="@drawable/gallery_share_or_delete_button_background"
+        android:layout_width="@dimen/bxy"
+        android:layout_height="@dimen/bxy"
+        android:src="@drawable/gallery_item_delete"
+        android:scaleType="centerInside"/>
+</LinearLayout>

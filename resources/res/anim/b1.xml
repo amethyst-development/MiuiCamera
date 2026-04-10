@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:duration="450">
+    <translatewithclip
+        app:damping="0.85"
+        app:floatingHeight="@dimen/cm9"
+        app:floatingWidth="@dimen/cmb"
+        app:interpolatorName="springInterpolator"
+        app:response="0.66"
+        app:roundCornerRadius="@dimen/cm6"
+        app:xOffset="0"/>
+</set>

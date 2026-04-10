@@ -1,0 +1,104 @@
+package com.bumptech.glide.load.data;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.VisibleForTesting;
+import com.bumptech.glide.load.engine.bitmap_recycle.ArrayPool;
+import java.io.IOException;
+import java.io.OutputStream;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class BufferedOutputStream extends OutputStream {
+    private ArrayPool arrayPool;
+    private byte[] buffer;
+    private int index;
+
+    @NonNull
+    private final OutputStream out;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    public BufferedOutputStream(@NonNull OutputStream outputStream, @NonNull ArrayPool arrayPool) {
+        this(outputStream, arrayPool, 65536);
+    }
+
+    private void flushBuffer() throws IOException {
+        int i10 = this.index;
+        if (i10 > 0) {
+            this.out.write(this.buffer, 0, i10);
+            this.index = 0;
+        }
+    }
+
+    private void maybeFlushBuffer() throws IOException {
+        if (this.index == this.buffer.length) {
+            flushBuffer();
+        }
+    }
+
+    private void release() {
+        byte[] bArr = this.buffer;
+        if (bArr != null) {
+            this.arrayPool.put(bArr);
+            this.buffer = null;
+        }
+    }
+
+    @Override // java.io.OutputStream, java.io.Closeable, java.lang.AutoCloseable
+    public void close() throws IOException {
+        try {
+            flush();
+            this.out.close();
+            release();
+        } catch (Throwable th2) {
+            this.out.close();
+            throw th2;
+        }
+    }
+
+    @Override // java.io.OutputStream, java.io.Flushable
+    public void flush() throws IOException {
+        flushBuffer();
+        this.out.flush();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @Override // java.io.OutputStream
+    public void write(int i10) throws IOException {
+        byte[] bArr = this.buffer;
+        int i11 = this.index;
+        this.index = i11 + 1;
+        bArr[i11] = (byte) i10;
+        maybeFlushBuffer();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    @VisibleForTesting
+    public BufferedOutputStream(@NonNull OutputStream outputStream, ArrayPool arrayPool, int i10) {
+        this.out = outputStream;
+        this.arrayPool = arrayPool;
+        this.buffer = (byte[]) arrayPool.get(i10, byte[].class);
+    }
+
+    @Override // java.io.OutputStream
+    public void write(@NonNull byte[] bArr) throws IOException {
+        write(bArr, 0, bArr.length);
+    }
+
+    @Override // java.io.OutputStream
+    public void write(@NonNull byte[] bArr, int i10, int i11) throws IOException {
+        int i12 = 0;
+        do {
+            int i13 = i11 - i12;
+            int i14 = i10 + i12;
+            int i15 = this.index;
+            if (i15 == 0 && i13 >= this.buffer.length) {
+                this.out.write(bArr, i14, i13);
+                return;
+            }
+            int iMin = Math.min(i13, this.buffer.length - i15);
+            System.arraycopy(bArr, i14, this.buffer, this.index, iMin);
+            this.index += iMin;
+            i12 += iMin;
+            maybeFlushBuffer();
+        } while (i12 < i11);
+    }
+}

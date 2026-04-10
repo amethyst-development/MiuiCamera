@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingTop="@dimen/dkl"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.android.camera.fragment.watermark.wmSettingV2.signature.keyboard.recyclerview.SingleChoiceRecyclerView
+        android:layout_gravity="center"
+        android:id="@+id/text_edit_dialog_tab_font_recycler"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"/>
+</FrameLayout>

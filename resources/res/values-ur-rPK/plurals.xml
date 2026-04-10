@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">فوکس کیا گیا۔ %d چہرہ ملا</item>
+        <item quantity="other">فوکس کیا گیا۔ %d چہرے ملے</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">برسٹ شاٹ میں %d فوٹو</item>
+        <item quantity="other">برسٹ شاٹ میں %d فوٹوز</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">وقفہ: %d سیکنڈ</item>
+        <item quantity="other">وقفہ: %d سیکنڈز</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">مدت %d منٹ</item>
+        <item quantity="other">مدت %d منٹ</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">رفتار: %dX</item>
+        <item quantity="other">رفتار: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">دورانیہ: %d سیکنڈ</item>
+        <item quantity="other">دورانیہ: %d سیکنڈ</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d حرف داخل کیا گیا</item>
+        <item quantity="other">%d حرف داخل کیے گئے</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">%d حرف تک درج کریں۔</item>
+        <item quantity="other">%d حروف تک درج کریں۔</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">آپ ایک ہی نیٹ ورک سے %d کیمرہ تک مربوط کر سکتے ہیں</item>
+        <item quantity="other">آپ ایک ہی نیٹ ورک سے %d کیمرے تک مربوط کر سکتے ہیں</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">آپ ایک ہی نیٹ ورک سے %d مانیٹر تک مربوط کر سکتے ہیں</item>
+        <item quantity="other">آپ ایک ہی نیٹ ورک سے %d مانیٹرز تک مربوط کر سکتے ہیں</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">آپ ایک بار میں %d کلون تک بنا سکتے ہیں۔</item>
+        <item quantity="other">آپ ایک بار میں %d کلون تک بنا سکتے ہیں۔</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">کیمرہ سے مربوط نہیں کر سکتے۔&lt;br&gt;یہ ایپ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d سیکنڈ&lt;/b&gt;&lt;/font&gt; میں بند ہو جائے گی۔ اس کے بعد, ایک یا دو منٹ انتظار کریں اور دوبارہ کوشش کریں۔</item>
+        <item quantity="other">کیمرہ سے مربوط نہیں کر سکتے۔&lt;br&gt;یہ ایپ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d سیکنڈ&lt;/b&gt;&lt;/font&gt; میں بند ہو جائے گی۔ اس کے بعد, ایک یا دو منٹ انتظار کریں اور دوبارہ کوشش کریں۔</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">یہ ڈیوائس ابھی بہت گرم ہے۔&lt;br&gt;ایپ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d سیکنڈ&lt;/b&gt;&lt;/font&gt; میں بند ہو جائے گی۔ موجودہ پیش رفت خودکار طور پر محفوظ ہو گئی تھی۔</item>
+        <item quantity="other">یہ ڈیوائس ابھی بہت گرم ہے۔&lt;br&gt;ایپ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d سیکنڈ&lt;/b&gt;&lt;/font&gt; میں بند ہو جائے گی۔ موجودہ پیش رفت خودکار طور پر محفوظ ہو گئی تھی۔</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">جو کیمرہ ورژن آپ استعمال کر رہے ہیں وہ آپ کے ڈیوائس کے ساتھ موافق نہیں ہے۔&lt;br&gt;ایپ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d سیکنڈ&lt;/b&gt;&lt;/font&gt; میں بند ہو جائے گی۔ کیمرہ اپ ڈیٹس ان انسٹال کریں اور دوبارہ کوشش کریں۔</item>
+        <item quantity="other">جو کیمرہ ورژن آپ استعمال کر رہے ہیں وہ آپ کے ڈیوائس کے ساتھ موافق نہیں ہے۔&lt;br&gt;ایپ &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d سیکنڈ&lt;/b&gt;&lt;/font&gt; میں بند ہو جائے گی۔ کیمرہ اپ ڈیٹس ان انسٹال کریں اور دوبارہ کوشش کریں۔</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d منٹ</item>
+        <item quantity="other">%1$d منٹ</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">‎%1$d سیکنڈ</item>
+        <item quantity="other">‎%1$d سیکنڈ</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">ٹائمر آن کیا گیا (%1$d سیکنڈ)۔ فوٹوز اس ڈیوائس پر منتقل کی جائیں گی۔</item>
+        <item quantity="other">ٹائمر آن کیا گیا (%1$d سیکنڈ)۔ فوٹوز اس ڈیوائس پر منتقل کی جائیں گی۔</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">%1$d ڈرافٹ حذف کریں؟</item>
+        <item quantity="other">%1$d ڈرافٹس حذف کریں؟</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">%d پری سیٹ تک شامل کریں</item>
+        <item quantity="other">%d پری سیٹ تک شامل کریں</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dسیکنڈ</item>
+        <item quantity="other">%dسیکنڈ</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s منٹ</item>
+        <item quantity="other">%1$s منٹ</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d سیکنڈ ریکارڈ کریں</item>
+        <item quantity="other">%d سیکنڈز ریکارڈ کریں</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">آپ وقت منجمد ویڈیوز کو صرف %d موضوع کے ساتھ شوٹ کر سکتے ہیں۔</item>
+        <item quantity="other">آپ وقت منجمد ویڈیوز کو صرف %d موضوعات کے ساتھ شوٹ کر سکتے ہیں۔</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s فوٹو</item>
+        <item quantity="other">%1$s فوٹوز</item>
+    </plurals>
+</resources>

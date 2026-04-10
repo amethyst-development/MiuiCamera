@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/makeup_item_bg"
+    android:focusable="false"
+    android:layout_width="@dimen/bcn"
+    android:layout_height="@dimen/bcn">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/container_wrapper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.android.camera.ui.ColorImageView
+            android:id="@+id/makeup_item_icon"
+            android:layout_width="@dimen/bcl"
+            android:layout_height="@dimen/bcl"
+            android:scaleType="center"/>
+        <com.android.camera.ui.AdaptiveTextView
+            android:textSize="@dimen/bv4"
+            android:textColor="@color/beautycamera_beauty_advanced_item_text_normal"
+            android:ellipsize="marquee"
+            android:gravity="center_horizontal"
+            android:id="@+id/makeup_item_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/bct"
+            android:singleLine="true"
+            android:includeFontPadding="false"
+            android:shadowColor="@color/alpha70_black"
+            android:shadowRadius="@dimen/ddx"
+            android:marqueeRepeatLimit="marquee_forever"/>
+    </LinearLayout>
+</LinearLayout>

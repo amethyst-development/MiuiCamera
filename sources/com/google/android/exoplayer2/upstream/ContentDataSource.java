@@ -1,0 +1,207 @@
+package com.google.android.exoplayer2.upstream;
+
+import android.content.ContentResolver;
+import android.content.Context;
+import android.content.res.AssetFileDescriptor;
+import android.net.Uri;
+import android.os.Bundle;
+import androidx.annotation.Nullable;
+import com.google.android.exoplayer2.PlaybackException;
+import com.google.android.exoplayer2.util.Util;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.nio.channels.FileChannel;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class ContentDataSource extends BaseDataSource {
+
+    @Nullable
+    private AssetFileDescriptor assetFileDescriptor;
+    private long bytesRemaining;
+
+    @Nullable
+    private FileInputStream inputStream;
+    private boolean opened;
+    private final ContentResolver resolver;
+
+    @Nullable
+    private Uri uri;
+
+    public static class ContentDataSourceException extends DataSourceException {
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+        @Deprecated
+        public ContentDataSourceException(IOException iOException) {
+            this(iOException, 2000);
+        }
+
+        /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+        public ContentDataSourceException(@Nullable IOException iOException, int i10) {
+            super(iOException, i10);
+        }
+    }
+
+    public ContentDataSource(Context context) {
+        super(false);
+        this.resolver = context.getContentResolver();
+    }
+
+    /* JADX DEBUG: Another duplicated slice has different insns count: {[IPUT, IGET]}, finally: {[IPUT, IGET, IPUT, INVOKE, IF] complete} */
+    /* JADX DEBUG: Finally have unexpected throw blocks count: 3, expect 1 */
+    @Override // com.google.android.exoplayer2.upstream.DataSource
+    public void close() throws ContentDataSourceException {
+        this.uri = null;
+        try {
+            try {
+                FileInputStream fileInputStream = this.inputStream;
+                if (fileInputStream != null) {
+                    fileInputStream.close();
+                }
+                this.inputStream = null;
+                try {
+                    try {
+                        AssetFileDescriptor assetFileDescriptor = this.assetFileDescriptor;
+                        if (assetFileDescriptor != null) {
+                            assetFileDescriptor.close();
+                        }
+                    } catch (IOException e) {
+                        throw new ContentDataSourceException(e, 2000);
+                    }
+                } finally {
+                    this.assetFileDescriptor = null;
+                    if (this.opened) {
+                        this.opened = false;
+                        transferEnded();
+                    }
+                }
+            } catch (IOException e2) {
+                throw new ContentDataSourceException(e2, 2000);
+            }
+        } catch (Throwable th2) {
+            this.inputStream = null;
+            try {
+                try {
+                    AssetFileDescriptor assetFileDescriptor2 = this.assetFileDescriptor;
+                    if (assetFileDescriptor2 != null) {
+                        assetFileDescriptor2.close();
+                    }
+                    this.assetFileDescriptor = null;
+                    if (this.opened) {
+                        this.opened = false;
+                        transferEnded();
+                    }
+                    throw th2;
+                } catch (IOException e4) {
+                    throw new ContentDataSourceException(e4, 2000);
+                }
+            } finally {
+                this.assetFileDescriptor = null;
+                if (this.opened) {
+                    this.opened = false;
+                    transferEnded();
+                }
+            }
+        }
+    }
+
+    @Override // com.google.android.exoplayer2.upstream.DataSource
+    @Nullable
+    public Uri getUri() {
+        return this.uri;
+    }
+
+    @Override // com.google.android.exoplayer2.upstream.DataSource
+    public long open(DataSpec dataSpec) throws ContentDataSourceException {
+        AssetFileDescriptor assetFileDescriptorOpenAssetFileDescriptor;
+        try {
+            Uri uri = dataSpec.uri;
+            this.uri = uri;
+            transferInitializing(dataSpec);
+            if ("content".equals(dataSpec.uri.getScheme())) {
+                Bundle bundle = new Bundle();
+                bundle.putBoolean("android.provider.extra.ACCEPT_ORIGINAL_MEDIA_FORMAT", true);
+                assetFileDescriptorOpenAssetFileDescriptor = this.resolver.openTypedAssetFileDescriptor(uri, "*/*", bundle);
+            } else {
+                assetFileDescriptorOpenAssetFileDescriptor = this.resolver.openAssetFileDescriptor(uri, "r");
+            }
+            this.assetFileDescriptor = assetFileDescriptorOpenAssetFileDescriptor;
+            if (assetFileDescriptorOpenAssetFileDescriptor == null) {
+                throw new ContentDataSourceException(new IOException("Could not open file descriptor for: " + uri), 2000);
+            }
+            long length = assetFileDescriptorOpenAssetFileDescriptor.getLength();
+            FileInputStream fileInputStream = new FileInputStream(assetFileDescriptorOpenAssetFileDescriptor.getFileDescriptor());
+            this.inputStream = fileInputStream;
+            if (length != -1 && dataSpec.position > length) {
+                throw new ContentDataSourceException(null, 2008);
+            }
+            long startOffset = assetFileDescriptorOpenAssetFileDescriptor.getStartOffset();
+            long jSkip = fileInputStream.skip(dataSpec.position + startOffset) - startOffset;
+            if (jSkip != dataSpec.position) {
+                throw new ContentDataSourceException(null, 2008);
+            }
+            if (length == -1) {
+                FileChannel channel = fileInputStream.getChannel();
+                long size = channel.size();
+                if (size == 0) {
+                    this.bytesRemaining = -1L;
+                } else {
+                    long jPosition = size - channel.position();
+                    this.bytesRemaining = jPosition;
+                    if (jPosition < 0) {
+                        throw new ContentDataSourceException(null, 2008);
+                    }
+                }
+            } else {
+                long j10 = length - jSkip;
+                this.bytesRemaining = j10;
+                if (j10 < 0) {
+                    throw new ContentDataSourceException(null, 2008);
+                }
+            }
+            long jMin = dataSpec.length;
+            if (jMin != -1) {
+                long j11 = this.bytesRemaining;
+                if (j11 != -1) {
+                    jMin = Math.min(j11, jMin);
+                }
+                this.bytesRemaining = jMin;
+            }
+            this.opened = true;
+            transferStarted(dataSpec);
+            long j12 = dataSpec.length;
+            return j12 != -1 ? j12 : this.bytesRemaining;
+        } catch (ContentDataSourceException e) {
+            throw e;
+        } catch (IOException e2) {
+            throw new ContentDataSourceException(e2, e2 instanceof FileNotFoundException ? PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND : 2000);
+        }
+    }
+
+    @Override // com.google.android.exoplayer2.upstream.DataReader
+    public int read(byte[] bArr, int i10, int i11) throws ContentDataSourceException {
+        if (i11 == 0) {
+            return 0;
+        }
+        long j10 = this.bytesRemaining;
+        if (j10 == 0) {
+            return -1;
+        }
+        if (j10 != -1) {
+            try {
+                i11 = (int) Math.min(j10, i11);
+            } catch (IOException e) {
+                throw new ContentDataSourceException(e, 2000);
+            }
+        }
+        int i12 = ((FileInputStream) Util.castNonNull(this.inputStream)).read(bArr, i10, i11);
+        if (i12 == -1) {
+            return -1;
+        }
+        long j11 = this.bytesRemaining;
+        if (j11 != -1) {
+            this.bytesRemaining = j11 - ((long) i12);
+        }
+        bytesTransferred(i12);
+        return i12;
+    }
+}

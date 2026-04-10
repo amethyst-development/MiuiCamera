@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/androidx_core_ripple_material_light">
+    <item android:id="@android:id/mask">
+        <inset
+            android:insetLeft="@dimen/bjg"
+            android:insetRight="@dimen/bjg"
+            android:insetTop="@dimen/bjh"
+            android:insetBottom="@dimen/bjh">
+            <shape android:shape="rectangle">
+                <corners android:radius="@dimen/bjk"/>
+                <solid android:color="@android:color/white"/>
+                <padding
+                    android:left="@dimen/bji"
+                    android:top="@dimen/bjj"
+                    android:right="@dimen/bji"
+                    android:bottom="@dimen/bjj"/>
+            </shape>
+        </inset>
+    </item>
+</ripple>

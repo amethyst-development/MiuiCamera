@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:id="@+id/vv_preview_layout"
+        android:clipChildren="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.viewpager.widget.ViewPager
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/vv_viewpager"
+            android:clipChildren="false"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dwh"
+            android:layout_marginBottom="@dimen/dwc"/>
+    </FrameLayout>
+</LinearLayout>

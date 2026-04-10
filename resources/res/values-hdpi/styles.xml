@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="h2l" parent="@style/h2m">
+        <item name="ku">18.66dp</item>
+        <item name="yl">24dp</item>
+        <item name="a41">3.33dp</item>
+    </style>
+</resources>

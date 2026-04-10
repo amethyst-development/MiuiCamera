@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/day_night_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/db0"
+    android:paddingVertical="@dimen/db1">
+    <TextView
+        android:textSize="@dimen/dax"
+        android:textStyle="bold"
+        android:id="@+id/history_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</FrameLayout>

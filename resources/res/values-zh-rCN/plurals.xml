@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">对焦完成，检测到%d张人脸</item>
+        <item quantity="other">对焦完成，检测到%d张人脸</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="other">拍摄张数%d张</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="other">时间间隔%d秒</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="other">时长%d分钟</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="other">速度%d倍</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="other">录制时间%d秒</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="other">已输入%d字符</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="other">最多可输入%d字符</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="other">同一网络下最多支持接入%d台摄像机</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="other">同一网络下最多支持接入%d台监视器</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">最多支持%d个分身</item>
+        <item quantity="other">最多支持%d个分身</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="other">无法连接到相机，&lt;br&gt;应用将在&lt;font color=#FFCE16&gt;&lt;b&gt;%1$ds&lt;/b&gt;&lt;/font&gt;后退出，请稍后重试。</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="other">设备温度过高，&lt;br&gt;应用将在&lt;font color=#FFCE16&gt;&lt;b&gt;%1$ds&lt;/b&gt;&lt;/font&gt;后退出，拍摄进度已自动保存。</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="other">当前相机版本和机型不匹配，&lt;br&gt;应用将在&lt;font color=#FFCE16&gt;&lt;b&gt;%1$ds&lt;/b&gt;&lt;/font&gt;后退出，请卸载该版本后使用。</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">快进 %d 秒</item>
+        <item quantity="other">快进 %d 秒</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">快退 %d 秒</item>
+        <item quantity="other">快退 %d 秒</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="other">已默认开启倒计时%1$ds拍摄，并自动传输照片至本机</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="other">是否删除%1$d项草稿？</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="other">最多支持添加%d个预设</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d 条新通知</item>
+        <item quantity="other">%d 条新通知</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="other">%dS</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="other">%1$s分钟</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="other">%d秒录制</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">仅支持 %d 个人像拍摄</item>
+        <item quantity="other">仅支持 %d 个人像拍摄</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s张</item>
+        <item quantity="other">%1$s张</item>
+    </plurals>
+</resources>

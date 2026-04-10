@@ -1,0 +1,21 @@
+package y1;
+
+import c1.AbstractC1415d;
+import c1.o;
+import com.android.camera.fragment.top.FragmentTopAlert;
+import com.android.camera.jacoco.JacocoForceIgnore;
+
+/* JADX INFO: renamed from: y1.b, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C3654b extends AbstractC1415d {
+    @Override // c1.AbstractC1415d, c1.m
+    @JacocoForceIgnore
+    public final int b(o oVar) {
+        return 0;
+    }
+
+    @Override // c1.k
+    public final int getModuleId() {
+        return FragmentTopAlert.FRAGMENT_INFO;
+    }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/style_item_type_layout"
+    android:layout_width="match_parent"
+    android:layout_height="34dp"
+    android:paddingHorizontal="10dp">
+    <com.android.camera.ui.ColorImageView
+        android:id="@+id/manual_item_icon"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"/>
+    <com.android.camera.ui.ScrollTextview
+        android:textSize="@dimen/djy"
+        android:textColor="@color/white"
+        android:ellipsize="marquee"
+        android:gravity="center"
+        android:id="@+id/manual_item_value"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:singleLine="true"
+        android:textDirection="ltr"
+        android:layout_marginStart="2dp"/>
+</LinearLayout>

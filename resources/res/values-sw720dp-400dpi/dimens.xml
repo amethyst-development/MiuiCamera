@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b9i">40dp</dimen>
+    <dimen name="bds">228.5dp</dimen>
+    <dimen name="ccx">17.17dp</dimen>
+    <dimen name="ccz">17.17dp</dimen>
+    <dimen name="cup">102dp</dimen>
+    <dimen name="d39">149.573dp</dimen>
+    <dimen name="d4m">30.3dp</dimen>
+    <dimen name="d57">55.56dp</dimen>
+    <dimen name="d67">68.69dp</dimen>
+    <dimen name="d68">98.99dp</dimen>
+    <dimen name="d89">23.92dp</dimen>
+</resources>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Imezingatia. Uso %d umetambuliwa</item>
+        <item quantity="other">Imezingatia. Nyuso %d zimetambuliwa</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">Picha %d ilipigwa kwa picha ya mfululizo</item>
+        <item quantity="other">Picha %d zilipigwa kwa picha ya mfululizo</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Kipindi cha muda: sekunde %d</item>
+        <item quantity="other">Kipindi cha muda: sekunde %d</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Muda: dakika %d</item>
+        <item quantity="other">Muda: dakika %d</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Kasi: %dX</item>
+        <item quantity="other">Kasi: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Muda: sekunde %d</item>
+        <item quantity="other">Muda: sekunde %d</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Weka herufi %d.</item>
+        <item quantity="other">Weka herufi %d.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Weka hadi herufi %d.</item>
+        <item quantity="other">Weka hadi herufi %d.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Unaweza kuunganisha hadi kamera %d kwenye mtandao uleule</item>
+        <item quantity="other">Unaweza kuunganisha hadi kamera %d kwenye mtandao uleule</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Unaweza kuunganisha hadi monita %d kwenye mtandao uleule</item>
+        <item quantity="other">Unaweza kuunganisha hadi monita %d kwenye mtandao uleule</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Unaweza kuunda hadi pachisho %d kwa wakati mmoja.</item>
+        <item quantity="other">Unaweza kuunda hadi pachisho %d kwa wakati mmoja.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Haiwezi kuunganisha kwenye kamera.&lt;br&gt;Programu hii itafungwa ndani ya sekunde &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d&lt;/b&gt;&lt;/font&gt;. Baada ya muda huo, subiri dakika moja au mbili na ujaribu tena.</item>
+        <item quantity="other">Haiwezi kuunganisha kwenye kamera.&lt;br&gt;Programu hii itafungwa ndani ya sekunde&lt;font color=#FFCE16&gt;&lt;b&gt;%1$d&lt;/b&gt;&lt;/font&gt;. Baada ya muda huo, subiri dakika moja au mbili na ujaribu tena.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Kifaa hiki kina joto sana sasa.&lt;br&gt;Programu itafungwa katika &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunde&lt;/b&gt;&lt;/font&gt;. Hatua ya sasa ilihifadhiwa kiotomatiki.</item>
+        <item quantity="other">Kifaa hiki kina joto sana sasa.&lt;br&gt;Programu itafungwa katika &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunde&lt;/b&gt;&lt;/font&gt;. Hatua ya sasa ilihifadhiwa kiotomatiki.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Toleo la kamera unalotumia halitangamani na modeli ya kifaa chako.&lt;br&gt;Programu itafunga ndani ya &lt;font color=#FFCE16&gt;&lt;b&gt; sekunde %1$d&lt;/b&gt;&lt;/font&gt;. Sanidua visasisho vya Kamera na ujaribu tena.</item>
+        <item quantity="other">Toleo la kamera unalotumia halitangamani na modeli ya kifaa chako.&lt;br&gt;Programu itafunga ndani ya &lt;font color=#FFCE16&gt;&lt;b&gt; sekunde %1$d&lt;/b&gt;&lt;/font&gt;. Sanidua visasisho vya Kamera na ujaribu tena.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Sogeza mbele haraka kwa sekunde %d</item>
+        <item quantity="other">Sogeza mbele haraka kwa sekunde %d</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Rudisha nyuma kwa sekunde %d</item>
+        <item quantity="other">Rudisha nyuma kwa sekunde %d</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">dakika %1$d</item>
+        <item quantity="other">dakika %1$d</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">sekunde %1$d</item>
+        <item quantity="other">sekunde %1$d</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Imewasha kipima muda (sekunde %1$d sec). Picha zitahamishwa kwenye kifaa hiki.</item>
+        <item quantity="other">Imewasha kipima muda (sekunde %1$d sec). Picha zitahamishwa kwenye kifaa hiki.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Ungependa kufuta mwandiko%1$d?</item>
+        <item quantity="other">Ungependa kufuta mwandiko %1$d?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Ongeza hadi mpangilio %d uliowekwa mapema</item>
+        <item quantity="other">Ongeza hadi mipangilio %d iliyowekwa mapema</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">Arifa %d mpya</item>
+        <item quantity="other">Arifa %d mpya</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">Dakika %1$s</item>
+        <item quantity="other">Dakika %1$s</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Rekodi sekunde %d</item>
+        <item quantity="other">Rekodi sekunde %d</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Unaweza kuchukua video za kusimamisha muda pekee na mada ya %d .</item>
+        <item quantity="other">Unaweza kuchukua video za kusimamisha muda na hadi mada %d.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">Picha %1$s</item>
+        <item quantity="other">Picha %1$s</item>
+    </plurals>
+</resources>

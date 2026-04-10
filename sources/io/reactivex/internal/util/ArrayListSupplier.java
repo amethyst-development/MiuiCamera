@@ -1,0 +1,33 @@
+package io.reactivex.internal.util;
+
+import io.reactivex.functions.Function;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.Callable;
+
+/* JADX INFO: loaded from: classes6.dex */
+public enum ArrayListSupplier implements Callable<List<Object>>, Function<Object, List<Object>> {
+    INSTANCE;
+
+    public static <T> Callable<List<T>> asCallable() {
+        return INSTANCE;
+    }
+
+    public static <T, O> Function<O, List<T>> asFunction() {
+        return INSTANCE;
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    /* JADX DEBUG: Method merged with bridge method: apply(Ljava/lang/Object;)Ljava/lang/Object; */
+    @Override // io.reactivex.functions.Function
+    public List<Object> apply(Object obj) throws Exception {
+        return new ArrayList();
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    /* JADX DEBUG: Method merged with bridge method: call()Ljava/lang/Object; */
+    @Override // java.util.concurrent.Callable
+    public List<Object> call() throws Exception {
+        return new ArrayList();
+    }
+}

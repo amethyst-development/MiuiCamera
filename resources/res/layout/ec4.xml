@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.zoom.ZoomIndexButtonsLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/zoom_index_buttons_layout"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/e15"
+    android:layout_marginStart="@dimen/ccl"
+    android:layout_marginEnd="@dimen/ccl"/>

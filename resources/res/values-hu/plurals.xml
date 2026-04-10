@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Összpontosítva. %d arc felismerve</item>
+        <item quantity="other">Összpontosítva. %d arc felismerve</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d fénykép egy sorozatfelvételben</item>
+        <item quantity="other">%d fénykép egy sorozatfelvételben</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Időtartam: %d másodperc</item>
+        <item quantity="other">Időtartam: %d másodperc</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Időtartam: %d perc</item>
+        <item quantity="other">Időtartam: %d perc</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Sebesség: %dX</item>
+        <item quantity="other">Speed: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Időtartam: %d másodperc</item>
+        <item quantity="other">Időtartam: %d másodperc</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">%d karaktert írt be.</item>
+        <item quantity="other">%d karaktert írt be.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Legfeljebb %d karaktert írjon be.</item>
+        <item quantity="other">Legfeljebb %d karaktert írjon be.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Maximálisan %d kamerát csatlakoztathat ugyanahhoz a hálózathoz</item>
+        <item quantity="other">Maximálisan %d kamerát csatlakoztathat ugyanahhoz a hálózathoz</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Maximálisan %d monitort csatlakoztathat ugyanahhoz a hálózathoz</item>
+        <item quantity="other">Maximálisan %d monitort csatlakoztathat ugyanahhoz a hálózathoz</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Maximálisan %d klónt hozhat létre egyszerre.</item>
+        <item quantity="other">Maximálisan %d klónt hozhat létre egyszerre.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Nem lehet csatlakozni a kamerához.&lt;br&gt;Ez az alkalmazás &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d másodpercen belül bezáródik&lt;/b&gt;&lt;/font&gt;. Ezután várjon egy vagy két percet, és próbálkozzon újra.</item>
+        <item quantity="other">Nem lehet csatlakozni a kamerához.&lt;br&gt;Ez az alkalmazás &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d másodpercen belül bezáródik&lt;/b&gt;&lt;/font&gt;. Ezután várjon egy vagy két percet, és próbálkozzon újra.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Ez a készülék túl forró most.&lt;br&gt;Az alkalmazás &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d másodpercen belül bezáródik&lt;/b&gt;&lt;/font&gt;. A jelenlegi előrehaladás automatikusan el lett mentve.</item>
+        <item quantity="other">Ez a készülék túl forró most.&lt;br&gt;The app will be closed in &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d másodpercen belül bezáródik&lt;/b&gt;&lt;/font&gt;. A jelenlegi előrehaladás automatikusan el lett mentve.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Az Ön által használt Kamera verziója nem kompatibilis az Ön készülékének a típusával.&lt;br&gt;Az alkalmazás &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d másodperc&lt;/b&gt;&lt;/font&gt; múlva bezáródik. Távolítsa el a Kamera frissítéseit, és próbálja újra.</item>
+        <item quantity="other">Az Ön által használt Kamera verziója nem kompatibilis az Ön készülékének a típusával.&lt;br&gt;Az alkalmazás &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d másodperc&lt;/b&gt;&lt;/font&gt; múlva bezáródik. Távolítsa el a Kamera frissítéseit, és próbálja újra.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Előretekerés %d másodperccel</item>
+        <item quantity="other">Előretekerés %d másodperccel</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Visszatekerés %d másodperccel</item>
+        <item quantity="other">Visszatekerés %d másodperccel</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d perc</item>
+        <item quantity="other">%1$d perc</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d mp</item>
+        <item quantity="other">%1$d mp</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Időzítő bekapcsolva (%1$d mp). A fényképek átkerülnek erre a készülékre.</item>
+        <item quantity="other">Időzítő bekapcsolva (%1$d mp). A fényképek átkerülnek erre a készülékre.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Törli a(z) %1$d piszkozatot?</item>
+        <item quantity="other">Törli a(z) %1$d piszkozazokat?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Akár %d előbeállítás hozzáadása</item>
+        <item quantity="other">Akár %d előbeállítás hozzáadása</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d mp</item>
+        <item quantity="other">%d mp</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s perc</item>
+        <item quantity="other">%1$s perc</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">%d másodperc rögzítése</item>
+        <item quantity="other">%d másodperc rögzítése</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Csak %d tárggyal készíthet time freeze videókat.</item>
+        <item quantity="other">Maximum %d tárggyal készíthet time freeze videókat.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s kép</item>
+        <item quantity="other">%1$s kép</item>
+    </plurals>
+</resources>

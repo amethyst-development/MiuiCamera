@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="@color/zoom_button_background_color_cv"
+        android:endColor="@color/zoom_button_background_color_cv"
+        android:angle="0"/>
+    <corners
+        android:topLeftRadius="@dimen/dvh"
+        android:topRightRadius="@dimen/dvh"
+        android:bottomLeftRadius="@dimen/dvh"
+        android:bottomRightRadius="@dimen/dvh"/>
+</shape>

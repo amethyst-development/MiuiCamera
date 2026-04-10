@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:shareInterpolator="false">
+    <translatewithclip
+        android:interpolator="@anim/u"
+        android:duration="350"
+        app:damping="0.4"
+        app:floatingHeight="@dimen/cm_"
+        app:floatingWidth="@dimen/cmc"
+        app:isAutoDpi="false"
+        app:response="0.36"
+        app:roundCornerRadius="@dimen/cm5"
+        app:xOffset="0"/>
+</set>

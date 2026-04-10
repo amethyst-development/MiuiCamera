@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Фокусирано. %d лице е открито</item>
+        <item quantity="other">Фокусирано. %d лица са открити</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d серийна снимка</item>
+        <item quantity="other">%d серийни снимки</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Интервал: %d секунда</item>
+        <item quantity="other">Интервал: %d секунди</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Времетраене: %d минута</item>
+        <item quantity="other">Времетраене: %d минути</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Скорост: %dX</item>
+        <item quantity="other">Скорост: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Продължителност: %d секунда</item>
+        <item quantity="other">Продължителност: %d секунди</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Въведен %d символ.</item>
+        <item quantity="other">Въведени %d символа.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Въведи до %d символ.</item>
+        <item quantity="other">Въведи до %d символа.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Можете да свържете до %d камера към същата мрежа</item>
+        <item quantity="other">Можете да свържете до %d камери към същата мрежа</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Можете да свържете до %d монитор към същата мрежа</item>
+        <item quantity="other">Можете да свържете до %d монитора към същата мрежа</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Можете да създадете до %d клонинг едновременно.</item>
+        <item quantity="other">Можете да създадете до %d клонинга едновременно.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Неуспешно свързване с камерата.&lt;br&gt;Това приложение ще се затвори след &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d сек&lt;/b&gt;&lt;/font&gt;. След това изчакайте минута-две и опитайте отново.</item>
+        <item quantity="other">Неуспешно свързване с камерата.&lt;br&gt;Това приложение ще се затвори след &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d сек&lt;/b&gt;&lt;/font&gt;. След това изчакайте минута-две и опитайте отново.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Устройството е твърде горещо в момента.&lt;br&gt;Приложението ще се затвори след &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d сек&lt;/b&gt;&lt;/font&gt;. Настоящия прогрес ще бъде запазен автоматично.</item>
+        <item quantity="other">Устройството е твърде горещо в момента.&lt;br&gt;Приложението ще се затвори след &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d сек&lt;/b&gt;&lt;/font&gt;. Настоящия прогрес ще бъде запазен автоматично.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Версията на Камерата, която използвате, не е съвместима с модела на вашето устройство.&lt;br&gt;Приложението ще се затвори след &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d сек&lt;/b&gt;&lt;/font&gt;. Деинсталирайте обновленията на камерата и опитайте отново.</item>
+        <item quantity="other">Версията на Камерата, която използвате, не е съвместима с модела на вашето устройство.&lt;br&gt;Приложението ще се затвори след &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d сек&lt;/b&gt;&lt;/font&gt;. Деинсталирайте обновленията на камерата и опитайте отново.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Превъртане с %d секунда напред</item>
+        <item quantity="other">Превъртане с(ъс) %d секунди напред</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Превъртане с %d секунда назад</item>
+        <item quantity="other">Превъртане с(ъс) %d секунди назад</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d мин</item>
+        <item quantity="other">%1$d мин</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d сек</item>
+        <item quantity="other">%1$d сек</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Таймерът е включен (%1$d сек). Снимките ще бъдат прехвърлени на това устройство.</item>
+        <item quantity="other">Таймерът е включен (%1$d сек). Снимките ще бъдат прехвърлени на това устройство.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Изтриване на %1$d чернова?</item>
+        <item quantity="other">Изтриване на %1$d чернови?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Добавяне на до %d предварителна настройка</item>
+        <item quantity="other">Добавяне на до %d предварителни настройки</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d ново известие</item>
+        <item quantity="other">%d нови известия</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%dс</item>
+        <item quantity="other">%dс</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s мин</item>
+        <item quantity="other">%1$s мин</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Запис от %d секунда</item>
+        <item quantity="other">Запис от %d секунди</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Можете да заснемате видеоклипове със замразено време само с %d обект.</item>
+        <item quantity="other">Можете да заснемате видеоклипове със замразено време с до %d обекта.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s снимка</item>
+        <item quantity="other">%1$s снимки</item>
+    </plurals>
+</resources>

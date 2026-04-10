@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:focusable="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.android.camera.ui.ColorImageView
+        android:id="@+id/second_base"
+        android:focusable="false"
+        android:layout_width="@dimen/bcj"
+        android:layout_height="@dimen/bcj"
+        android:src="@drawable/secondbase"
+        android:scaleType="fitXY"/>
+    <TextView
+        android:textSize="@dimen/bbs"
+        android:textColor="@android:color/white"
+        android:layout_gravity="center"
+        android:id="@+id/second_text"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <com.android.camera.ui.ColorImageView
+        android:layout_gravity="center"
+        android:id="@+id/second_image"
+        android:focusable="false"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</FrameLayout>

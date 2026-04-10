@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.android.camera.ui.PictureStyleView
+        android:id="@+id/manual_picture_style_adjust"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ccb"
+        android:layout_marginStart="@dimen/cci"
+        android:layout_marginEnd="@dimen/cci"/>
+    <FrameLayout
+        android:clipChildren="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/picture_style__list"
+            android:clickable="false"
+            android:clipChildren="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </FrameLayout>
+</LinearLayout>

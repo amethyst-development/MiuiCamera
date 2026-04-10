@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.appcompat.app.AdaptRoundButtonDrawable xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:buttonCapsuleRadius="@dimen/cja"
+    app:buttonRadius="@dimen/civ"
+    app:miuix_useSmooth="true">
+    <child>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/miuix_appcompat_btn_bg_color_light"/>
+            <size android:height="@dimen/ciy"/>
+        </shape>
+    </child>
+</miuix.appcompat.app.AdaptRoundButtonDrawable>

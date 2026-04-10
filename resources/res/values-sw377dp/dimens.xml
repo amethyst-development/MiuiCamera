@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="boo">30dp</dimen>
+    <dimen name="btz">12dp</dimen>
+    <dimen name="c1p">165.22dp</dimen>
+    <dimen name="c1q">380dp</dimen>
+</resources>

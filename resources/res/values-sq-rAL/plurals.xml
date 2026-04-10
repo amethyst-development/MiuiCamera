@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Fokusuar. %d fytyrë e zbuluar</item>
+        <item quantity="other">Fokusuar. %d fytyrë e zbuluar</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d foto në një shkrepje të vazhdueshme</item>
+        <item quantity="other">%d fotografitë në një shkrepje të vazhdueshme</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Intervali: %d sekond</item>
+        <item quantity="other">Intervali: %d sekonda</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Kohëzgjatja: %d minut</item>
+        <item quantity="other">Kohëzgjatja: %d minuta</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Shpejtësia: %dX</item>
+        <item quantity="other">Shpejtësia: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Kohëzgjatja: %d sekond</item>
+        <item quantity="other">Kohëzgjatja: %d sekonda</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">U fut %d karakter.</item>
+        <item quantity="other">U futën %d karaktere.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Futni deri në %d karakter.</item>
+        <item quantity="other">Futni deri në %d karaktere.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Mund të lidhni deri në %d kamer në të njëjtin rrjet</item>
+        <item quantity="other">Mund të lidhni deri në %d kamera në të njëjtin rrjet</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Mund të lidhni deri në %d monitor në të njëjtin rrjet</item>
+        <item quantity="other">Mund të lidhni deri në %d monitora në të njëjtin rrjet</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Ju mund të krijoni deri në %d klon në një kohë.</item>
+        <item quantity="other">You can create up to %d klone në një kohë.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Nuk mund të lidhet me kamerën.&lt;br&gt;Ky aplikacion do të mbyllet në &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;.Pas kësaj, prisni një minutë ose dy dhe provoni përsëri.</item>
+        <item quantity="other">Nuk mund të lidhet me kamerën.&lt;br&gt;Ky aplikacion do të mbyllet në &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;.Pas kësaj, prisni një minutë ose dy dhe provoni përsëri.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Kjo pajisje është shumë r nxehtë tani.&lt;br&gt;Aplikacioni do të mbyllet në &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font&gt;. Progresi aktual është ruajtur automatikisht.</item>
+        <item quantity="other">Kjo pajisje është shumë r nxehtë tani.&lt;br&gt;Aplikacioni do të mbyllet në &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font&gt;. Progresi aktual është ruajtur automatikisht.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Versioni i kamerës që po përdorni nuk është i pajtueshëm me modelin e pajisjes tuaj.&lt;br&gt;Aplikacioni do të mbyllet për &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek&lt;/b&gt;&lt;/font &gt;. Çinstaloni përditësimet e kamerës dhe provoni përsëri.</item>
+        <item quantity="other">Versioni i kamerës që po përdorni nuk është i pajtueshëm me modelin e pajisjes tuaj.&lt;br&gt;Aplikacioni do të mbyllet për &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekonda&lt;/b&gt;&lt;/font &gt;. Çinstaloni përditësimet e kamerës dhe provoni përsëri.</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="other">%1$d sekonda</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Kohëmatësi i aktivizuar (%1$d sek). Fotografitë do të transferohen në këtë pajisje.</item>
+        <item quantity="other">Kohëmatësi i aktivizuar (%1$d sek). Fotografitë do të transferohen në këtë pajisje.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Të fshihet %1$d drafti?</item>
+        <item quantity="other">Të fshihet %1$ddraftet?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Shto deri në %d paracaktim</item>
+        <item quantity="other">Shto deri në %d paracaktime</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%ds</item>
+        <item quantity="other">%ds</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Rekord %d sekond</item>
+        <item quantity="other">Rekord %d sekonda</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Mund të xhironi video të ngrirjes së kohës vetëm me %d teme.</item>
+        <item quantity="other">Mund të xhironi video me ngrirje kohe deri në %d teme.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s fotot</item>
+    </plurals>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.GestureRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_gravity="bottom|center_horizontal"
+    android:id="@+id/tip_base_layout"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerHorizontal="true"
+    android:layoutDirection="ltr">
+    <ImageView
+        android:gravity="bottom"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/tip_image"
+        android:background="@null"
+        android:focusable="false"
+        android:visibility="visible"
+        android:layout_width="@dimen/d8d"
+        android:layout_height="@dimen/d8d"
+        android:src="@drawable/ic_vector_bokeh_cv_selected"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"/>
+    <com.android.camera.ui.StrokeAdaptiveTextView
+        android:textSize="@dimen/bem"
+        android:textStyle="bold"
+        android:textColor="@color/bottom_tip_selected_color"
+        android:id="@+id/tip_text"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/bdu"
+        android:includeFontPadding="false"
+        android:layout_alignBottom="@+id/tip_image"
+        android:layout_toEndOf="@+id/tip_image"
+        android:fontFeatureSettings="tnum"
+        app:strokeColor="@color/alpha24_black"
+        app:strokeWidth="@dimen/bf7"/>
+</com.android.camera.ui.GestureRelativeLayout>

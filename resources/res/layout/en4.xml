@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/en4"
+    android:background="@drawable/bg_live_music_text"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/d2c">
+    <com.android.camera.ui.ScrollTextview
+        android:textSize="@dimen/d2f"
+        android:textColor="@color/white"
+        android:ellipsize="marquee"
+        android:gravity="center"
+        android:id="@+id/live_music_title_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/d2c"
+        android:maxWidth="@dimen/d2g"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:layout_marginStart="@dimen/d2e"
+        style="@style/h_w"/>
+    <ImageView
+        android:id="@+id/live_music_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_vector_close_thin"
+        android:layout_marginStart="@dimen/d2a"
+        android:layout_marginEnd="@dimen/d2e"/>
+</LinearLayout>

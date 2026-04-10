@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke
+        android:width="4dp"
+        android:color="@color/signature_hand_view_dashed_border_color"
+        android:dashWidth="10dp"
+        android:dashGap="10dp"/>
+    <corners android:radius="20dp"/>
+</shape>

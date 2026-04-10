@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" android:paddingMode="stack">
+    <item>
+        <shape>
+            <padding
+                android:left="@dimen/coy"
+                android:top="@dimen/cp0"
+                android:right="@dimen/coy"
+                android:bottom="@dimen/coz"/>
+        </shape>
+    </item>
+</layer-list>

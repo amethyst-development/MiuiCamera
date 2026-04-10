@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:focusable="false"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:importantForAccessibility="no">
+    <com.android.camera.ui.StrokeAdaptiveTextView
+        android:textSize="@dimen/cva"
+        android:id="@+id/mode_select_item"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        app:focusTrueForever="false"
+        app:strokeColor="@color/alpha24_black"/>
+</FrameLayout>

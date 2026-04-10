@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.visual.check.VisualCheckBox xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/wm_background_item"
+    android:focusable="true"
+    android:clickable="true"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="@dimen/dya"
+    android:layout_height="@dimen/dya">
+    <miuix.visual.check.BorderLayout
+        android:gravity="center"
+        android:focusable="false"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/dya"
+        android:layout_height="@dimen/dya"
+        app:checkedBackGround="@drawable/preference_wm_visual_check_border_oval">
+        <ImageView
+            android:id="@+id/wm_background_item_image"
+            android:layout_width="@dimen/dyq"
+            android:layout_height="@dimen/dyq"/>
+    </miuix.visual.check.BorderLayout>
+</miuix.visual.check.VisualCheckBox>

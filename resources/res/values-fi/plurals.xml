@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="one">Tarkennettu. %d kasvot havaittu</item>
+        <item quantity="other">Tarkennettu. %d kasvot havaittu</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="one">%d kuva sarjaotoksessa</item>
+        <item quantity="other">%d kuvaa sarjaotoksessa</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="one">Aikaväli: %d sekunti</item>
+        <item quantity="other">Aikaväli: %d sekuntia</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="one">Kesto: %d minuutti</item>
+        <item quantity="other">Kesto: %d minuuttia</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="one">Nopeus: %dX</item>
+        <item quantity="other">Nopeus: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="one">Kesto: %d sekunti</item>
+        <item quantity="other">Kesto: %d sekuntia</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="one">Syötettiin %d merkki.</item>
+        <item quantity="other">Syötettiin %d merkkiä.</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="one">Kirjoita enintään %d merkki.</item>
+        <item quantity="other">Kirjoita enintään %d merkkiä.</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="one">Voit yhdistää enintään %d kameran samaan verkkoon</item>
+        <item quantity="other">Voit yhdistää enintään %d kameraa samaan verkkoon</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="one">Voit liittää enintään %d monitorin samaan verkkoon</item>
+        <item quantity="other">Voit liittää enintään %d monitoria samaan verkkoon</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="one">Voit luoda enintään %d kloonin kerralla.</item>
+        <item quantity="other">Voit luoda enintään %d kloonia kerralla.</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="one">Ei voi muodostaa yhteyttä kameraan.&lt;br&gt;Tämä sovellus suljetaan &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunnin kuluttua&lt;/b&gt;&lt;/font&gt;. Odota tämän jälkeen pari minuuttia ja yritä uudelleen.</item>
+        <item quantity="other">Ei voi muodostaa yhteyttä kameraan.&lt;br&gt;Tämä sovellus suljetaan &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunnin kuluttua&lt;/b&gt;&lt;/font&gt;. Odota tämän jälkeen pari minuuttia ja yritä uudelleen.</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="one">Tämä laite on nyt liian kuuma.&lt;br&gt;Tämä sovellus suljetaan &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunnin kuluttua&lt;/b&gt;&lt;/font&gt;. Tämänhetkinen edistyminen tallennettiin automaattisesti.</item>
+        <item quantity="other">Tämä laite on nyt liian kuuma.&lt;br&gt;Tämä sovellus suljetaan &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sekunnin kuluttua&lt;/b&gt;&lt;/font&gt;. Tämänhetkinen edistyminen tallennettiin automaattisesti.</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="one">Käyttämäsi Kamera-versio ei ole yhteensopiva laitemallisi kanssa.&lt;br&gt;Sovellus sulkeutuu &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek kuluttua&lt;/b&gt;&lt;/font &gt;. Poista Kamera-päivitykset ja yritä uudelleen.</item>
+        <item quantity="other">Käyttämäsi Kamera-versio ei ole yhteensopiva laitemallisi kanssa.&lt;br&gt;Sovellus sulkeutuu &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d sek kuluttua&lt;/b&gt;&lt;/font &gt;. Poista Kamera-päivitykset ja yritä uudelleen.</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">Siirry eteenpäin %d sekunti</item>
+        <item quantity="other">Siirry eteenpäin %d sekuntia</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">Siirry taaksepäin %d sekunti</item>
+        <item quantity="other">Siirry taaksepäin %d sekuntia</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="one">%1$d minuutti</item>
+        <item quantity="other">%1$d minuuttia</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="one">%1$d sekunti</item>
+        <item quantity="other">%1$d sekuntia</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="one">Ajastin päällä (%1$d sek). Valokuvat siirretään tälle laitteelle.</item>
+        <item quantity="other">Ajastin päällä (%1$d sek). Valokuvat siirretään tälle laitteelle.</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="one">Poistetaanko %1$d luonnos?</item>
+        <item quantity="other">Poistetaanko %1$d luonnosta?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="one">Lisää enintään %d esiasetus</item>
+        <item quantity="other">Lisää enintään %d esiasetusta</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">%d uusi ilmoitus</item>
+        <item quantity="other">%d uutta ilmoitusta</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s minuuttia</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="one">Tallenna %d sekunti</item>
+        <item quantity="other">Tallenna %d sekuntia</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="one">Voit kuvata aikapysäytettyjä videoita vain %d kohteella.</item>
+        <item quantity="other">Voit kuvata aikapysäytettyjä videoita enintään %d kohteella.</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="one">%1$s kuva</item>
+        <item quantity="other">%1$s kuvaa</item>
+    </plurals>
+</resources>

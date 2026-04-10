@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="center_horizontal"
+        android:layout_width="@dimen/c10"
+        android:layout_height="wrap_content"
+        android:elevation="0dp"
+        app:cardBackgroundColor="@color/fullscreen_background"
+        app:cardCornerRadius="@dimen/cji">
+        <com.android.camera.ui.WrapContentHeightViewPager
+            android:id="@+id/cinematic_hint_viewpager"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <LinearLayout
+            android:gravity="top|center_horizontal"
+            android:layout_gravity="bottom|center_horizontal"
+            android:background="@color/newbie_cv_lens_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.android.camera.ui.MultiDotView
+                android:layout_gravity="bottom|center_horizontal"
+                android:id="@+id/cinematic_or_cclock_imageview"
+                android:layout_width="60dp"
+                android:layout_height="5.81dp"
+                android:layout_marginBottom="20dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <ImageButton
+        android:id="@+id/btn_cancel"
+        android:background="@android:color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/c0w"
+        android:src="@drawable/ic_vector_dialog_cancel"
+        android:contentDescription="@string/g2a"/>
+</LinearLayout>

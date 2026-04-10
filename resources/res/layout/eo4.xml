@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:focusable="false"
+    android:layout_width="@dimen/e0x"
+    android:layout_height="@dimen/dd_">
+    <com.android.camera.ui.NormalRoundView
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/makeups_container_wrapper"
+        android:focusable="false"
+        android:clipChildren="false"
+        android:layout_width="@dimen/e0z"
+        android:layout_height="@dimen/e0z"
+        app:radius="@dimen/bqw">
+        <ImageView
+            android:id="@+id/item_image_view"
+            android:layout_width="@dimen/e0z"
+            android:layout_height="@dimen/e0z"
+            android:scaleType="centerInside"
+            android:contentDescription="@null"/>
+    </com.android.camera.ui.NormalRoundView>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/item_selected_indicator"
+        android:visibility="gone"
+        android:layout_width="@dimen/e0x"
+        android:layout_height="@dimen/e0x"
+        android:src="@drawable/effect_filter_item_selector"
+        android:contentDescription="@null"
+        app:radius="@dimen/bqw"/>
+</FrameLayout>

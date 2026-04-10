@@ -1,0 +1,49 @@
+package O9;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class d {
+    public static final int a_hour_ago = 2131886080;
+    public static final int abbrev_a_hour_ago = 2131886081;
+    public static final int abbrev_half_hour_ago = 2131886082;
+    public static final int abbrev_in_a_hour = 2131886083;
+    public static final int abbrev_in_half_hour = 2131886084;
+    public static final int abbrev_in_less_than_one_minute = 2131886085;
+    public static final int abbrev_in_num_minutes = 2131886086;
+    public static final int abbrev_less_than_one_minute_ago = 2131886087;
+    public static final int abbrev_num_minutes_ago = 2131886088;
+    public static final int accessibility_auto_night_tip = 2131886089;
+    public static final int accessibility_focus_face_detect = 2131886090;
+    public static final int accessibility_timer_burst_count = 2131886091;
+    public static final int accessibility_timer_burst_interval = 2131886092;
+    public static final int accessibility_video_fast_motion_duration_minute = 2131886093;
+    public static final int accessibility_video_fast_motion_speed = 2131886094;
+    public static final int accessibility_vv_duartion = 2131886095;
+    public static final int accessibility_watermark_characters_inputted = 2131886096;
+    public static final int accessibility_watermark_characters_max = 2131886097;
+    public static final int cinemaster_toast_camera_overflow = 2131886098;
+    public static final int cinemaster_toast_monitor_overflow = 2131886099;
+    public static final int clone_guide_tip2 = 2131886100;
+    public static final int exit_camera_hint = 2131886101;
+    public static final int exit_thermal_hint = 2131886102;
+    public static final int exit_version_hint = 2131886103;
+    public static final int fastmotion_pro_min_unit = 2131886106;
+    public static final int fastmotion_pro_sec_unit = 2131886107;
+    public static final int friend_mode_display_first_dialog = 2131886108;
+    public static final int half_hour_ago = 2131886109;
+    public static final int in_a_hour = 2131886110;
+    public static final int in_half_hour = 2131886111;
+    public static final int in_less_than_one_minute = 2131886112;
+    public static final int in_num_minutes = 2131886113;
+    public static final int less_than_one_minute_ago = 2131886114;
+    public static final int live_workspace_delete_dialog_title = 2131886115;
+    public static final int manual_picture_style_desc_custom_add_max = 2131886116;
+    public static final int miuix_appcompat_items_selected = 2131886120;
+    public static final int miuix_indexer_selected = 2131886121;
+    public static final int mtrl_badge_content_description = 2131886122;
+    public static final int num_minutes_ago = 2131886123;
+    public static final int number_unit_seconds_split = 2131886124;
+    public static final int pref_camera_fastmotion_duration_unit = 2131886125;
+    public static final int pref_live_duration_prompt = 2131886126;
+    public static final int timefreeze_guide_tip1 = 2131886127;
+    public static final int timer_burst_setting_total_count = 2131886128;
+}

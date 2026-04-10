@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="620008705"
+    android:versionName="6.2.000870.5"
+    android:compileSdkVersion="35"
+    android:compileSdkVersionCodename="15"
+    package="com.android.camera"
+    platformBuildVersionCode="35"
+    platformBuildVersionName="15">
+    <uses-sdk
+        android:minSdkVersion="29"
+        android:targetSdkVersion="35"/>
+    <original-package android:name="com.android.camera"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="com.android.settings.permission.CLOUD_SETTINGS_PROVIDER"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.MANAGE_USB"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.miui.gallery.permission.BIND_SERVICE"/>
+    <uses-permission android:name="com.miui.gallery.permission.MEDIA_SCANNER"/>
+    <uses-permission android:name="com.android.SystemUI.permission.TIGGER_TOGGLE"/>
+    <uses-permission android:name="com.xiaomi.permission.CLOUD_MANAGER"/>
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="com.xiaomi.scanner.receiver.RECEIVER"/>
+    <uses-permission android:name="com.miui.powerkeeper.permission.KILL_CAMERA"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.PERM_USE_INFO"/>
+    <uses-permission android:name="android.permission.CONTROL_DISPLAY_BRIGHTNESS"/>
+    <uses-permission android:name="mediatek.permission.ACCESS_APU_SYS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.DUMP"/>
+    <permission
+        android:name="com.android.camera.permission.RESET_PREF"
+        android:protectionLevel="signatureOrSystem"/>
+    <permission
+        android:name="com.xiaomi.camera.AUX_CONTROL"
+        android:protectionLevel="system|signature"/>
+    <permission
+        android:name="com.android.camera.permission.SPLASH"
+        android:protectionLevel="signatureOrSystem"/>
+    <permission
+        android:name="com.xiaomi.camera.permission.VIDEO_RECORD_INFO"
+        android:protectionLevel="signatureOrSystem"/>
+    <permission
+        android:name="com.android.camera.permission.CAMERA_STATUS"
+        android:protectionLevel="system|signature"/>
+    <uses-permission android:name="android.permission.LOG_COMPAT_CHANGE"/>
+    <uses-permission android:name="android.permission.READ_COMPAT_CHANGE_CONFIG"/>
+    <uses-permission android:name="miui.permission.BUGREPORT"/>
+    <uses-permission android:name="miui.permission.DUMP_CACHED_LOG"/>
+    <uses-permission android:name="android.permission.CONTROL_DEVICE_STATE"/>
+    <uses-permission android:name="com.xiaomi.mi_connect_service.permission.RECEIVE_ENDPOINT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INJECT_EVENTS"/>
+    <uses-permission android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    <uses-permission android:name="com.xiaomi.permission.BIND_CONTINUITY_SERVICE_INTERNAL"/>
+    <uses-permission android:name="com.xiaomi.permission.BIND_CONTINUITY_SERVICE"/>
+    <uses-permission android:name="android.permission.SYSTEM_CAMERA"/>
+    <uses-permission android:name="com.miui.bugreport.permission.DUMP_CACHED_LOG"/>
+    <uses-permission
+        android:name="com.miui.maintenancemode.model.MaintenanceModeProvider.read"
+        android:protectionLevel="normal"/>
+    <uses-permission
+        android:name="com.miui.maintenancemode.model.MaintenanceModeProvider.write"
+        android:protectionLevel="normal"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.SYSTEM_PERMISSION_DECLARE"/>
+    <uses-permission android:name="com.miui.security.permission.DETECT_TEXT"/>
+    <uses-permission android:name="android.permission.TURN_SCREEN_ON"/>
+    <uses-permission android:name="com.miui.securitycenter.permission.ACCESS_SECURITY_CENTER_PROVIDER"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA"/>
+    <uses-permission android:name="android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="image/jpeg;video/mpeg;video/mp4;image/gif"/>
+        </intent>
+        <package android:name="com.xiaomi.scanner"/>
+        <package android:name="com.android.htmlviewer"/>
+        <package android:name="com.miui.gallery"/>
+        <package android:name="com.xiaomi.wearable"/>
+        <package android:name="com.google.android.googlequicksearchbox"/>
+        <package android:name="com.miui.mediaeditor"/>
+        <package android:name="com.android.contacts"/>
+        <package android:name="com.xiaomi.continuity.networking"/>
+        <intent>
+            <action android:name="com.xiaomi.continuity.networking.service.NetworkingService"/>
+        </intent>
+        <package android:name="com.android.email"/>
+        <package android:name="com.android.mms"/>
+        <package android:name="com.xiaomi.mi_connect_service"/>
+    </queries>
+    <permission
+        android:name="com.android.camera.permission.DISTRIBUTION"
+        android:protectionLevel="signatureOrSystem"/>
+    <permission
+        android:name="com.android.camera.permission.DebugProvider"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.camera.permission.DebugProvider"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <permission
+        android:name="com.android.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <application
+        android:theme="@style/hev"
+        android:label="@string/f71"
+        android:icon="@mipmap/eoj"
+        android:name="com.android.camera.CameraAppImpl"
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:largeHeap="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:resizeableActivity="false"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory">
+        <meta-data
+            android:name="miui.rear.policy"
+            android:value="1"/>
+        <meta-data
+            android:name="miui_keyguard_shortcuts"
+            android:resource="@xml/hu1"/>
+        <meta-data
+            android:name="required_permissions"
+            android:value="@string/gl4"/>
+        <meta-data
+            android:name="miui.supportRequiredModifiable"
+            android:value="true"/>
+        <meta-data
+            android:name="com.miui.bugreport.LOG_DIR"
+            android:resource="@xml/hu2"/>
+        <meta-data
+            android:name="maxBackup"
+            android:value="10"/>
+        <meta-data
+            android:name="maxFileMbSize"
+            android:value="2"/>
+        <meta-data
+            android:name="android.supports_size_changes"
+            android:value="true"/>
+        <meta-data
+            android:name="miui.dynamic_dpi_relaunch"
+            android:value="true"/>
+        <meta-data
+            android:name="miui.supportFlipFullScreen"
+            android:value="0"/>
+        <meta-data
+            android:name="miui.screenOrientation"
+            android:value="1.sensor,2.portrait,3.fullSensor,4.sensorPortrait"/>
+        <meta-data
+            android:name="miui.isIgnoreOrientationRequest"
+            android:value="true"/>
+        <service
+            android:name="com.android.camera.statistic.SettingUploadJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver
+            android:name="com.android.camera.CameraButtonIntentReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.CAMERA_BUTTON"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.camera.PreloadReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.POPUP_UPDOWN_FAILED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="miui.intent.action.PRELOAD_CAMERA"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.camera.preferences.ResetPreferenceBroadcastReceiver"
+            android:permission="com.android.camera.permission.RESET_PREF"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="miui.intent.action.RESET_CAMERA_PREF"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.camera.LaunchCameraBroadcastReceiver"
+            android:permission="com.android.camera.permission.CAMERA_LAUNCH"
+            android:enabled="true"
+            android:exported="true"/>
+        <activity
+            android:name="com.android.camera.Camera"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|screenLayout|orientation|navigation|keyboardHidden|keyboard|mnc|mcc"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.camera.action.IDPHOTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.media.action.STILL_IMAGE_CAMERA_SECURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.xiaomi.camera.action.VIDEO_CAST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:scheme="micamera"
+                    android:host="open"/>
+            </intent-filter>
+            <property
+                android:name="miui.blurChanged"
+                android:value="true"/>
+        </activity>
+        <activity-alias
+            android:name="com.android.camera.AgentCamera"
+            android:exported="true"
+            android:targetActivity="com.android.camera.Camera">
+            <meta-data
+                android:name="com.hyperos.AI_ACTION_PROPERTY"
+                android:resource="@xml/htx"/>
+            <intent-filter>
+                <action android:name="hyperos.action.AIACTION_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/guk"
+            android:name="com.android.camera.VideoCamera"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:targetActivity="com.android.camera.Camera">
+            <intent-filter>
+                <action android:name="android.media.action.VIDEO_CAMERA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/f71"
+            android:name="com.android.camera.VoiceCamera"
+            android:permission="com.xiaomi.camera.AUX_CONTROL"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:targetActivity="com.android.camera.Camera">
+            <intent-filter>
+                <action android:name="android.media.action.VOICE_COMMAND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.VOICE"/>
+            </intent-filter>
+        </activity-alias>
+        <activity
+            android:name="com.android.camera.OneShotCamera"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|screenLayout|orientation|navigation|keyboardHidden|keyboard|mnc|mcc"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="android.media.action.IMAGE_CAPTURE_SECURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <property
+                android:name="miui.window.DOT_ENABLED"
+                android:value="false"/>
+            <property
+                android:name="miui.blurChanged"
+                android:value="true"/>
+        </activity>
+        <activity-alias
+            android:label="@string/fys"
+            android:name="com.android.camera.OneShotVideoCapture"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|screenLayout|orientation|navigation|keyboardHidden|keyboard|mnc|mcc"
+            android:targetActivity="com.android.camera.OneShotCamera"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="android.media.action.VIDEO_CAPTURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/fy_"
+            android:name="com.android.camera.OneShotImageCapture"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|screenLayout|orientation|navigation|keyboardHidden|keyboard|mnc|mcc"
+            android:targetActivity="com.android.camera.OneShotCamera"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="android.media.action.IMAGE_CAPTURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity
+            android:name="com.android.camera.OneShotLivephotoCamera"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|screenLayout|orientation|navigation|keyboardHidden|keyboard|mnc|mcc"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="android.provider.action.MOTION_PHOTO_CAPTURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.provider.action.MOTION_PHOTO_CAPTURE_SECURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <property
+                android:name="miui.window.DOT_ENABLED"
+                android:value="false"/>
+            <property
+                android:name="miui.blurChanged"
+                android:value="true"/>
+        </activity>
+        <activity
+            android:label="@string/f71"
+            android:name="com.android.camera.AssistantCamera"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.media.action.STILL_IMAGE_CAMERA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.VOICE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.media.action.STILL_IMAGE_CAMERA_SECURE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.VOICE"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="com.hyperos.AI_ACTION_DESCRIPTION"
+            android:resource="@raw/ddf"/>
+        <provider
+            android:name="com.android.camera.provider.CameraAgentProvider"
+            android:exported="true"
+            android:authorities="com.android.camera.agentProvider">
+            <meta-data
+                android:name="com.hyperos.AI_DYNAMIC_DDFID"
+                android:value="true"/>
+            <meta-data
+                android:name="com.hyperos.AI_ACTION_PROPERTY"
+                android:resource="@xml/htw"/>
+            <intent-filter>
+                <action android:name="hyperos.action.AIACTION_PROVIDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </provider>
+        <activity
+            android:theme="@style/hey"
+            android:label="@string/f71"
+            android:name="com.android.camera.CameraPreferenceActivity"
+            android:exported="true"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc">
+            <intent-filter android:priority="60">
+                <action android:name="miui.intent.action.APP_SETTINGS"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="functionindex"
+                android:resource="@xml/hu0"/>
+            <property
+                android:name="miui.continuity.policy"
+                android:value="4"/>
+        </activity>
+        <activity
+            android:theme="@style/hey"
+            android:label="@string/f71"
+            android:name="com.android.camera.fragment.settings.PreferenceExtraActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hey"
+            android:label="@string/f71"
+            android:name="com.android.camera.fragment.watermark.wmSettingV2.WmSettingActivity"
+            android:exported="true"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hez"
+            android:name="com.android.camera.fragment.watermark.wmSettingV2.imageCrop.WmImageCropActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hez"
+            android:name="com.android.camera.fragment.watermark.wmSettingV2.imageCrop.WmSignatureCropActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hf0"
+            android:name="com.android.camera.fragment.watermark.wmSettingV2.signature.SignatureByHandActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="landscape"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hey"
+            android:label="@string/f71"
+            android:name="com.android.camera.fragment.settings.ValueListPreferenceActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hey"
+            android:label="@string/gdi"
+            android:name="com.android.camera.fragment.settings.CustomizationExtraActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hh8"
+            android:name="com.android.camera.fragment.videoprompter.VideoPrompterEditActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+        <activity
+            android:theme="@style/h60"
+            android:name="com.android.camera.features.mode.polaroid.ui.ActivityInstantPhoto"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hh8"
+            android:label="@string/feo"
+            android:name="com.android.camera.watermark.CustomWatermarkActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hex"
+            android:name="com.android.camera.fragment.watermark.wmSettingV2.custom.WmCustomTextActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hf1"
+            android:label="@string/gdh"
+            android:name="com.android.camera.shutterstyle.CustomShutterActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hf6"
+            android:name="com.android.camera.ModeEditorActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/h4w"
+            android:name="com.android.camera.EffectComparison3dDActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hf4"
+            android:label="@string/fpu"
+            android:name="com.android.camera.fragment.music.LiveMusicActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hh9"
+            android:name="com.xiaomi.microfilm.vlog.vv.VVWorkspaceActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hha"
+            android:name="com.xiaomi.microfilm.vlogpro.vp.VPWorkspaceActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/h68"
+            android:name="com.xiaomi.milive.ui.LiveWorkspaceActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/hey"
+            android:label="@string/gu9"
+            android:name="com.android.camera.WebViewActivity"
+            android:launchMode="singleTop"/>
+        <provider
+            android:name="com.android.camera.settings.CameraSettingsSearchProvider"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.android.camera.settings.CameraSettingsSearchProvider"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action android:name="miui.intent.action.SETTINGS_SEARCH_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <service
+            android:name="com.xiaomi.camera.rcs.service.ContinuityListenerService"
+            android:permission="com.xiaomi.permission.BIND_CONTINUITY_LISTENER_SERVICE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.xiaomi.continuity.action.STATIC_CONFIG_ACTION"/>
+            </intent-filter>
+            <meta-data
+                android:name="static_networking_service_list"
+                android:resource="@xml/hu3"/>
+        </service>
+        <service
+            android:name="com.xiaomi.camera.rcs.service.RemoteControlService"
+            android:exported="true"
+            android:process=":remote">
+            <meta-data
+                android:name="com.xiaomi.camera.rcs.ABILITY_LEVEL"
+                android:value="3"/>
+            <intent-filter>
+                <action android:name="com.xiaomi.camera.REMOTE_CONTROL_SERVICE_BIND"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.xiaomi.camera.videocast.VideoCastService"
+            android:exported="false"
+            android:foregroundServiceType="camera"/>
+        <activity
+            android:theme="@style/heu"
+            android:label="@string/gus"
+            android:name="com.xiaomi.camera.videocast.DiagnoseActivity"
+            android:taskAffinity="com.xiaomi.camera.videocast"
+            android:excludeFromRecents="true"
+            android:configChanges="screenSize|uiMode|orientation|keyboardHidden"
+            android:showOnLockScreen="true"/>
+        <activity
+            android:theme="@style/heu"
+            android:label="@string/gus"
+            android:name="com.xiaomi.camera.videocast.AuthoriseActivity"
+            android:taskAffinity="com.xiaomi.camera.videocast"
+            android:configChanges="screenSize|uiMode|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/heu"
+            android:label="@string/gus"
+            android:name="com.xiaomi.camera.videocast.WaitingActivity"
+            android:taskAffinity="com.xiaomi.camera.videocast"
+            android:configChanges="screenSize|uiMode|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/hf3"
+            android:label="@string/ffl"
+            android:name="com.android.camera.description.DescriptionActivity"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:name="com.android.camera.fragment.presentation.MainScreenSelfieActivity"
+            android:taskAffinity="com.android.camera.screenselfie"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"
+            android:windowSoftInputMode="adjustPan|stateAlwaysHidden"/>
+        <service
+            android:name="com.xiaomi.camera.mivi.MIVIParallelService"
+            android:enabled="true"
+            android:exported="true"/>
+        <provider
+            android:name="com.android.camera.provider.VideoRecordInfoProvider"
+            android:permission="com.xiaomi.camera.permission.VIDEO_RECORD_INFO"
+            android:exported="true"
+            android:authorities="com.android.camera.video.record.info.provider"/>
+        <provider
+            android:name="com.android.camera.provider.SplashProvider"
+            android:permission="com.android.camera.permission.SPLASH"
+            android:exported="true"
+            android:authorities="com.android.camera.splashProvider"/>
+        <provider
+            android:name="com.android.camera.external.mivi.MiviInfoContentProvider"
+            android:exported="true"
+            android:authorities="com.android.camera.miviInfoProvider"/>
+        <provider
+            android:name="com.android.camera.provider.CameraFileProvider"
+            android:exported="false"
+            android:authorities="com.android.camera.fileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/htz"/>
+        </provider>
+        <provider
+            android:name="com.xiaomi.camera.parallelservice.provider.ParallelProcessProvider"
+            android:exported="true"
+            android:authorities="@string/gki"
+            android:syncable="false"
+            android:grantUriPermissions="true"/>
+        <provider
+            android:name="com.android.camera.provider.CameraDumpLogProvider"
+            android:permission="com.miui.bugreport.permission.DUMP_CACHED_LOG"
+            android:exported="true"
+            android:authorities="com.android.camera.provider.bugreport">
+            <intent-filter>
+                <action android:name="com.miui.bugreport.intent.ACTION_DUMP_CACHED_LOG"/>
+            </intent-filter>
+        </provider>
+        <provider
+            android:name="com.xiaomi.camera.distribution.DistributionProvider"
+            android:permission="com.android.camera.permission.DISTRIBUTION"
+            android:exported="true"
+            android:authorities="com.android.camera.distribution">
+            <meta-data
+                android:name="com.android.camera.provider.distributor.WatermarkDistributor"
+                android:value="xiaomi.distribution"/>
+        </provider>
+        <service
+            android:label="@string/gus"
+            android:icon="@drawable/ic_remote_camera_control_mm"
+            android:name="com.xiaomi.camera.videocast.VideoCastTileService"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.device.restriction"
+                android:value="star;mars;odin;thor"/>
+        </service>
+        <uses-native-library
+            android:name="libSNPE.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libOpenCL.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libcdsprpc.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libmialgo_ai_vision.so"
+            android:required="false"/>
+        <service
+            android:label="@string/fgf"
+            android:icon="@drawable/ic_document_control"
+            android:name="com.android.camera.DocumentTileService"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="true"/>
+        </service>
+        <uses-native-library
+            android:name="libSNPE.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libOpenCL.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libcdsprpc.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libmialgo_ai_vision.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libxmi_slow_motion_mein.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libmialgo_utils.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libmiocr.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libcamera_ispinterface_jni.xiaomi.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libcamera_algoup_jni.xiaomi.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libcamera_imagecodec_jni.xiaomi.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libneuron_adapter_mgvi.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libneuron_adapter.so"
+            android:required="false"/>
+        <uses-native-library
+            android:name="libneuronusdk_adapter.mtk.so"
+            android:required="false"/>
+        <uses-library
+            android:name="miui-cameraopt"
+            android:required="false"/>
+        <property
+            android:name="android.view.PROPERTY_MIUI_SMOOTH_CORNER_ENABLED"
+            android:value="true"/>
+        <meta-data
+            android:name="miuiWidgetVersion"
+            android:value="7"/>
+        <receiver
+            android:label="@string/gxi"
+            android:name="com.android.camera2.compat.theme.custom.cv.widget.CameraFiltersWidgetProvider"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":widgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="miuiWidget"
+                android:value="true"/>
+            <meta-data
+                android:name="miuiWidgetTransitionAnimation"
+                android:value="true"/>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hu4"/>
+            <meta-data
+                android:name="defaultLayoutInPA"
+                android:value="false"/>
+        </receiver>
+        <receiver
+            android:label="@string/ff1"
+            android:name="com.android.camera2.compat.theme.custom.cv.widget.CameraLensWidgetProvider"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":widgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="miuiWidget"
+                android:value="true"/>
+            <meta-data
+                android:name="miuiWidgetTransitionAnimation"
+                android:value="true"/>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hu5"/>
+            <meta-data
+                android:name="defaultLayoutInPA"
+                android:value="false"/>
+        </receiver>
+        <receiver
+            android:label="@string/ff1"
+            android:name="com.android.camera2.compat.theme.custom.cv.widget.CameraLens2WidgetProvider"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":widgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="miuiWidget"
+                android:value="true"/>
+            <meta-data
+                android:name="miuiWidgetTransitionAnimation"
+                android:value="true"/>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hu6"/>
+            <meta-data
+                android:name="defaultLayoutInPA"
+                android:value="false"/>
+        </receiver>
+        <receiver
+            android:label="@string/gxr"
+            android:name="com.android.camera2.compat.theme.custom.cv.widget.CameraRedCaptureWidgetProvider"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":widgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="miuiWidget"
+                android:value="true"/>
+            <meta-data
+                android:name="miuiWidgetTransitionAnimation"
+                android:value="true"/>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hu7"/>
+            <meta-data
+                android:name="defaultLayoutInPA"
+                android:value="true"/>
+        </receiver>
+        <receiver
+            android:label="@string/gxt"
+            android:name="com.android.camera2.compat.theme.custom.cv.widget.CameraRedVideoWidgetProvider"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":widgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="miuiWidget"
+                android:value="true"/>
+            <meta-data
+                android:name="miuiWidgetTransitionAnimation"
+                android:value="true"/>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hu8"/>
+            <meta-data
+                android:name="defaultLayoutInPA"
+                android:value="true"/>
+        </receiver>
+        <activity
+            android:theme="@style/hh8"
+            android:label="@string/gev"
+            android:name="com.xiaomi.camera.mode.doc.ui.privacywatermark.PrivacyWatermarkEditActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <activity
+            android:theme="@style/h4q"
+            android:name="com.android.camera.imagecrop.ImageCropActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden|mnc|mcc"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.android.camera.androidx-startup">
+            <meta-data
+                android:name="com.xiaomi.camera.cloudconfig.CloudConfigInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.xiaomi.camera.cta.requester.CTAInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.xiaomi.camera.data.repos.DataRepoInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.xiaomi.camera.RenderInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.xiaomi.camera.CodecInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.view.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.xiaomi.okdownload.OkDownloadInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <receiver
+            android:name="com.android.camera.storage.PriorityStorageBroadcastReceiver"
+            android:enabled="@bool/b75"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="miui.intent.action.PRIORITY_STORAGE"/>
+            </intent-filter>
+            <meta-data
+                android:name="miui.intent.extra.PRIORITY_STORAGE_KILL_APP"
+                android:value="1"/>
+            <meta-data
+                android:name="miui.intent.extra.PRIORITY_STORAGE_HIDE"
+                android:value="@integer/e3r"/>
+        </receiver>
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity
+            android:theme="@style/he8"
+            android:name="com.iqiyi.android.qigsaw.core.DefaultObtainUserConfirmationDialog"
+            android:exported="false"
+            android:screenOrientation="behind"/>
+        <service
+            android:name="com.iqiyi.android.qigsaw.core.splitrequest.splitinfo.SplitUpdateService"
+            android:exported="false"/>
+        <service
+            android:name="com.iqiyi.android.qigsaw.core.splitinstall.remote.SplitInstallService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.iqiyi.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.iqiyi.android.qigsaw.core.splitinstall.SplitCleanService"
+            android:exported="false"/>
+        <provider
+            android:name="com.miui.camerainfra.debug.DebugProvider"
+            android:permission="com.android.camera.permission.DebugProvider"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.android.camera.debug.provider"/>
+        <service
+            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+        <service
+            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+            android:enabled="@bool/b70"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/b72"
+            android:exported="true"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/b71"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable.BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.BatteryChargingProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.BatteryNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.StorageNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.NetworkStateProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+            android:enabled="@bool/b70"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <meta-data
+            android:name="miuixpreference"
+            android:value="3.1"/>
+        <meta-data
+            android:name="os_private_label"
+            android:value="PRIVATE_OS030"/>
+        <receiver
+            android:name="com.market.sdk.DownloadCompleteReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_COMPLETE"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.market.sdk.LazyFileProvider"
+            android:exported="false"
+            android:authorities="com.android.camera.selfupdate.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/hu9"/>
+        </provider>
+        <meta-data
+            android:name="appcompat"
+            android:value="3.1"/>
+        <meta-data
+            android:name="visualcheck"
+            android:value="1"/>
+        <meta-data
+            android:name="miuixbasewidget"
+            android:value="1"/>
+        <meta-data
+            android:name="flexible"
+            android:value="1"/>
+        <meta-data
+            android:name="popupwidget"
+            android:value="1"/>
+        <meta-data
+            android:name="androidbasewidget"
+            android:value="1"/>
+        <meta-data
+            android:name="miuixstretchablewidget"
+            android:value="1"/>
+        <meta-data
+            android:name="slidingwidget"
+            android:value="1"/>
+        <meta-data
+            android:name="pickerwidget"
+            android:value="1"/>
+        <meta-data
+            android:name="viewpager"
+            android:value="2"/>
+        <meta-data
+            android:name="viewpager2"
+            android:value="2"/>
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.android.camera.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <meta-data
+            android:name="recyclerview_card"
+            android:value="1"/>
+        <meta-data
+            android:name="cardview"
+            android:value="1"/>
+        <meta-data
+            android:name="graphics"
+            android:value="2"/>
+        <meta-data
+            android:name="nestedheader"
+            android:value="3.1"/>
+        <meta-data
+            android:name="springback"
+            android:value="3.1"/>
+        <meta-data
+            android:name="recyclerview"
+            android:value="2"/>
+        <meta-data
+            android:name="nest"
+            android:value="2"/>
+        <meta-data
+            android:name="haptic"
+            android:value="1"/>
+        <meta-data
+            android:name="smooth"
+            android:value="1"/>
+        <meta-data
+            android:name="core"
+            android:value="2"/>
+        <meta-data
+            android:name="dynamicoverscroller"
+            android:value="2"/>
+        <meta-data
+            android:name="recyclerview_animator"
+            android:value="2"/>
+        <meta-data
+            android:name="folme"
+            android:value="2"/>
+        <meta-data
+            android:name="theme"
+            android:value="1"/>
+        <meta-data
+            android:name="spring"
+            android:value="1"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/e3p"/>
+        <meta-data
+            android:name="log"
+            android:value="1"/>
+        <meta-data
+            android:name="com.miui.bugreport.DEFAULT_LOG_DIR"
+            android:resource="@xml/hty"/>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data
+            android:name="animation"
+            android:value="1"/>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <meta-data
+            android:name="devicebaseinfo"
+            android:value="1"/>
+        <meta-data
+            android:name="com.xiaomi.continuity.sdk.VERSION_CODE"
+            android:value="4000280"/>
+        <meta-data
+            android:name="com.xiaomi.continuity.sdk.VERSION_NAME"
+            android:value="4.0.280.10.0305162"/>
+        <provider
+            android:name="com.xiaomi.continuity.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.android.camera.continuity-startup"/>
+    </application>
+</manifest>

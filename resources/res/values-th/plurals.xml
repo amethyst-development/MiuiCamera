@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="eok">
+        <item quantity="other">โฟกัสแล้ว ตรวจพบ %d ใบหน้า</item>
+    </plurals>
+    <plurals name="eol">
+        <item quantity="other">%d ภาพในภาพถ่ายต่อเนื่อง</item>
+    </plurals>
+    <plurals name="eom">
+        <item quantity="other">ช่วงเวลา: %d วินาที</item>
+    </plurals>
+    <plurals name="eon">
+        <item quantity="other">ระยะเวลา: %d นาที</item>
+    </plurals>
+    <plurals name="eoo">
+        <item quantity="other">ความเร็ว: %dX</item>
+    </plurals>
+    <plurals name="eop">
+        <item quantity="other">ระยะเวลา: %d วินาที</item>
+    </plurals>
+    <plurals name="eoq">
+        <item quantity="other">ป้อนแล้ว %d อักขระ</item>
+    </plurals>
+    <plurals name="eor">
+        <item quantity="other">ป้อนไม่เกิน %d อักขระ</item>
+    </plurals>
+    <plurals name="eos">
+        <item quantity="other">คุณสามารถเชื่อมต่อได้ถึง %d กล้องกับเครือข่ายเดียวกัน</item>
+    </plurals>
+    <plurals name="eot">
+        <item quantity="other">คุณสามารถเชื่อมต่อได้ถึง %d มอนิเตอร์กับเครือข่ายเดียวกัน</item>
+    </plurals>
+    <plurals name="eou">
+        <item quantity="other">คุณสามารถสร้างได้ถึง %d การโคลนในแต่ละครั้ง</item>
+    </plurals>
+    <plurals name="eov">
+        <item quantity="other">ไม่สามารถเชื่อมต่อกับกล้องได้&lt;br&gt;แอปนี้จะถูกปิดใน &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d วินาที&lt;/b&gt;&lt;/font&gt; หลังจากนี้ โปรดรอสักครู่แล้วลองอีกครั้ง</item>
+    </plurals>
+    <plurals name="eow">
+        <item quantity="other">อุปกรณ์นี้ร้อนเกินไปในขณะนี้&lt;br&gt;แอปจะถูกปิดใน &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d วินาที&lt;/b&gt;&lt;/font&gt; ความคืบหน้าปัจจุบันถูกบันทึกโดยอัตโนมัติ</item>
+    </plurals>
+    <plurals name="eox">
+        <item quantity="other">รุ่นของกล้องที่คุณใช้ไม่รองรับรุ่นอุปกรณ์ของคุณ&lt;br&gt;แอปจะปิดใน &lt;font color=#FFCE16&gt;&lt;b&gt;%1$d วิ&lt;/b&gt;&lt;/font&gt; ถอนการติดตั้งการอัปเดตกล้องแล้วลองอีกครั้ง</item>
+    </plurals>
+    <plurals name="eoy">
+        <item quantity="one">กรอไปข้างหน้า %d วินาที</item>
+        <item quantity="other">กรอไปข้างหน้า %d วินาที</item>
+    </plurals>
+    <plurals name="eoz">
+        <item quantity="one">กรอกลับ %d วินาที</item>
+        <item quantity="other">กรอกลับ %d วินาที</item>
+    </plurals>
+    <plurals name="ep0">
+        <item quantity="other">%1$d นาที</item>
+    </plurals>
+    <plurals name="ep1">
+        <item quantity="other">%1$d วินาที</item>
+    </plurals>
+    <plurals name="ep2">
+        <item quantity="other">เปิดตัวจับเวลา (%1$d วินาที) รูปภาพจะถูกถ่ายโอนไปยังอุปกรณ์นี้</item>
+    </plurals>
+    <plurals name="ep3">
+        <item quantity="other">ลบ %1$d ฉบับร่าง?</item>
+    </plurals>
+    <plurals name="ep4">
+        <item quantity="other">เพิ่มค่าที่ตั้งไว้ล่วงหน้าถึง %d รายการ</item>
+    </plurals>
+    <plurals name="ep5">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="ep6">
+        <item quantity="other">%d วิ</item>
+    </plurals>
+    <plurals name="ep7">
+        <item quantity="other">%1$s นาที</item>
+    </plurals>
+    <plurals name="ep8">
+        <item quantity="other">บันทึก %d วินาที</item>
+    </plurals>
+    <plurals name="ep9">
+        <item quantity="other">คุณสามารถถ่ายวิดีโอแบบหยุดเวลาได้เฉพาะกับหัวข้อ %d</item>
+    </plurals>
+    <plurals name="ep_">
+        <item quantity="other">%1$s รูป</item>
+    </plurals>
+</resources>

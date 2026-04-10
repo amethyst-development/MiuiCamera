@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/focus_view_color"/>
+            <corners android:radius="@dimen/bd1"/>
+        </shape>
+    </item>
+    <item>
+        <shape
+            android:shape="rectangle"
+            android:useLevel="false">
+            <corners android:radius="@dimen/bd1"/>
+            <stroke
+                android:width="@dimen/bd2"
+                android:color="@color/zoom_button_ring_color"/>
+        </shape>
+    </item>
+</selector>

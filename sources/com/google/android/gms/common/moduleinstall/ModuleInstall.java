@@ -1,0 +1,24 @@
+package com.google.android.gms.common.moduleinstall;
+
+import android.app.Activity;
+import android.content.Context;
+import androidx.annotation.NonNull;
+import com.google.android.gms.common.moduleinstall.internal.zay;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class ModuleInstall {
+    private ModuleInstall() {
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 1 */
+    @NonNull
+    public static ModuleInstallClient getClient(@NonNull Activity activity) {
+        return new zay(activity);
+    }
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    @NonNull
+    public static ModuleInstallClient getClient(@NonNull Context context) {
+        return new zay(context);
+    }
+}

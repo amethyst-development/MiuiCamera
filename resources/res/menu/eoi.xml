@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/miuix_action_end_menu_group">
+        <item
+            android:icon="@drawable/menu_preference_home_description"
+            android:id="@+id/action_description"
+            android:title="@string/ffl"
+            android:contentDescription="@string/ffl"
+            android:showAsAction="always"/>
+    </group>
+</menu>

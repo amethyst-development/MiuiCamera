@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/mtrl_switch_thumb_unchecked">
+    <set
+        android:interpolator="@interpolator/e5m"
+        android:shareInterpolator="true">
+        <target
+            android:name="@string/g1w"
+            android:animation="@drawable/_mtrl_switch_thumb_unchecked_checked__0_res_0x7f080086"/>
+        <target
+            android:name="@string/g1w"
+            android:animation="@drawable/_mtrl_switch_thumb_unchecked_checked__1_res_0x7f080087"/>
+    </set>
+</animated-vector>

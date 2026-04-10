@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="h7o" parent="@style/h6p">
+        <item name="android:textSize">@dimen/cqe</item>
+        <item name="android:textColor">?attr/gr</item>
+        <item name="android:fontFamily">@string/fxs</item>
+        <item name="android:fallbackLineSpacing">true</item>
+    </style>
+    <style name="hhr" parent="@style/hhb">
+        <item name="android:textAppearance">@style/h7h</item>
+        <item name="android:textSize">@dimen/cpk</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:gravity">0x31</item>
+        <item name="android:scrollbars">0x0</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:singleLine">false</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">1</item>
+        <item name="android:hyphenationFrequency">4</item>
+    </style>
+</resources>

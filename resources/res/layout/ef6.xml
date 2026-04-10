@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <include
+        android:id="@+id/screen_list"
+        android:visibility="invisible"
+        layout="@layout/ef5"/>
+    <include
+        android:id="@+id/screen_scan"
+        android:visibility="invisible"
+        layout="@layout/ef8"/>
+    <include
+        android:id="@+id/screen_no_wifi"
+        android:visibility="invisible"
+        layout="@layout/ef7"/>
+    <include
+        android:id="@+id/screen_tips"
+        android:visibility="invisible"
+        layout="@layout/ef9"/>
+</FrameLayout>

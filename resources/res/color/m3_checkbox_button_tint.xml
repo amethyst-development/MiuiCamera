@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:state_enabled="false"
+        android:color="?attr/sm"
+        android:alpha="@dimen/c6b"/>
+    <item
+        android:color="?attr/s4"
+        app:state_error="true"/>
+    <item
+        android:color="?attr/sz"
+        app:state_indeterminate="true"/>
+    <item
+        android:state_checked="true"
+        android:color="?attr/sz"/>
+    <item
+        android:state_checked="false"
+        android:color="?attr/ss"/>
+</selector>

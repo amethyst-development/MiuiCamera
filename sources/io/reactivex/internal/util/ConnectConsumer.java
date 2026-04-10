@@ -1,0 +1,16 @@
+package io.reactivex.internal.util;
+
+import io.reactivex.disposables.Disposable;
+import io.reactivex.functions.Consumer;
+
+/* JADX INFO: loaded from: classes6.dex */
+public final class ConnectConsumer implements Consumer<Disposable> {
+    public Disposable disposable;
+
+    /* JADX DEBUG: Don't trust debug lines info. Lines numbers was adjusted: min line is 2 */
+    /* JADX DEBUG: Method merged with bridge method: accept(Ljava/lang/Object;)V */
+    @Override // io.reactivex.functions.Consumer
+    public void accept(Disposable disposable) throws Exception {
+        this.disposable = disposable;
+    }
+}

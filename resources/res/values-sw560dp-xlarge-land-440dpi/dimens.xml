@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bc4">23.76dp</dimen>
+    <dimen name="bor">45.24dp</dimen>
+    <dimen name="bos">279.8281dp</dimen>
+    <dimen name="bou">29.99dp</dimen>
+    <dimen name="bov">36.72dp</dimen>
+    <dimen name="bow">60.24dp</dimen>
+    <dimen name="box">-15dp</dimen>
+    <dimen name="bp0">140dp</dimen>
+    <dimen name="bp2">213.44dp</dimen>
+    <dimen name="bp3">-15dp</dimen>
+    <dimen name="bp4">-53.36dp</dimen>
+    <dimen name="bp5">16.24dp</dimen>
+    <dimen name="bp6">55.86dp</dimen>
+    <dimen name="cc2">22.46dp</dimen>
+    <dimen name="d5p">117dp</dimen>
+    <dimen name="d6d">117dp</dimen>
+</resources>
